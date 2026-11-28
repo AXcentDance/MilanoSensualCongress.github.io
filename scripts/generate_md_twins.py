@@ -275,7 +275,7 @@ def build_twin(rel_html_path, html_content=None, soup=None):
     main = soup.find('main') or soup.body or soup
     for el in main.find_all(STRIP_TAGS):
         el.extract()
-    for el in main.find_all(attrs={'aria-hidden': 'true'}):
+    for el in main.select('[aria-hidden="true"], [data-md-skip]'):
         el.extract()
     for el in main.find_all(attrs={'id': lambda v: v in STRIP_IDS}):
         el.extract()

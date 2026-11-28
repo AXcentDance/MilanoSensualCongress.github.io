@@ -1,6 +1,7 @@
 {
   "edition": 2026,
   "scope": "Community flags for Europe, transcontinental countries, Cyprus, Armenia, Kosovo and the United States. The roster represents the congress community.",
+  "homepageOmittedCountries": ["XK", "ME", "SM", "VA"],
   "countries": [
     {
       "code": "AL",

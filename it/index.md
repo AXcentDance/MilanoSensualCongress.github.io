@@ -42,33 +42,111 @@ Termina il 30 dicembre 2026
 
 Ricevi un promemoria prima che il prezzo salga.
 
-Il mondo balla *a Milano.*
-
-Italia: 27,9% · 31 artisti
-
-Quota per paese · Dati dimostrativi
+Edizione 2026
 
 ### Il nostro congresso *in numeri*
 
-**1.000+** ballerini **50+** nazioni **20+** ore di social
+**1.000+** ballerini **50+** nazioni **70+** artisti ospiti **50+** artisti docenti
 
-UNA COMMUNITY. TANTE BANDIERE.
+#### Paesi più rappresentati
 
-In pista insieme a
+- Italia
+  **27,9%**
+- Svizzera
+  **9%**
+- Germania
+  **≈8,5%**
+- Spagna
+  **≈8,5%**
+- Francia
+  **≈8%**
+- Romania
+  **≈6%**
 
-#### Spagna
+**Mostra altri 41 paesi**
 
-**% dei ballerini**
-
-8,5%
-
-**Artisti che rappresentano il paese**
-
-13
-
-#### Trova la tua bandiera.
-
-Nessun paese trovato. Prova un altro nome o codice paese.
+- Albania
+  **≈0,5%**
+- Andorra
+  **≈0,5%**
+- Armenia
+  **≈0,5%**
+- Austria
+  **≈0,5%**
+- Azerbaigian
+  **≈0,5%**
+- Belgio
+  **2,4%**
+- Bielorussia
+  **≈0,5%**
+- Bulgaria
+  **2,7%**
+- Cechia
+  **≈0,5%**
+- Cipro
+  **≈0,5%**
+- Croazia
+  **≈0,5%**
+- Danimarca
+  **≈0,5%**
+- Estonia
+  **≈0,5%**
+- Finlandia
+  **≈0,5%**
+- Georgia
+  **≈0,5%**
+- Grecia
+  **≈0,5%**
+- Irlanda
+  **≈0,5%**
+- Islanda
+  **≈0,5%**
+- Kazakistan
+  **≈0,5%**
+- Lettonia
+  **≈0,5%**
+- Liechtenstein
+  **≈0,5%**
+- Lituania
+  **≈0,5%**
+- Lussemburgo
+  **≈0,5%**
+- Macedonia del Nord
+  **≈0,5%**
+- Malta
+  **≈0,5%**
+- Moldavia
+  **≈0,5%**
+- Monaco
+  **≈0,5%**
+- Norvegia
+  **≈0,5%**
+- Paesi Bassi
+  **≈0,5%**
+- Polonia
+  **≈0,5%**
+- Portogallo
+  **≈0,5%**
+- Regno Unito
+  **≈4,4%**
+- Russia
+  **≈0,5%**
+- Serbia
+  **≈0,5%**
+- Slovacchia
+  **≈0,5%**
+- Slovenia
+  **≈0,5%**
+- Stati Uniti
+  **2,1%**
+- Svezia
+  **≈0,5%**
+- Turchia
+  **≈0,5%**
+- Ucraina
+  **≈0,5%**
+- Ungheria
+  **≈0,5%**
 
 ### Un congresso per ogni *stile e livello.*
 

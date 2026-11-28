@@ -1,10 +1,9 @@
-"""Country statistics distinguish unknown data from zero and keep a fixed atlas."""
+"""Country statistics distinguish unknown data from zero and keep a compact, bilingual flag roster."""
 from copy import deepcopy
 from decimal import Decimal
 import json
 import math
 from pathlib import Path
-import re
 import sys
 import unittest
 
@@ -42,89 +41,58 @@ class HomeNationsTests(unittest.TestCase):
         self.assertTrue(all(isinstance(count, int) and count >= 0 for count in artist_counts))
         self.assertEqual(sum(artist_counts), 142)
 
-    def test_statistics_precede_the_complete_persistent_flag_picker(self):
-        for language in ('en', 'it'):
-            with self.subTest(language=language):
-                soup = self.rendered(language)
-                panel = soup.select_one('.nations-panel')
-                blocks = panel.find_all('div', recursive=False)
-                self.assertEqual([block['class'] for block in blocks],
-                                 [['nations-passport'], ['nations-directory']])
-                self.assertIsNone(panel.select_one('.nations-back'))
-                directory = panel.select_one('.nations-directory')
-                self.assertNotIn('hidden', directory.attrs)
-                self.assertNotIn('inert', directory.attrs)
-                self.assertEqual(len(directory.select('[data-country]')), len(self.data['countries']))
-                self.assertEqual(panel.select_one('.nations-selected-name').get_text(strip=True),
-                                 self.selected()['name'][language])
+    def test_featured_flags_and_complete_alphabetical_disclosure(self):
+        for lang in ('en', 'it'):
+            with self.subTest(lang=lang):
+                soup = self.rendered(lang)
+                self.assertFalse(soup.select('svg, .nations-story, .nations-atlas, table'))
+                self.assertEqual({li['data-country'] for li in soup.select('.nations-featured li')},
+                                 {'IT', 'CH', 'DE', 'ES', 'FR', 'RO'})
+                self.assertNotIn('open', soup.details.attrs)
+                self.assertIn('41', soup.summary.get_text())
+                self.assertEqual(len(soup.details.select('li')), 41)
+                names = [el.get_text(strip=True) for el in soup.select('details .nations-country-name')]
+                self.assertEqual(names, sorted(names, key=str.casefold))
+                codes = [li['data-country'] for li in soup.select('[data-country]')]
+                omitted = {'XK', 'ME', 'SM', 'VA'}
+                listed = [c for c in self.data['countries'] if c['code'] not in omitted]
+                self.assertCountEqual(codes, [c['code'] for c in listed])
+                for c in listed:
+                    code = c['code']
+                    li = soup.select_one(f'li[data-country="{code}"]')
+                    self.assertEqual(li.img['src'], f'/images/flags/{code.lower()}.webp')
+                    self.assertEqual(li.select_one('.nations-country-name').get_text(strip=True), c['name'][lang])
+                    value = c['statistics']['dancerPercent']
+                    prefix = '' if code in self.data['statisticsConfirmation']['dancerPercent'] else '≈'
+                    self.assertEqual(li.strong.get_text(), prefix + nations.stat_text(value, lang, True))
 
-    def test_mobile_map_keeps_all_countries_with_real_origins_and_no_duplicate_desktop_hooks(self):
-        for language in ('en', 'it'):
-            with self.subTest(language=language):
-                soup = self.rendered(language)
-                mobile = soup.select_one('.nations-mobile')
-                self.assertIsNotNone(mobile.select_one('.nations-pocket-heading p'))
-                self.assertIsNone(mobile.select_one('h2'))
-                pins = mobile.select('[data-mobile-country]')
-                self.assertEqual(len(pins), len(self.data['countries']))
-                self.assertEqual(len(soup.select('[data-country]')), len(self.data['countries']))
-                self.assertEqual({pin['data-mobile-country'] for pin in pins if not pin.has_attr('hidden')},
-                                 set(nations.POCKET_LABELS))
-                self.assertTrue(all(pin.has_attr('disabled') for pin in pins))
-                self.assertEqual([pin['data-mobile-country'] for pin in pins if pin['aria-pressed'] == 'true'], ['IT'])
-                select = mobile.select_one('.nations-pocket-select')
-                self.assertEqual(len(select.select('option')), len(self.data['countries']))
-                self.assertEqual(select.select_one('option[selected]')['value'], 'IT')
-                self.assertEqual(mobile.select_one('label')['for'], select['id'])
-                self.assertEqual(len(mobile.select('noscript .nations-pocket-table tbody tr')), len(self.data['countries']))
-                for country in self.data['countries']:
-                    leader = mobile.select_one(f'[data-mobile-leader="{country["code"]}"] line')
-                    origin, _ = nations.route_origin(country)
-                    self.assertAlmostEqual(float(leader['x2']), origin[0] - nations.POCKET_CROP[0])
-                    self.assertAlmostEqual(float(leader['y2']), origin[1] - nations.POCKET_CROP[1])
-
-    def test_mobile_statistics_localize_and_only_label_demo_figures_as_preview(self):
-        italy = next(country for country in self.data['countries'] if country['code'] == 'IT')
-        for language, decimal in [('en', '12.5%'), ('it', '12,5%')]:
-            for value, expected in [(0, '0%'), (12.5, decimal), (None, nations.COPY[language]['pending'])]:
-                with self.subTest(language=language, value=value):
-                    italy['statistics']['dancerPercent'] = value
-                    mobile = self.rendered(language).select_one('.nations-mobile')
-                    pin = mobile.select_one('[data-mobile-country="IT"]')
-                    self.assertEqual(pin.select_one('strong').get_text(), '—' if value is None else expected)
-                    self.assertIn(expected, pin['aria-label'])
-                    self.assertIn(expected, mobile.select_one('.nations-pocket-status').get_text())
-                    self.assertIn(nations.COPY[language]['pocketDemo'], mobile.select_one('.nations-pocket-note').get_text())
-                    self.assertIn('{country}', mobile['data-mobile-status-template'])
-                    self.assertIn('{percent}', mobile['data-mobile-outside-template'])
+    def test_zero_unknown_and_localized_fraction_stay_distinct(self):
         self.data['statisticsMode'] = 'confirmed'
-        for language in ('en', 'it'):
-            self.assertEqual(self.rendered(language).select_one('.nations-pocket-note').get_text(),
-                             nations.COPY[language]['pocketShare'])
+        for lang, decimal in [('en', '12.5%'), ('it', '12,5%')]:
+            for share, expected in [(0, '0%'), (12.5, decimal), (None, nations.COPY[lang]['pending'])]:
+                with self.subTest(lang=lang, share=share):
+                    self.selected()['statistics']['dancerPercent'] = share
+                    soup = self.rendered(lang)
+                    self.assertEqual(soup.select_one('[data-country="ES"] strong').get_text(), expected)
+                    self.assertNotIn('≈', soup.get_text())
 
-    def test_zero_and_decimal_statistics_are_localized_without_losing_zero(self):
-        for language, decimal in [('en', '12.5%'), ('it', '12,5%')]:
-            for percentage, artists, expected in [(0, 0, '0%'), (12.5, 2, decimal)]:
-                with self.subTest(language=language, percentage=percentage):
-                    self.selected()['statistics'] = {'dancerPercent': percentage, 'guestArtists': artists}
-                    soup = self.rendered(language)
-                    self.assertEqual(soup.select_one('[data-nations-stat="dancers"]').get_text(strip=True), expected)
-                    self.assertEqual(soup.select_one('[data-nations-stat="artists"]').get_text(strip=True), str(artists))
-                    button = soup.select_one('[data-country="ES"]')
-                    self.assertEqual(float(button['data-dancer-percent']), percentage)
-                    self.assertEqual(int(button['data-guest-artists']), artists)
-                    self.assertEqual(soup.select_one('.nations-stats')['aria-live'], 'polite')
+    def test_short_roster_does_not_show_empty_disclosure(self):
+        self.data['countries'] = [c for c in self.data['countries'] if c['code'] in ('US', 'CH')]
+        soup = self.rendered()
+        self.assertEqual(len(soup.select('.nations-featured li')), 2)
+        self.assertIsNone(soup.details)
 
-    def test_unknown_statistics_are_pending_in_both_languages(self):
-        for language, pending in [('en', 'To be confirmed'), ('it', 'Da confermare')]:
-            with self.subTest(language=language):
-                self.selected()['statistics'] = {'dancerPercent': None, 'guestArtists': None}
-                soup = self.rendered(language)
-                values = [value.get_text(strip=True) for value in soup.select('[data-nations-stat]')]
-                self.assertEqual(values, [pending, pending])
-                button = soup.select_one('[data-country="ES"]')
-                self.assertEqual(button['data-dancer-percent'], '')
-                self.assertEqual(button['data-guest-artists'], '')
+    def test_ties_still_use_six_preview_places(self):
+        countries = [c for c in self.data['countries'] if c['statistics']['dancerPercent'] == 0.5]
+        for size in (6, 7, 8):
+            self.data['countries'] = countries[:size]
+            soup = self.rendered()
+            self.assertEqual(len(soup.select('.nations-featured li')), 6)
+            if size == 6:
+                self.assertIsNone(soup.details)
+            else:
+                self.assertEqual(len(soup.details.select('li')), size - 6)
+                self.assertIn('1 more country' if size == 7 else '2 more countries', soup.summary.get_text())
 
     def test_invalid_statistics_cannot_be_published(self):
         original = deepcopy(self.selected())
@@ -140,65 +108,6 @@ class HomeNationsTests(unittest.TestCase):
                 selected['statistics'] = {'dancerPercent': None, 'guestArtists': None, key: invalid}
                 with self.assertRaises(ValueError):
                     self.rendered()
-
-    def test_confirmed_statistics_remain_available_without_javascript(self):
-        for country in self.data['countries']:
-            country['statistics'] = {'dancerPercent': None, 'guestArtists': None}
-        self.selected()['statistics'] = {'dancerPercent': 0, 'guestArtists': 2}
-        for language in ('en', 'it'):
-            with self.subTest(language=language):
-                soup = self.rendered(language)
-                table = soup.select_one('noscript .nations-statistics-table')
-                self.assertIsNotNone(table)
-                self.assertEqual(len(table.select('tbody tr')), 1)
-                cells = [cell.get_text(strip=True) for cell in table.select('tbody tr > *')]
-                self.assertEqual(cells, [self.selected()['name'][language], '0%', '2'])
-
-    def test_on_map_points_preserve_their_precise_origin(self):
-        for point in [(100, 100), nations.MILANO, (24, 24), (776, 596)]:
-            with self.subTest(point=point):
-                origin, approximate = nations.route_origin({'mapPoint': list(point)})
-                self.assertEqual(tuple(origin), point)
-                self.assertFalse(approximate)
-
-    def test_off_map_points_enter_from_the_correct_edge(self):
-        for point, edge in [((-500, 362.42), (0, 24)), ((1800, 362.42), (0, 776)),
-                            ((319.76, -500), (1, 24)), ((319.76, 1600), (1, 596))]:
-            with self.subTest(point=point):
-                origin, approximate = nations.route_origin({'mapPoint': list(point)})
-                self.assertTrue(approximate)
-                self.assertAlmostEqual(origin[edge[0]], edge[1])
-                self.assert_curve_inside_map(origin)
-        origin, approximate = nations.route_origin({'mapPoint': [100, 300], 'offMap': True})
-        self.assertTrue(approximate)
-        self.assertTrue(origin[0] in (24, 776) or origin[1] in (24, 596))
-        self.assert_curve_inside_map(origin)
-
-    def test_compass_directions_need_no_coordinates_or_larger_map(self):
-        for direction in ('N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'):
-            with self.subTest(direction=direction):
-                origin, approximate = nations.route_origin({'mapDirection': direction})
-                self.assertTrue(approximate)
-                self.assertTrue(origin[0] in (24, 776) or origin[1] in (24, 596))
-                if 'N' in direction:
-                    self.assertLess(origin[1], nations.MILANO[1])
-                if 'S' in direction:
-                    self.assertGreater(origin[1], nations.MILANO[1])
-                if 'W' in direction:
-                    self.assertLess(origin[0], nations.MILANO[0])
-                if 'E' in direction:
-                    self.assertGreater(origin[0], nations.MILANO[0])
-                self.assert_curve_inside_map(origin)
-
-    def assert_curve_inside_map(self, origin):
-        coordinates = [float(value) for value in re.findall(r'-?\d+(?:\.\d+)?', nations.curve(origin))]
-        self.assertEqual(coordinates[-2:], list(nations.MILANO))
-        for x, y in zip(coordinates[::2], coordinates[1::2]):
-            self.assertGreaterEqual(x, 24)
-            self.assertLessEqual(x, 776)
-            self.assertGreaterEqual(y, 24)
-            self.assertLessEqual(y, 596)
-
 
 if __name__ == '__main__':
     unittest.main()

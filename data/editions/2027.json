@@ -197,5 +197,60 @@
       "currency": "EUR",
       "confirmedOn": "2026-11-24"
     }
+  },
+  "homepageCommunity": {
+    "referenceEdition": 2026,
+    "nationsDisplay": "50+",
+    "artistHeadlines": {
+      "guestArtistsDisplay": "70+",
+      "teachingArtistsDisplay": "50+",
+      "confirmedOn": "2026-11-28",
+      "source": "Organizer labels for the 2026 homepage figures."
+    },
+    "internationalGuestDancers": {
+      "moreThan": 70,
+      "confirmedOn": "2026-11-28",
+      "source": "Organizer-supplied figure for the homepage community preview."
+    },
+    "scope": "The existing homepage congress-in-numbers summary. Does not establish 2027 attendance or change the map demo data.",
+    "confirmation": {
+      "recordedOn": "2026-10-10",
+      "source": "Organizer request in the project conversation: 50+ Nations.",
+      "confirmedFields": [
+        "nationsDisplay"
+      ]
+    },
+    "countryFiguresUpdate": {
+      "recordedOn": "2026-11-23",
+      "source": "Owner supplied the artist counts and revised the dancer shares and country roster.",
+      "dataSource": "data/community-2026.json",
+      "guestArtists": {
+        "CH": 9,
+        "DE": 7,
+        "FR": 3,
+        "ES": 13,
+        "GB": 6,
+        "RO": 11,
+        "PT": 2,
+        "AM": 3,
+        "AL": 2,
+        "BE": 3,
+        "BG": 1,
+        "US": 0
+      },
+      "dancerPercent": {
+        "IT": 27.9,
+        "CH": 9,
+        "BG": 2.7,
+        "BE": 2.4,
+        "US": 2.1
+      },
+      "scope": "Homepage community display for the 2026 reference edition. Owner-supplied shares are fixed. The remaining estimates have a 0.5% minimum and total 55.9%.",
+      "countryReplacement": {
+        "removed": "BA",
+        "added": "US"
+      },
+      "updatedOn": "2026-11-24"
+    }
   }
 }

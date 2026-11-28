@@ -42,33 +42,111 @@ Ends 30 December 2026
 
 Get a reminder before the price goes up.
 
-The world dances *in Milano.*
-
-Italy: 27.9% · 31 artists
-
-Country share · Preview figures
+2026 edition
 
 ### Our Congress *in Numbers*
 
-**1,000+** dancers **50+** nations **20+** social hours
+**1,000+** dancers **50+** nations **70+** guest artists **50+** teaching artists
 
-ONE COMMUNITY. MANY FLAGS.
+#### Top Countries
 
-On the dance floor with
+- Italy
+  **27.9%**
+- Switzerland
+  **9%**
+- Germany
+  **≈8.5%**
+- Spain
+  **≈8.5%**
+- France
+  **≈8%**
+- Romania
+  **≈6%**
 
-#### Spain
+**Show 41 more countries**
 
-**% of dancers**
-
-8.5%
-
-**Artists representing the country**
-
-13
-
-#### Find your flag.
-
-No countries found. Try another name or country code.
+- Albania
+  **≈0.5%**
+- Andorra
+  **≈0.5%**
+- Armenia
+  **≈0.5%**
+- Austria
+  **≈0.5%**
+- Azerbaijan
+  **≈0.5%**
+- Belarus
+  **≈0.5%**
+- Belgium
+  **2.4%**
+- Bulgaria
+  **2.7%**
+- Croatia
+  **≈0.5%**
+- Cyprus
+  **≈0.5%**
+- Czechia
+  **≈0.5%**
+- Denmark
+  **≈0.5%**
+- Estonia
+  **≈0.5%**
+- Finland
+  **≈0.5%**
+- Georgia
+  **≈0.5%**
+- Greece
+  **≈0.5%**
+- Hungary
+  **≈0.5%**
+- Iceland
+  **≈0.5%**
+- Ireland
+  **≈0.5%**
+- Kazakhstan
+  **≈0.5%**
+- Latvia
+  **≈0.5%**
+- Liechtenstein
+  **≈0.5%**
+- Lithuania
+  **≈0.5%**
+- Luxembourg
+  **≈0.5%**
+- Malta
+  **≈0.5%**
+- Moldova
+  **≈0.5%**
+- Monaco
+  **≈0.5%**
+- Netherlands
+  **≈0.5%**
+- North Macedonia
+  **≈0.5%**
+- Norway
+  **≈0.5%**
+- Poland
+  **≈0.5%**
+- Portugal
+  **≈0.5%**
+- Russia
+  **≈0.5%**
+- Serbia
+  **≈0.5%**
+- Slovakia
+  **≈0.5%**
+- Slovenia
+  **≈0.5%**
+- Sweden
+  **≈0.5%**
+- Türkiye
+  **≈0.5%**
+- Ukraine
+  **≈0.5%**
+- United Kingdom
+  **≈4.4%**
+- United States
+  **2.1%**
 
 ### A congress for every *style and level.*
 
