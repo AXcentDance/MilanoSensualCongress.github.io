@@ -252,5 +252,34 @@
       },
       "updatedOn": "2026-11-24"
     }
-  }
+  },
+  "masterclassOptions": [
+    {
+      "id": "dominican-bachata",
+      "artists": [
+        "Aitor Gomez"
+      ],
+      "durationMinutes": 90,
+      "limitedCapacity": true,
+      "focus": [
+        "body movement",
+        "groundedness",
+        "traditional steps with a modern approach"
+      ]
+    },
+    {
+      "id": "ladystyle",
+      "artists": [
+        "Alba"
+      ]
+    },
+    {
+      "id": "three-masterclasses",
+      "artists": [
+        "Gero y Migle",
+        "Klau y Ros",
+        "Pablo y Raquel"
+      ]
+    }
+  ]
 }

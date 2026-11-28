@@ -178,7 +178,7 @@ Tre incontri
 - Pablo y Raquel
 - Klau y Ros
 
-[Scopri la masterclass](https://milanosensualcongress.com/it/masterclass#three-masterclasses)
+[Scopri la masterclass](https://milanosensualcongress.com/it/masterclass-bachata-partnerwork)
 
 [Prendi il tuo biglietto.](https://lasalsadelbaile.com/MSC2027)
 
@@ -188,7 +188,7 @@ Masterclass
 
 - Alba
 
-[Scopri la masterclass](https://milanosensualcongress.com/it/masterclass#ladystyle)
+[Scopri la masterclass](https://milanosensualcongress.com/it/masterclass-bachata-sensual-lady-style)
 
 [Prendi il tuo biglietto.](https://lasalsadelbaile.com/MSC2027)
 
@@ -198,7 +198,7 @@ Masterclass
 
 - Aitor Gomez
 
-[Scopri la masterclass](https://milanosensualcongress.com/it/masterclass#dominican-bachata)
+[Scopri la masterclass](https://milanosensualcongress.com/it/masterclass-bachata-dominicana)
 
 [Prendi il tuo biglietto.](https://lasalsadelbaile.com/MSC2027)
 

@@ -32,7 +32,7 @@ Gero y Migle Klau y Ros Pablo y Raquel
 
 Three couples. Three masterclasses.
 
-[Ticket information](https://milanosensualcongress.com/masterclass#booking)
+[Bachata partnerwork masterclasses](https://milanosensualcongress.com/bachata-partnerwork-masterclasses)
 
 TICKET OPTION 02
 
@@ -42,7 +42,7 @@ Alba
 
 A dedicated Ladystyle masterclass with Alba.
 
-[Ticket information](https://milanosensualcongress.com/masterclass#booking)
+[Bachata Sensual Lady Style masterclass](https://milanosensualcongress.com/bachata-sensual-lady-style-masterclass)
 
 TICKET OPTION 03
 
@@ -52,7 +52,7 @@ Aitor Gomez
 
 A Dominican Bachata masterclass with Aitor Gomez.
 
-[Ticket information](https://milanosensualcongress.com/masterclass#booking)
+[Dominican Bachata masterclass](https://milanosensualcongress.com/dominican-bachata-masterclass)
 
 2027 TICKET DETAILS
 
@@ -72,7 +72,7 @@ The three masterclasses feature Gero y Migle, Klau y Ros and Pablo y Raquel. Alb
 
 #### Are the class times available?
 
-The congress takes place on 19–21 November 2027 at Devero Hotel. Individual masterclass days, times and durations will be announced.
+The congress takes place on 19–21 November 2027 at Devero Hotel. The Dominican bachata masterclass with Aitor Gomez lasts 90 minutes and has limited capacity. Class days and start times will be announced.
 
 #### What are the prices, and is a Full Pass required?
 

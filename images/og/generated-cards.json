@@ -18,5 +18,35 @@
     },
     "source": "images/artists/gero-migle-bachata-esencia.webp",
     "source_sha256": "e85602ed7f7afaa22adb97ab00e0b1a7d3bfd1ab57d56f4cb406f8e64bd9fc78"
+  },
+  "images/og/msc-2027-aitor-gomez-masterclass-portrait-v01.jpg": {
+    "output_sha256": "f5b68233fbde7f6de68381de0faa5e219b149929b22bb0527b9a27a1863e8505",
+    "recipe": {
+      "jpeg_quality": 4,
+      "max_height_for_wide_cards": 630,
+      "max_width": 1200
+    },
+    "source": "images/artists/msc-2027-aitor-gomez-masterclass-portrait-v01.webp",
+    "source_sha256": "0ffbaa54365c7aa4a2dfdd089cede8dacaad46b9007ff169dbf67ae856437bfe"
+  },
+  "images/og/msc-2027-alba-masterclass-portrait-v02.jpg": {
+    "output_sha256": "3012fd1ef41aab37ab42c7792c716e4ba08f68c9aa6010d0904bb2554308e1c4",
+    "recipe": {
+      "jpeg_quality": 4,
+      "max_height_for_wide_cards": 630,
+      "max_width": 1200
+    },
+    "source": "images/artists/msc-2027-alba-masterclass-portrait-v02.webp",
+    "source_sha256": "546d1c694f872729a4bb216e2135cbc4b3fa2683565d169040b897460d085c58"
+  },
+  "images/og/msc-2027-gero-migle-portrait-v31.jpg": {
+    "output_sha256": "77119bb6956005453f5ab6e59942dc76fdbcbd94a5794014faecadbcde78b5f0",
+    "recipe": {
+      "jpeg_quality": 4,
+      "max_height_for_wide_cards": 630,
+      "max_width": 1200
+    },
+    "source": "images/artists/msc-2027-gero-migle-portrait-v31.webp",
+    "source_sha256": "dfc1ab076897f880b155c8e1b0a8dac4dde7169634eae401592c7c81734fbf02"
   }
 }
