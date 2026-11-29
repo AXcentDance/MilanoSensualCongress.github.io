@@ -7,7 +7,10 @@
       "code": "AL",
       "name": {
         "en": "Albania",
-        "it": "Albania"
+        "it": "Albania",
+        "de": "Albanien",
+        "es": "Albania",
+        "fr": "Albanie"
       },
       "mapPoint": [
         398.56,
@@ -22,7 +25,10 @@
       "code": "AD",
       "name": {
         "en": "Andorra",
-        "it": "Andorra"
+        "it": "Andorra",
+        "de": "Andorra",
+        "es": "Andorra",
+        "fr": "Andorre"
       },
       "mapPoint": [
         257.47,
@@ -37,7 +43,10 @@
       "code": "AM",
       "name": {
         "en": "Armenia",
-        "it": "Armenia"
+        "it": "Armenia",
+        "de": "Armenien",
+        "es": "Armenia",
+        "fr": "Arménie"
       },
       "mapPoint": [
         593.34,
@@ -52,7 +61,10 @@
       "code": "AT",
       "name": {
         "en": "Austria",
-        "it": "Austria"
+        "it": "Austria",
+        "de": "Österreich",
+        "es": "Austria",
+        "fr": "Autriche"
       },
       "mapPoint": [
         374.26,
@@ -67,7 +79,10 @@
       "code": "AZ",
       "name": {
         "en": "Azerbaijan",
-        "it": "Azerbaigian"
+        "it": "Azerbaigian",
+        "de": "Aserbaidschan",
+        "es": "Azerbaiyán",
+        "fr": "Azerbaïdjan"
       },
       "mapPoint": [
         631.32,
@@ -82,7 +97,10 @@
       "code": "BY",
       "name": {
         "en": "Belarus",
-        "it": "Bielorussia"
+        "it": "Bielorussia",
+        "de": "Belarus",
+        "es": "Bielorrusia",
+        "fr": "Biélorussie"
       },
       "mapPoint": [
         447.35,
@@ -97,7 +115,10 @@
       "code": "BE",
       "name": {
         "en": "Belgium",
-        "it": "Belgio"
+        "it": "Belgio",
+        "de": "Belgien",
+        "es": "Bélgica",
+        "fr": "Belgique"
       },
       "mapPoint": [
         296.11,
@@ -112,7 +133,10 @@
       "code": "BG",
       "name": {
         "en": "Bulgaria",
-        "it": "Bulgaria"
+        "it": "Bulgaria",
+        "de": "Bulgarien",
+        "es": "Bulgaria",
+        "fr": "Bulgarie"
       },
       "mapPoint": [
         425.96,
@@ -127,7 +151,10 @@
       "code": "HR",
       "name": {
         "en": "Croatia",
-        "it": "Croazia"
+        "it": "Croazia",
+        "de": "Kroatien",
+        "es": "Croacia",
+        "fr": "Croatie"
       },
       "mapPoint": [
         370.2,
@@ -142,7 +169,10 @@
       "code": "CY",
       "name": {
         "en": "Cyprus",
-        "it": "Cipro"
+        "it": "Cipro",
+        "de": "Zypern",
+        "es": "Chipre",
+        "fr": "Chypre"
       },
       "mapPoint": [
         515.36,
@@ -157,7 +187,10 @@
       "code": "CZ",
       "name": {
         "en": "Czechia",
-        "it": "Cechia"
+        "it": "Cechia",
+        "de": "Tschechien",
+        "es": "Chequia",
+        "fr": "Tchéquie"
       },
       "mapPoint": [
         362.07,
@@ -172,7 +205,10 @@
       "code": "DK",
       "name": {
         "en": "Denmark",
-        "it": "Danimarca"
+        "it": "Danimarca",
+        "de": "Dänemark",
+        "es": "Dinamarca",
+        "fr": "Danemark"
       },
       "mapPoint": [
         355.53,
@@ -187,7 +223,10 @@
       "code": "EE",
       "name": {
         "en": "Estonia",
-        "it": "Estonia"
+        "it": "Estonia",
+        "de": "Estland",
+        "es": "Estonia",
+        "fr": "Estonie"
       },
       "mapPoint": [
         425.68,
@@ -202,7 +241,10 @@
       "code": "FI",
       "name": {
         "en": "Finland",
-        "it": "Finlandia"
+        "it": "Finlandia",
+        "de": "Finnland",
+        "es": "Finlandia",
+        "fr": "Finlande"
       },
       "mapPoint": [
         426.13,
@@ -217,7 +259,10 @@
       "code": "FR",
       "name": {
         "en": "France",
-        "it": "Francia"
+        "it": "Francia",
+        "de": "Frankreich",
+        "es": "Francia",
+        "fr": "France"
       },
       "mapPoint": [
         278.32,
@@ -232,7 +277,10 @@
       "code": "GE",
       "name": {
         "en": "Georgia",
-        "it": "Georgia"
+        "it": "Georgia",
+        "de": "Georgien",
+        "es": "Georgia",
+        "fr": "Géorgie"
       },
       "mapPoint": [
         590.91,
@@ -247,7 +295,10 @@
       "code": "DE",
       "name": {
         "en": "Germany",
-        "it": "Germania"
+        "it": "Germania",
+        "de": "Deutschland",
+        "es": "Alemania",
+        "fr": "Allemagne"
       },
       "mapPoint": [
         357.34,
@@ -262,7 +313,10 @@
       "code": "GR",
       "name": {
         "en": "Greece",
-        "it": "Grecia"
+        "it": "Grecia",
+        "de": "Griechenland",
+        "es": "Grecia",
+        "fr": "Grèce"
       },
       "mapPoint": [
         431.28,
@@ -277,7 +331,10 @@
       "code": "HU",
       "name": {
         "en": "Hungary",
-        "it": "Ungheria"
+        "it": "Ungheria",
+        "de": "Ungarn",
+        "es": "Hungría",
+        "fr": "Hongrie"
       },
       "mapPoint": [
         393.1,
@@ -292,7 +349,10 @@
       "code": "IS",
       "name": {
         "en": "Iceland",
-        "it": "Islanda"
+        "it": "Islanda",
+        "de": "Island",
+        "es": "Islandia",
+        "fr": "Islande"
       },
       "mapPoint": [
         222.24,
@@ -307,7 +367,10 @@
       "code": "IE",
       "name": {
         "en": "Ireland",
-        "it": "Irlanda"
+        "it": "Irlanda",
+        "de": "Irland",
+        "es": "Irlanda",
+        "fr": "Irlande"
       },
       "mapPoint": [
         238.89,
@@ -322,7 +385,10 @@
       "code": "IT",
       "name": {
         "en": "Italy",
-        "it": "Italia"
+        "it": "Italia",
+        "de": "Italien",
+        "es": "Italia",
+        "fr": "Italie"
       },
       "mapPoint": [
         340.74,
@@ -337,7 +403,10 @@
       "code": "KZ",
       "name": {
         "en": "Kazakhstan",
-        "it": "Kazakistan"
+        "it": "Kazakistan",
+        "de": "Kasachstan",
+        "es": "Kazajistán",
+        "fr": "Kazakhstan"
       },
       "mapPoint": [
         699.12,
@@ -352,7 +421,10 @@
       "code": "XK",
       "name": {
         "en": "Kosovo",
-        "it": "Kosovo"
+        "it": "Kosovo",
+        "de": "Kosovo",
+        "es": "Kosovo",
+        "fr": "Kosovo"
       },
       "mapPoint": [
         409.08,
@@ -367,7 +439,10 @@
       "code": "LV",
       "name": {
         "en": "Latvia",
-        "it": "Lettonia"
+        "it": "Lettonia",
+        "de": "Lettland",
+        "es": "Letonia",
+        "fr": "Lettonie"
       },
       "mapPoint": [
         423.84,
@@ -382,7 +457,10 @@
       "code": "LI",
       "name": {
         "en": "Liechtenstein",
-        "it": "Liechtenstein"
+        "it": "Liechtenstein",
+        "de": "Liechtenstein",
+        "es": "Liechtenstein",
+        "fr": "Liechtenstein"
       },
       "mapPoint": [
         324.53,
@@ -397,7 +475,10 @@
       "code": "LT",
       "name": {
         "en": "Lithuania",
-        "it": "Lituania"
+        "it": "Lituania",
+        "de": "Litauen",
+        "es": "Lituania",
+        "fr": "Lituanie"
       },
       "mapPoint": [
         432.45,
@@ -412,7 +493,10 @@
       "code": "LU",
       "name": {
         "en": "Luxembourg",
-        "it": "Lussemburgo"
+        "it": "Lussemburgo",
+        "de": "Luxemburg",
+        "es": "Luxemburgo",
+        "fr": "Luxembourg"
       },
       "mapPoint": [
         305.25,
@@ -427,7 +511,10 @@
       "code": "MT",
       "name": {
         "en": "Malta",
-        "it": "Malta"
+        "it": "Malta",
+        "de": "Malta",
+        "es": "Malta",
+        "fr": "Malte"
       },
       "mapPoint": [
         352.73,
@@ -442,7 +529,10 @@
       "code": "MD",
       "name": {
         "en": "Moldova",
-        "it": "Moldavia"
+        "it": "Moldavia",
+        "de": "Republik Moldau",
+        "es": "Moldavia",
+        "fr": "Moldavie"
       },
       "mapPoint": [
         464.06,
@@ -457,7 +547,10 @@
       "code": "MC",
       "name": {
         "en": "Monaco",
-        "it": "Monaco"
+        "it": "Monaco",
+        "de": "Monaco",
+        "es": "Mónaco",
+        "fr": "Monaco"
       },
       "mapPoint": [
         304.01,
@@ -472,7 +565,10 @@
       "code": "ME",
       "name": {
         "en": "Montenegro",
-        "it": "Montenegro"
+        "it": "Montenegro",
+        "de": "Montenegro",
+        "es": "Montenegro",
+        "fr": "Monténégro"
       },
       "mapPoint": [
         394.19,
@@ -487,7 +583,10 @@
       "code": "NL",
       "name": {
         "en": "Netherlands",
-        "it": "Paesi Bassi"
+        "it": "Paesi Bassi",
+        "de": "Niederlande",
+        "es": "Países Bajos",
+        "fr": "Pays-Bas"
       },
       "mapPoint": [
         302.98,
@@ -502,7 +601,10 @@
       "code": "MK",
       "name": {
         "en": "North Macedonia",
-        "it": "Macedonia del Nord"
+        "it": "Macedonia del Nord",
+        "de": "Nordmazedonien",
+        "es": "Macedonia del Norte",
+        "fr": "Macédoine du Nord"
       },
       "mapPoint": [
         411.31,
@@ -517,7 +619,10 @@
       "code": "NO",
       "name": {
         "en": "Norway",
-        "it": "Norvegia"
+        "it": "Norvegia",
+        "de": "Norwegen",
+        "es": "Noruega",
+        "fr": "Norvège"
       },
       "mapPoint": [
         350.84,
@@ -532,7 +637,10 @@
       "code": "PL",
       "name": {
         "en": "Poland",
-        "it": "Polonia"
+        "it": "Polonia",
+        "de": "Polen",
+        "es": "Polonia",
+        "fr": "Pologne"
       },
       "mapPoint": [
         406.59,
@@ -547,7 +655,10 @@
       "code": "PT",
       "name": {
         "en": "Portugal",
-        "it": "Portogallo"
+        "it": "Portogallo",
+        "de": "Portugal",
+        "es": "Portugal",
+        "fr": "Portugal"
       },
       "mapPoint": [
         168.25,
@@ -562,7 +673,10 @@
       "code": "RO",
       "name": {
         "en": "Romania",
-        "it": "Romania"
+        "it": "Romania",
+        "de": "Rumänien",
+        "es": "Rumanía",
+        "fr": "Roumanie"
       },
       "mapPoint": [
         446.29,
@@ -577,7 +691,10 @@
       "code": "RU",
       "name": {
         "en": "Russia",
-        "it": "Russia"
+        "it": "Russia",
+        "de": "Russland",
+        "es": "Rusia",
+        "fr": "Russie"
       },
       "mapPoint": [
         503.89,
@@ -592,7 +709,10 @@
       "code": "SM",
       "name": {
         "en": "San Marino",
-        "it": "San Marino"
+        "it": "San Marino",
+        "de": "San Marino",
+        "es": "San Marino",
+        "fr": "Saint-Marin"
       },
       "mapPoint": [
         342.29,
@@ -607,7 +727,10 @@
       "code": "RS",
       "name": {
         "en": "Serbia",
-        "it": "Serbia"
+        "it": "Serbia",
+        "de": "Serbien",
+        "es": "Serbia",
+        "fr": "Serbie"
       },
       "mapPoint": [
         403.4,
@@ -622,7 +745,10 @@
       "code": "SK",
       "name": {
         "en": "Slovakia",
-        "it": "Slovacchia"
+        "it": "Slovacchia",
+        "de": "Slowakei",
+        "es": "Eslovaquia",
+        "fr": "Slovaquie"
       },
       "mapPoint": [
         379.48,
@@ -637,7 +763,10 @@
       "code": "SI",
       "name": {
         "en": "Slovenia",
-        "it": "Slovenia"
+        "it": "Slovenia",
+        "de": "Slowenien",
+        "es": "Eslovenia",
+        "fr": "Slovénie"
       },
       "mapPoint": [
         359.5,
@@ -652,7 +781,10 @@
       "code": "ES",
       "name": {
         "en": "Spain",
-        "it": "Spagna"
+        "it": "Spagna",
+        "de": "Spanien",
+        "es": "España",
+        "fr": "Espagne"
       },
       "mapPoint": [
         213.34,
@@ -667,7 +799,10 @@
       "code": "SE",
       "name": {
         "en": "Sweden",
-        "it": "Svezia"
+        "it": "Svezia",
+        "de": "Schweden",
+        "es": "Suecia",
+        "fr": "Suède"
       },
       "mapPoint": [
         389.52,
@@ -682,7 +817,10 @@
       "code": "CH",
       "name": {
         "en": "Switzerland",
-        "it": "Svizzera"
+        "it": "Svizzera",
+        "de": "Schweiz",
+        "es": "Suiza",
+        "fr": "Suisse"
       },
       "mapPoint": [
         309.52,
@@ -697,7 +835,10 @@
       "code": "TR",
       "name": {
         "en": "Türkiye",
-        "it": "Turchia"
+        "it": "Turchia",
+        "de": "Türkei",
+        "es": "Turquía",
+        "fr": "Turquie"
       },
       "mapPoint": [
         504.11,
@@ -712,7 +853,10 @@
       "code": "UA",
       "name": {
         "en": "Ukraine",
-        "it": "Ucraina"
+        "it": "Ucraina",
+        "de": "Ukraine",
+        "es": "Ucrania",
+        "fr": "Ukraine"
       },
       "mapPoint": [
         470.92,
@@ -727,7 +871,10 @@
       "code": "GB",
       "name": {
         "en": "United Kingdom",
-        "it": "Regno Unito"
+        "it": "Regno Unito",
+        "de": "Vereinigtes Königreich",
+        "es": "Reino Unido",
+        "fr": "Royaume-Uni"
       },
       "mapPoint": [
         269.34,
@@ -742,7 +889,10 @@
       "code": "US",
       "name": {
         "en": "United States",
-        "it": "Stati Uniti"
+        "it": "Stati Uniti",
+        "de": "Vereinigte Staaten",
+        "es": "Estados Unidos",
+        "fr": "États-Unis"
       },
       "mapDirection": "W",
       "statistics": {
@@ -754,7 +904,10 @@
       "code": "VA",
       "name": {
         "en": "Vatican City",
-        "it": "Città del Vaticano"
+        "it": "Città del Vaticano",
+        "de": "Vatikanstadt",
+        "es": "Ciudad del Vaticano",
+        "fr": "État de la Cité du Vatican"
       },
       "mapPoint": [
         340.34,

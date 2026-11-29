@@ -111,7 +111,14 @@ for (const copy of [
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1), 'The redesigned venue does not introduce horizontal page overflow').toBe(true);
     const overflowing = await section.locator('h2, h3, h4, p, small, figcaption, a, time, .venue-transfer-bus').evaluateAll(elements => elements.filter(element => {
       const bounds = element.getBoundingClientRect();
-      return bounds.width > 0 && bounds.height > 0 && (bounds.left < -1 || bounds.right > document.documentElement.clientWidth + 1 || element.scrollWidth > element.clientWidth + 1);
+      if (!bounds.width || !bounds.height) return false;
+      if (bounds.left < -1 || bounds.right > document.documentElement.clientWidth + 1) return true;
+      // Inline links have no clientWidth. Check their visible position inside the caption.
+      if (getComputedStyle(element).display === 'inline') {
+        const parent = element.parentElement.getBoundingClientRect();
+        return bounds.left < parent.left - 1 || bounds.right > parent.right + 1;
+      }
+      return element.scrollWidth > element.clientWidth + 1;
     }).map(element => element.textContent.trim()));
     expect(overflowing, 'The venue title, facts and links remain readable inside the viewport').toEqual([]);
     expect(errors).toEqual([]);
@@ -160,10 +167,5 @@ for (const path of ['/', '/it/']) {
     await expect(section.locator('.jnj-note')).toHaveCount(0);
     const date = page.locator('.premiere-date-line');
     expect(await date.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
-    if (page.viewportSize().width >= 1000) {
-      const signup = await page.locator('#early-bird').boundingBox();
-      const artists = await page.locator('#artist-showcase').boundingBox();
-      expect(signup.x + signup.width).toBeLessThan(artists.x);
-    }
   });
 }

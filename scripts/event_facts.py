@@ -1,7 +1,7 @@
 """Read the retained 2026 congress facts from visitor-visible sources.
 
-The English homepage owns language-independent event facts; the Italian
-homepage owns its translated statistics. Price amounts/deadlines remain owned
+The English homepage owns language-independent event facts. Each localized
+homepage supplies its translated statistics. Price amounts/deadlines remain owned
 and checked by update_price.py. The confirmed 2027 announcement is separate in
 edition_facts.py; these legacy offers/statistics must not become 2027 facts.
 """
@@ -12,6 +12,7 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from generation_support import GenerationError, read_page
 from iso_dates import iso_datetime
+from site_files import HOMEPAGES
 
 SITE = 'https://milanosensualcongress.com'
 EVENT_ID = SITE + '/#event'
@@ -118,19 +119,26 @@ def statistics(soup, source):
 def load_current_facts(root):
     root = Path(root)
     home = read_page(root / 'index.html')
-    italian = read_page(root / 'it/index.html')
     event = one_definition(home, 'index.html', EVENT_ID)
     core = core_event(event, 'index.html')
-    translated = core_event(one_definition(italian, 'it/index.html', EVENT_ID), 'it/index.html')
-    for field, value in core.items():
-        if translated[field] != value:
-            raise GenerationError(f'it/index.html: congress {field} disagrees with index.html')
-    stats = {language: statistics(soup, source) for language, soup, source in [
-        ('en', home, 'index.html'), ('it', italian, 'it/index.html')]}
-    # Compare quantities without imposing a fixed audience size or number of facts.
-    quantities = lambda text: [re.sub(r'[.,]', '', n) for n in re.findall(r'\d[\d.,]*\+?', text)]
-    if quantities(stats['en']) != quantities(stats['it']):
-        raise GenerationError('it/index.html: congress statistics quantities disagree with index.html')
+    stats = {'en': statistics(home, 'index.html')}
+
+    def quantities(text):
+        # Locale thousands separators include the narrow nonbreaking space in French.
+        text = re.sub(r'(?<=\d)[\u00a0\u202f](?=\d)', '', text)
+        return [re.sub(r'[.,]', '', n) for n in re.findall(r'\d[\d.,]*\+?', text)]
+
+    for language, file in HOMEPAGES.items():
+        if language == 'en' or (language != 'it' and not (root / file).exists()):
+            continue
+        page = read_page(root / file)
+        translated = core_event(one_definition(page, file, EVENT_ID), file)
+        for field, value in core.items():
+            if translated[field] != value:
+                raise GenerationError(f'{file}: congress {field} disagrees with index.html')
+        stats[language] = statistics(page, file)
+        if quantities(stats['en']) != quantities(stats[language]):
+            raise GenerationError(f'{file}: congress statistics quantities disagree with index.html')
     offer = event.get('offers')
     ticket_url = required(offer, 'url', 'index.html congress offers')
     if not ticket_url.startswith('https://'):

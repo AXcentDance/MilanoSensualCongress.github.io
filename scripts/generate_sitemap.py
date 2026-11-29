@@ -1,6 +1,6 @@
 import os
 from pathlib import Path
-from site_files import classified_pages, page_url_path
+from site_files import LOCALES, classified_pages, page_language, page_url_path
 import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape, quoteattr
 from generation_support import GenerationError, read_page, run_generator, verify_outputs, write_outputs
@@ -99,7 +99,7 @@ def get_hreflang_links(filepath, soup=None):
     """Read explicit hreflang URLs from the page head.
 
     Translated pages often use different slugs, so filesystem-name matching is
-    not sufficient to pair English and Italian URLs in the sitemap.
+    not sufficient to group translated URLs in the sitemap.
     """
     links = {}
     try:
@@ -111,7 +111,7 @@ def get_hreflang_links(filepath, soup=None):
                 continue
             lang = link.get('hreflang', '').lower()
             href = link.get('href', '').strip()
-            if lang in {'en', 'it', 'x-default'} and href.startswith(DOMAIN):
+            if (lang in LOCALES or lang == 'x-default') and href.startswith(DOMAIN):
                 links[lang] = href
     except Exception as error:
         raise GenerationError(f'Cannot extract sitemap language links from {filepath}: {error}') from error
@@ -142,12 +142,8 @@ def render_outputs(check=False):
     for filepath in all_files:
         rel_path = os.path.relpath(filepath, ROOT_DIR).replace(os.sep, '/')
         
-        if rel_path.startswith('it/'):
-            key = rel_path[3:] 
-            lang = 'it'
-        else:
-            key = rel_path
-            lang = 'en'
+        lang = page_language(rel_path)
+        key = rel_path if lang == 'en' else rel_path.split('/', 1)[1]
             
         if key not in page_map:
             page_map[key] = {}
@@ -173,22 +169,15 @@ def render_outputs(check=False):
             
             # Prefer the page's explicit hreflang declarations. This preserves
             # language pairing when translated pages use localized slugs.
-            explicit_hreflangs = get_hreflang_links(filepath, parsed_pages[filepath])
-            if explicit_hreflangs:
-                for hreflang in ('en', 'x-default', 'it'):
-                    href = explicit_hreflangs.get(hreflang)
-                    if href:
-                        xml_output += f'    <xhtml:link rel="alternate" hreflang="{hreflang}" href={quoteattr(href)} />\n'
-            else:
-                if 'en' in variants:
-                    en_url = DOMAIN + get_url_path(variants['en'])
-                    xml_output += f'    <xhtml:link rel="alternate" hreflang="en" href={quoteattr(en_url)} />\n'
-                    xml_output += f'    <xhtml:link rel="alternate" hreflang="x-default" href={quoteattr(en_url)} />\n'
+            links = get_hreflang_links(filepath, parsed_pages[filepath])
+            if not links:
+                links = {code: DOMAIN + get_url_path(file) for code, file in variants.items()}
+                if 'en' in links:
+                    links['x-default'] = links['en']
+            for code in ('en', 'x-default', *(code for code in LOCALES if code != 'en')):
+                if code in links:
+                    xml_output += f'    <xhtml:link rel="alternate" hreflang="{code}" href={quoteattr(links[code])} />\n'
 
-                if 'it' in variants:
-                    it_url = DOMAIN + get_url_path(variants['it'])
-                    xml_output += f'    <xhtml:link rel="alternate" hreflang="it" href={quoteattr(it_url)} />\n'
-                
             # Images
             page_images = get_page_images(filepath, parsed_pages[filepath])
             for img in page_images:

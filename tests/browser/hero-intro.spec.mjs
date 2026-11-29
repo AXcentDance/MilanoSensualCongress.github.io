@@ -1,4 +1,7 @@
 import { test, expect } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+
+const { websiteTicketDestination } = JSON.parse(readFileSync(new URL('../../data/editions/2027.json', import.meta.url), 'utf8'));
 
 test.beforeEach(async ({ context }) => {
   await context.route('https://**/*', route => route.fulfill({ status: 200, contentType: 'text/plain', body: '' }));
@@ -18,13 +21,14 @@ for (const path of ['/', '/it/']) {
       'Miguel y Sunsire', 'Pablo y Raquel', 'Gero y Migle', 'Cristian y Gabriella', 'Agustin y Alba',
       'Nacho y Silvia', 'Klau y Ros', 'Luis y Andrea', 'David y Ines', 'Aitor',
     ]);
-    for (const img of await hero.locator('img').all()) {
+    for (const img of await hero.locator('img:visible').all()) {
+      await img.scrollIntoViewIfNeeded();
       await expect.poll(() => img.evaluate(image => image.complete && image.naturalWidth > 0)).toBe(true);
     }
-    await cards.first().hover();
+    if (await cards.first().isVisible()) await cards.first().hover();
     await page.waitForTimeout(350);
     expect(mediaRequests).toEqual([]);
-    const clipped = await hero.locator('h1, h2, h3, .premiere-eyebrow, .premiere-date p, .premiere-venue, a').evaluateAll(items => items.filter(item => {
+    const clipped = await hero.locator('h1, h2:not(.sr-only), h3, .premiere-eyebrow, .premiere-date-line, .premiere-venue, a').evaluateAll(items => items.filter(item => {
       const box = item.getBoundingClientRect();
       return box.left < -1 || box.right > innerWidth + 1 || item.scrollWidth > item.clientWidth + 1;
     }).map(item => item.textContent.trim()));
@@ -33,33 +37,6 @@ for (const path of ['/', '/it/']) {
     await ticket.focus();
     expect(await ticket.evaluate(el => parseFloat(getComputedStyle(el).outlineWidth))).toBeGreaterThanOrEqual(2);
     await ticket.press('Enter');
-    await expect(page).toHaveURL(new RegExp(`${path === '/it/' ? '/it' : ''}/tickets/?$`));
-  });
-}
-
-for (const path of ['/', '/it/']) {
-  test(`${path}: seven tricolour stars move without a visible control and respect reduced motion`, async ({ page }) => {
-    await page.emulateMedia({ reducedMotion: 'no-preference' });
-    await page.goto(path);
-    const strip = page.locator('.premiere-stars');
-    await expect(strip.locator('.premiere-star')).toHaveCount(7);
-    const trailColoursMatch = await strip.locator('.premiere-star').evaluateAll(stars => stars.every(star => {
-      const trail = star.querySelector('.premiere-star-trail');
-      const id = trail.getAttribute('fill').slice(5, -1);
-      const stops = document.getElementById(id).querySelectorAll('stop');
-      return [...stops].every(stop => stop.getAttribute('stop-color') === star.lastElementChild.getAttribute('fill'));
-    }));
-    expect(trailColoursMatch).toBe(true);
-    const star = strip.locator('.premiere-star').first();
-    await expect(strip.locator('button')).toHaveCount(0);
-    await expect(page.locator('.premiere-eyebrow')).toHaveCount(0);
-    const first = await star.evaluate(el => getComputedStyle(el).transform);
-    await expect.poll(() => star.evaluate(el => getComputedStyle(el).transform)).not.toBe(first);
-    const headingBox = await page.locator('h1').boundingBox();
-    const stripBox = await strip.boundingBox();
-    expect(stripBox.y).toBeGreaterThanOrEqual(headingBox.y + headingBox.height);
-    await page.emulateMedia({ reducedMotion: 'reduce' });
-    await expect(star).toHaveCSS('animation-name', 'none');
-    await expect(page.locator('.premiere-media video')).toHaveCount(0);
+    await expect(page).toHaveURL(websiteTicketDestination.url);
   });
 }

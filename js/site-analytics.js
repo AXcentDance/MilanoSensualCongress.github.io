@@ -43,7 +43,8 @@
       window.gtag('config', measurementId, {
         page_location: reportingUrl(location.href, true),
         page_referrer: reportingUrl(document.referrer),
-        content_group: document.documentElement.lang.startsWith('it') ? 'Italian' : 'English',
+        content_group: ({ en: 'English', de: 'German', es: 'Spanish', it: 'Italian', fr: 'French' }
+          [document.documentElement.lang.split('-')[0]] || 'English'),
         allow_google_signals: false,
         allow_ad_personalization_signals: false,
         cookie_expires: 180 * 24 * 60 * 60,
@@ -98,7 +99,7 @@
   window.mscAnalytics = {
     // Called only after Apps Script has confirmed that the reminder was saved.
     trackReminder(source) {
-      if (!['Home - EN', 'Home - IT', 'Tickets - EN', 'Tickets - IT'].includes(source)) return;
+      if (!['Home - EN', 'Home - DE', 'Home - ES', 'Home - IT', 'Home - FR', 'Tickets - EN', 'Tickets - IT'].includes(source)) return;
       trackGoogleEvent('generate_lead', { lead_type: 'price_reminder', form_id: 'reminder-form', source });
       if (startMetaPixel()) window.fbq('track', 'Lead', {
         content_name: 'Price increase reminder', content_category: 'Email reminder', source

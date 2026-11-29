@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 
 from event_facts import ADDRESS_FIELDS, ORGANIZATION_ID, SITE, definitions, entities, required
 from generation_support import GenerationError, read_page
+from site_files import HOMEPAGES, page_url_path
 
 EDITION_PATH = Path('data/editions/2027.json')
 EDITION_EVENT_ID = SITE + '/#event-2027'
@@ -21,7 +22,7 @@ def load_announced_edition(root):
     root = Path(root)
     source = root / EDITION_PATH
     if not source.exists():
-        for page in ('index.html', 'it/index.html'):
+        for page in HOMEPAGES.values():
             if (root / page).exists() and any(node.get('@id') == EDITION_EVENT_ID
                                             for node in entities(read_page(root / page), page)):
                 raise GenerationError(f'{EDITION_PATH}: missing source for the announced edition')
@@ -101,7 +102,7 @@ def check_edition_page(page, soup, edition):
     """Compare every announcement copy; homepages must expose its real dates."""
     errors = []
     matches = definitions(soup, page, edition['eventId'])
-    homepage = page in ('index.html', 'it/index.html')
+    homepage = page in HOMEPAGES.values()
     if len(matches) > 1 or (homepage and len(matches) != 1):
         errors.append(f'{page}: expected one announced-edition DanceEvent definition')
     expected = schema_event(edition)
@@ -115,7 +116,7 @@ def check_edition_page(page, soup, edition):
                 errors.append(f'{page}: announced edition must not imply confirmed {field}')
     if not homepage:
         return errors
-    canonical = SITE + ('/it/' if page.startswith('it/') else '/')
+    canonical = SITE + page_url_path(page)
     pages = definitions(soup, page, canonical + '#webpage')
     if len(pages) != 1 or pages[0].get('mainEntity') != {'@id': edition['eventId']}:
         errors.append(f'{page}: homepage mainEntity must identify the announced edition')

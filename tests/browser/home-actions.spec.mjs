@@ -38,11 +38,13 @@ for (const path of ['/', '/it/']) {
         await expect(surface).not.toHaveCSS('transform', 'none');
         const after = await link.boundingBox();
         for (const dimension of ['x', 'y', 'width', 'height']) expect(Math.abs(after[dimension] - before[dimension]), `The clickable ${dimension} remains stable`).toBeLessThan(1);
+        // Keep the page open after this click so the released style can be inspected.
+        // The final action below separately checks navigation to the ticket seller.
+        await link.evaluate(el => el.addEventListener('click', event => event.preventDefault(), { once: true }));
         await page.mouse.down();
         await expect.poll(() => surface.evaluate(el => new DOMMatrix(getComputedStyle(el).transform).m42)).toBeGreaterThan(.5);
-        // Release outside the link; navigation is checked separately with the keyboard.
-        await page.mouse.move(0, 0);
         await page.mouse.up();
+        await page.mouse.move(0, 0);
         await expect(surface).toHaveCSS('transform', 'none');
       }
       expect(await link.evaluate(el => [...el.querySelectorAll('.premiere-entry-copy, .premiere-entry-label')].every(child => child.scrollWidth <= child.clientWidth + 1)), 'Ticket text fits its surface').toBe(true);

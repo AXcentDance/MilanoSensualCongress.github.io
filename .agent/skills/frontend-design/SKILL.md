@@ -12,7 +12,8 @@ files, palette, typography, and shared components, and the
 Keep layout changes proportional to the issue; do not redesign for novelty.
 Use the existing stack described in [delivery](../../rules/delivery.md).
 
-Implement and inspect both languages at the brand rule's required widths.
+Implement and inspect English at the brand rule's required widths. Extend the
+design and checks to all four translations when the owner asks to push.
 Let navigation breakpoints follow the space its links actually need. Check logo proportions,
 text wrapping, tap targets, keyboard focus, reduced motion, and horizontal
 overflow. Test open menus and controls as well as the initial screen.

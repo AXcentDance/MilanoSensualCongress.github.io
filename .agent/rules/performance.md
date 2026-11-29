@@ -7,17 +7,19 @@ trigger: always_on
 ## Measured acceptance
 
 Target at least 95/100 in each Lighthouse category: Performance, Accessibility,
-Best Practices, and SEO, on every indexable English and Italian page. For a
-completed change set, run browser and Lighthouse checks on **affected pages**:
-the changed pages plus every page or view whose rendering or behavior depends
+Best Practices, and SEO, on every indexable page in each language. Follow the
+[website language workflow](delivery.md#website-languages) for scope. Check
+the affected English pages during editing. For a requested push, browser and
+Lighthouse checks cover all **affected pages** across the five languages. This
+includes changed pages and every page or view whose rendering or behavior depends
 on the changed assets, scripts, styles, navigation, or generated output. Include
 translated counterparts and affected interaction states. Determine this scope
 from references, dependencies and the actual output diff, not HTML filenames
 alone. Keep all three device profiles; functional browser checks use all three
 browser engines for affected behavior.
 
-A homepage-only video change needs the English and Italian homepages; it does
-not require auditing unrelated articles or hotel views. A font, stylesheet or
+A homepage-only video change needs the English homepage during editing and all
+five homepages for the requested push. A font, stylesheet or
 loader used throughout the site needs site-wide coverage. Inspect uncertain
 dependencies first; use full coverage if their impact cannot be safely bounded.
 Do not rerun unchanged, passing page checks without a relevant dependency change
@@ -92,6 +94,10 @@ require a duplicate passing run.
 The owner requested these protections on 30 September 2026 for the live site,
 the 2027 edition, and future work. Preserve them when replacing media or
 redesigning a page; an edition change must not silently restore heavier loading.
+
+During English-only editing, apply generated output only to the affected English
+pages. Use the per-page renderer for a draft when the full command would also
+write translated pages. Run those multilingual builds when preparing the push.
 
 - Decorative hero videos show a lightweight responsive poster first and choose
   a bounded source for the screen and available connection information. Keep a

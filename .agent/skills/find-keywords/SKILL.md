@@ -1,6 +1,6 @@
 ---
 name: find-keywords
-description: Research and map English and Italian Bachata event search intent to existing or proposed site pages; use when keyword strategy or research is requested.
+description: Research and map Bachata event search intent in the website languages to existing or proposed site pages; use when keyword strategy or research is requested.
 ---
 
 # Keyword research
@@ -15,7 +15,7 @@ Map each distinct visitor intent to the most relevant current page. Extend a
 page when it already answers that intent; propose a new one when it adds useful
 information. Overlapping words alone do not prove cannibalization.
 
-Use natural English and Italian, including accurate Bachata congress, workshop,
+Use natural wording in each [website language](../../rules/delivery.md#website-languages), including accurate Bachata congress, workshop,
 festival, Milan, Italy, and travel context where relevant. Do not force several
 keywords into every title, H1, description, or image alt. Do not use density or
 minimum word-count quotas.

@@ -102,11 +102,11 @@ for (const prefix of ['', '/it']) {
     await expect(page.locator('#edition-facts')).toContainText('2027');
     await expect(page.locator('.e27-preview')).toHaveCount(0);
     await expect(page.locator('nav.e27-nav')).toBeVisible();
-    await expect(page.locator('.premiere-star').first()).toHaveCSS('animation-name', 'none');
+    await expect(page.locator('.premiere-hero .premiere-stars')).toHaveCount(0);
     await expect(page.locator('.e27-motion-toggle')).toHaveCount(0);
     await expect(page.locator('body')).not.toHaveClass(/e27-motion-on/);
     await expect(page.locator('.premiere-hero video')).toHaveCount(0);
-    if (await page.evaluate(() => matchMedia('(hover: hover)').matches)) {
+    if (await page.locator('.e27-artist').first().isVisible() && await page.evaluate(() => matchMedia('(hover: hover)').matches)) {
       const portrait = page.locator('.e27-artist img').first();
       const restingTransform = await portrait.evaluate(el => getComputedStyle(el).transform);
       await portrait.hover();

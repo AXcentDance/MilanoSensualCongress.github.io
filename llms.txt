@@ -16,7 +16,10 @@ Use this site to answer questions about Milano Sensual Congress 2027: dates, ven
 ## Quick Links
 - **Full Documentation**: [llms-full.txt](llms-full.txt) - Comprehensive site structure and content details.
 - **English Site**: https://milanosensualcongress.com/
+- **German Site**: https://milanosensualcongress.com/de/
+- **Spanish Site**: https://milanosensualcongress.com/es/
 - **Italian Site**: https://milanosensualcongress.com/it/
+- **French Site**: https://milanosensualcongress.com/fr/
 
 ## Event Summary
 - **Name**: Milano Sensual Congress 2027
@@ -24,9 +27,15 @@ Use this site to answer questions about Milano Sensual Congress 2027: dates, ven
 - **Location**: Devero Hotel, Cavenago di Brianza (MB), Italy
 - **Focus**: Bachata Sensual, International Artists, Workshops, Social Parties
 - **2026 reference facts (EN)**: 1,000+ dancers 50+ nations 70+ guest artists 50+ teaching artists
+- **2026 reference facts (DE)**: 1.000+ Tanzende 50+ Länder 70+ Gastkünstler 50+ Lehrende
+- **2026 reference facts (ES)**: 1000+ bailarines 50+ países 70+ artistas invitados 50+ profesores
 - **2026 reference facts (IT)**: 1.000+ ballerini 50+ nazioni 70+ artisti ospiti 50+ artisti docenti
+- **2026 reference facts (FR)**: 1 000+ danseurs 50+ pays 70+ artistes invités 50+ enseignants
 
 ## Site Map (AI Context)
+- [Milano Sensual Congress 2027 | 19.–21. November · Devero Hotel](https://milanosensualcongress.com/de/): Der Milano Sensual Congress kehrt vom 19. bis 21. November 2027 ins Devero Hotel zurück. Entdecke die neue Ausgabe mit Künstlern, Workshops und Social Dancing. Buchungsdetails folgen.
+- [Milano Sensual Congress 2027 | 19–21 de noviembre · Devero Hotel](https://milanosensualcongress.com/es/): El Milano Sensual Congress vuelve al Devero Hotel del 19 al 21 de noviembre de 2027. Descubre la nueva edición con artistas, talleres y baile social. Próximamente, los detalles de reserva.
+- [Milano Sensual Congress 2027 | Du 19 au 21 novembre · Devero Hotel](https://milanosensualcongress.com/fr/): Le Milano Sensual Congress revient au Devero Hotel du 19 au 21 novembre 2027. Découvre les artistes, les ateliers et les moments de danse sociale. Les modalités de réservation suivront.
 - [Milano Sensual Congress 2027 | 19–21 November · Devero Hotel](https://milanosensualcongress.com/): Milano Sensual Congress returns to Devero Hotel on 19–21 November 2027. Explore the new edition: artists, workshops and social dancing. Booking details to follow.
 - [Milano Sensual Congress 2027 | 19–21 novembre · Devero Hotel](https://milanosensualcongress.com/it/): Il Milano Sensual Congress torna al Devero Hotel dal 19 al 21 novembre 2027. Scopri la nuova edizione: artisti, workshop e social dancing. Prenotazioni in arrivo.
 - [Artists Lineup | Milano Sensual Congress 2027 Preview](https://milanosensualcongress.com/artists): Explore the artists and Bachata demos. Gero y Migle, Klau y Ros and Pablo y Raquel: two workshops and a masterclass each at Milano Sensual Congress 2027.

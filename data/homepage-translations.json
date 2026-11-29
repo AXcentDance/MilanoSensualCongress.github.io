@@ -1,0 +1,858 @@
+{
+  "shared": [
+    "Milano Sensual Congress",
+    "Milano",
+    "Sensual Congress",
+    "Miguel",
+    "y",
+    "Sunsire",
+    "Pablo",
+    "Raquel",
+    "Gero",
+    "Migle",
+    "Cristian",
+    "Gabriella",
+    "Agustin",
+    "Alba",
+    "Nacho",
+    "Silvia",
+    "Klau",
+    "Ros",
+    "Luis",
+    "Andrea",
+    "David",
+    "Ines",
+    "Aitor",
+    "Bachata Sensual",
+    "Bachazouk",
+    "Masterclass",
+    "Gero y Migle",
+    "Pablo y Raquel",
+    "Klau y Ros",
+    "Ladystyle",
+    "Aitor Gomez",
+    "Devero Hotel",
+    "AS Hotel Cambiago",
+    "TUI",
+    "Malpensa",
+    "MXP",
+    "JACK & JILL.",
+    "Amateur",
+    "MILANO.",
+    "Milano Sensual Congress · 2027",
+    "Jack & Jill",
+    "Instagram ↗"
+  ],
+  "messages": {
+    "Skip to content": {
+      "de": "Zum Inhalt springen",
+      "es": "Saltar al contenido",
+      "it": "Vai al contenuto",
+      "fr": "Aller au contenu"
+    },
+    "Main navigation": {
+      "de": "Hauptnavigation",
+      "es": "Navegación principal",
+      "it": "Navigazione principale",
+      "fr": "Navigation principale"
+    },
+    "Milano Sensual Congress — Edition 2027 — Home": {
+      "de": "Milano Sensual Congress — Ausgabe 2027 — Startseite",
+      "es": "Milano Sensual Congress — Edición 2027 — Inicio",
+      "it": "Milano Sensual Congress — Edizione 2027 — Pagina iniziale",
+      "fr": "Milano Sensual Congress — Édition 2027 — Accueil"
+    },
+    "EDITION": {
+      "de": "AUSGABE",
+      "es": "EDICIÓN",
+      "it": "EDIZIONE",
+      "fr": "ÉDITION"
+    },
+    "November 2027": {
+      "de": "November 2027",
+      "es": "de noviembre de 2027",
+      "it": "novembre 2027",
+      "fr": "novembre 2027"
+    },
+    "The Bachata World Meets in Milano": {
+      "de": "Die Bachata-Welt trifft sich in Mailand",
+      "es": "El mundo de la bachata se reúne en Milán",
+      "it": "Il mondo della bachata si incontra a Milano",
+      "fr": "Le monde de la bachata se retrouve à Milan"
+    },
+    "Early bird until": {
+      "de": "Frühbucherpreis bis",
+      "es": "Precio anticipado hasta el",
+      "it": "Early bird fino al",
+      "fr": "Tarif préférentiel jusqu’au"
+    },
+    "30 Dec 2026": {
+      "de": "30. Dez. 2026",
+      "es": "30 dic 2026",
+      "it": "30 dic 2026",
+      "fr": "30 déc. 2026"
+    },
+    "Leave your email for 2027 congress updates.": {
+      "de": "Gib deine E-Mail-Adresse an, um Neuigkeiten zum Kongress 2027 zu erhalten.",
+      "es": "Déjanos tu correo para recibir novedades del congreso de 2027.",
+      "it": "Lascia la tua email per le novità del congresso 2027.",
+      "fr": "Laisse ton adresse e-mail pour recevoir les nouvelles du congrès 2027."
+    },
+    "Early bird has ended.": {
+      "de": "Der Frühbuchertarif ist abgelaufen.",
+      "es": "El periodo de venta anticipada ha terminado.",
+      "it": "La tariffa early bird è terminata.",
+      "fr": "Le tarif préférentiel a pris fin."
+    },
+    "{days} days left": {
+      "de": "Noch {days} Tage",
+      "es": "Quedan {days} días",
+      "it": "ancora {days} giorni",
+      "fr": "Encore {days} jours"
+    },
+    "Ends tomorrow": {
+      "de": "Endet morgen",
+      "es": "Termina mañana",
+      "it": "Scade domani",
+      "fr": "Se termine demain"
+    },
+    "Last day": {
+      "de": "Letzter Tag",
+      "es": "Último día",
+      "it": "Ultimo giorno",
+      "fr": "Dernier jour"
+    },
+    "Buy your ticket": {
+      "de": "Ticket kaufen",
+      "es": "Compra tu entrada",
+      "it": "Acquista il tuo biglietto",
+      "fr": "Achète ton billet"
+    },
+    "Your email address": {
+      "de": "Deine E-Mail-Adresse",
+      "es": "Tu dirección de correo electrónico",
+      "it": "Il tuo indirizzo email",
+      "fr": "Ton adresse e-mail"
+    },
+    "We could not confirm your reminder. Please try again or contact us on WhatsApp.": {
+      "de": "Wir konnten deine Erinnerung nicht bestätigen. Versuche es erneut oder kontaktiere uns per WhatsApp.",
+      "es": "No hemos podido confirmar tu recordatorio. Inténtalo de nuevo o escríbenos por WhatsApp.",
+      "it": "Non è stato possibile confermare il promemoria. Riprova o contattaci su WhatsApp.",
+      "fr": "Nous n’avons pas pu confirmer ton rappel. Réessaie ou contacte-nous sur WhatsApp."
+    },
+    "Processing...": {
+      "de": "Wird gesendet …",
+      "es": "Enviando…",
+      "it": "Invio in corso...",
+      "fr": "Envoi en cours…"
+    },
+    "Get a reminder before the price goes up": {
+      "de": "Lass dich vor der Preiserhöhung erinnern",
+      "es": "Recibe un aviso antes de que suba el precio",
+      "it": "Ricevi un promemoria prima dell’aumento",
+      "fr": "Reçois un rappel avant la hausse du prix"
+    },
+    "Your email": {
+      "de": "Deine E-Mail",
+      "es": "Tu correo",
+      "it": "La tua email",
+      "fr": "Ton e-mail"
+    },
+    "Remind me": {
+      "de": "Erinnere mich",
+      "es": "Avísame",
+      "it": "Ricordamelo",
+      "fr": "Me prévenir"
+    },
+    "Artists": {
+      "de": "Künstler",
+      "es": "Artistas",
+      "it": "Artisti",
+      "fr": "Artistes"
+    },
+    "Milano Sensual Congress flyer, 19–21 November 2027. Artists: Agustin y Alba, David y Ines, Gero y Migle, Cristian y Gabriella, Miguel y Sunsire, Nacho y Silvia, Klau y Ros, Luis y Andrea, Pablo y Raquel, Aitor Gomez.": {
+      "de": "Plakat des Milano Sensual Congress vom 19. bis 21. November 2027. Mit Agustin y Alba, David y Ines, Gero y Migle, Cristian y Gabriella, Miguel y Sunsire, Nacho y Silvia, Klau y Ros, Luis y Andrea, Pablo y Raquel, Aitor Gomez.",
+      "es": "Cartel del Milano Sensual Congress, del 19 al 21 de noviembre de 2027. Artistas: Agustin y Alba, David y Ines, Gero y Migle, Cristian y Gabriella, Miguel y Sunsire, Nacho y Silvia, Klau y Ros, Luis y Andrea, Pablo y Raquel, Aitor Gomez.",
+      "it": "Locandina di Milano Sensual Congress, 19–21 novembre 2027. Artisti: Agustin y Alba, David y Ines, Gero y Migle, Cristian y Gabriella, Miguel y Sunsire, Nacho y Silvia, Klau y Ros, Luis y Andrea, Pablo y Raquel, Aitor Gomez.",
+      "fr": "Affiche du Milano Sensual Congress, du 19 au 21 novembre 2027. Artistes : Agustin y Alba, David y Ines, Gero y Migle, Cristian y Gabriella, Miguel y Sunsire, Nacho y Silvia, Klau y Ros, Luis y Andrea, Pablo y Raquel, Aitor Gomez."
+    },
+    "Every level": {
+      "de": "Alle Niveaus",
+      "es": "Todos los niveles",
+      "it": "Ogni livello",
+      "fr": "Tous les niveaux"
+    },
+    "A congress for every": {
+      "de": "Ein Kongress für jeden",
+      "es": "Un congreso para cada",
+      "it": "Un congresso per ogni",
+      "fr": "Un congrès pour tous les"
+    },
+    "style and level.": {
+      "de": "Stil und jedes Niveau.",
+      "es": "estilo y nivel.",
+      "it": "stile e livello.",
+      "fr": "styles et niveaux."
+    },
+    "Across": {
+      "de": "In",
+      "es": "En",
+      "it": "Nelle nostre",
+      "fr": "Dans"
+    },
+    ", we make every effort to offer": {
+      "de": " bieten wir nach Möglichkeit",
+      "es": ", procuramos ofrecer",
+      "it": ", ci impegniamo a proporre",
+      "fr": ", nous nous efforçons de proposer"
+    },
+    "and": {
+      "de": "und",
+      "es": "y",
+      "it": "e",
+      "fr": "et"
+    },
+    ", helping you find a workshop that suits you.": {
+      "de": " an. So findest du den passenden Workshop.",
+      "es": ", para que encuentres un taller a tu medida.",
+      "it": ", per aiutarti a trovare il workshop più adatto a te.",
+      "fr": ", pour que tu trouves un atelier qui te convienne."
+    },
+    "three rooms": {
+      "de": "drei Sälen",
+      "es": "tres salas",
+      "it": "tre sale",
+      "fr": "trois salles"
+    },
+    "three different styles": {
+      "de": "drei verschiedene Stile",
+      "es": "tres estilos diferentes",
+      "it": "tre stili diversi",
+      "fr": "trois styles différents"
+    },
+    "three levels every hour": {
+      "de": "drei Niveaus pro Stunde",
+      "es": "tres niveles cada hora",
+      "it": "tre livelli ogni ora",
+      "fr": "trois niveaux à chaque heure"
+    },
+    "Workshop levels": {
+      "de": "Workshop-Niveaus",
+      "es": "Niveles de los talleres",
+      "it": "Livelli dei workshop",
+      "fr": "Niveaux des ateliers"
+    },
+    "Beginner": {
+      "de": "Einstieg",
+      "es": "Inicial",
+      "it": "Principianti",
+      "fr": "Débutant"
+    },
+    "Intermediate": {
+      "de": "Mittelstufe",
+      "es": "Intermedio",
+      "it": "Intermedio",
+      "fr": "Intermédiaire"
+    },
+    "Advanced": {
+      "de": "Fortgeschritten",
+      "es": "Avanzado",
+      "it": "Avanzato",
+      "fr": "Avancé"
+    },
+    "Programme out soon": {
+      "de": "Das Programm folgt in Kürze",
+      "es": "Programa disponible próximamente",
+      "it": "Programma in arrivo",
+      "fr": "Le programme sera bientôt disponible"
+    },
+    "Attend the right level for you.": {
+      "de": "Wähle den Kurs, der zu deinem Niveau passt.",
+      "es": "Elige el nivel adecuado para ti.",
+      "it": "Scegli il livello giusto per te.",
+      "fr": "Choisis le niveau qui te convient."
+    },
+    "Illustrative timetable: levels and styles. Final 2027 schedule to follow.": {
+      "de": "Beispiel für Niveaus und Stile. Der endgültige Zeitplan für 2027 folgt.",
+      "es": "Ejemplo de horario con niveles y estilos. El programa definitivo de 2027 se publicará más adelante.",
+      "it": "Schema illustrativo: livelli e stili. Programma definitivo 2027 in arrivo.",
+      "fr": "Exemple de grille des niveaux et des styles. Le programme définitif de 2027 sera publié ultérieurement."
+    },
+    "Time": {
+      "de": "Zeit",
+      "es": "Hora",
+      "it": "Ora",
+      "fr": "Heure"
+    },
+    "Room 01": {
+      "de": "Saal 01",
+      "es": "Sala 01",
+      "it": "Sala 01",
+      "fr": "Salle 01"
+    },
+    "Room 02": {
+      "de": "Saal 02",
+      "es": "Sala 02",
+      "it": "Sala 02",
+      "fr": "Salle 02"
+    },
+    "Room 03": {
+      "de": "Saal 03",
+      "es": "Sala 03",
+      "it": "Sala 03",
+      "fr": "Salle 03"
+    },
+    "Esencia Style": {
+      "de": "Esencia Style",
+      "es": "Estilo Esencia",
+      "it": "Esencia Style",
+      "fr": "Style Esencia"
+    },
+    "ticket heading: Masterclass": {
+      "de": "Tickets für",
+      "es": "Entradas para",
+      "it": "Biglietti",
+      "fr": "Billets pour les"
+    },
+    "tickets.": {
+      "de": "Masterclasses.",
+      "es": "las masterclasses.",
+      "it": "masterclass.",
+      "fr": "masterclasses."
+    },
+    "All masterclasses": {
+      "de": "Alle Masterclasses",
+      "es": "Todas las masterclasses",
+      "it": "Tutte le masterclass",
+      "fr": "Toutes les masterclasses"
+    },
+    "Three sessions": {
+      "de": "Drei Einheiten",
+      "es": "Tres sesiones",
+      "it": "Tre incontri",
+      "fr": "Trois séances"
+    },
+    "3 Masterclasses": {
+      "de": "3 Masterclasses",
+      "es": "3 masterclasses",
+      "it": "3 Masterclass",
+      "fr": "3 masterclasses"
+    },
+    "Explore the masterclass": {
+      "de": "Mehr zur Masterclass",
+      "es": "Descubre la masterclass",
+      "it": "Scopri la masterclass",
+      "fr": "Découvre la masterclass"
+    },
+    "Take your ticket: 3 Masterclasses": {
+      "de": "Ticket für 3 Masterclasses kaufen",
+      "es": "Compra tu entrada para las 3 masterclasses",
+      "it": "Prendi il tuo biglietto: 3 Masterclass",
+      "fr": "Achète ton billet pour les 3 masterclasses"
+    },
+    "Take your ticket.": {
+      "de": "Ticket kaufen.",
+      "es": "Compra tu entrada.",
+      "it": "Prendi il tuo biglietto.",
+      "fr": "Prends ton billet."
+    },
+    "Take your ticket: Ladystyle": {
+      "de": "Ticket für Ladystyle kaufen",
+      "es": "Compra tu entrada para Ladystyle",
+      "it": "Prendi il tuo biglietto: Ladystyle",
+      "fr": "Achète ton billet pour le Ladystyle"
+    },
+    "Dominican Bachata": {
+      "de": "Dominikanische Bachata",
+      "es": "Bachata dominicana",
+      "it": "Bachata Dominicana",
+      "fr": "Bachata dominicaine"
+    },
+    "Take your ticket: Dominican Bachata": {
+      "de": "Ticket für dominikanische Bachata kaufen",
+      "es": "Compra tu entrada para bachata dominicana",
+      "it": "Prendi il tuo biglietto: Bachata Dominicana",
+      "fr": "Achète ton billet pour la bachata dominicaine"
+    },
+    "Hotels": {
+      "de": "Hotels",
+      "es": "Hoteles",
+      "it": "Hotel",
+      "fr": "Hôtels"
+    },
+    "Two hotels.": {
+      "de": "Zwei Hotels.",
+      "es": "Dos hoteles.",
+      "it": "Due hotel.",
+      "fr": "Deux hôtels."
+    },
+    "One congress.": {
+      "de": "Ein Kongress.",
+      "es": "Un congreso.",
+      "it": "Un congresso.",
+      "fr": "Un congrès."
+    },
+    "Hotel bookings will open soon.": {
+      "de": "Hotelbuchungen sind bald möglich.",
+      "es": "Las reservas de hotel abrirán pronto.",
+      "it": "Le prenotazioni degli hotel apriranno a breve.",
+      "fr": "Les réservations d’hôtel ouvriront bientôt."
+    },
+    "Choose a hotel": {
+      "de": "Hotel auswählen",
+      "es": "Elige un hotel",
+      "it": "Scegli un hotel",
+      "fr": "Choisis un hôtel"
+    },
+    "Main hotel": {
+      "de": "Haupthotel",
+      "es": "Hotel principal",
+      "it": "Hotel principale",
+      "fr": "Hôtel principal"
+    },
+    "Secondary hotel": {
+      "de": "Zweites Hotel",
+      "es": "Segundo hotel",
+      "it": "Hotel secondario",
+      "fr": "Second hôtel"
+    },
+    "4-star hotel": {
+      "de": "4-Sterne-Hotel",
+      "es": "Hotel de 4 estrellas",
+      "it": "Hotel a 4 stelle",
+      "fr": "Hôtel 4 étoiles"
+    },
+    "Superior": {
+      "de": "Superior",
+      "es": "Superior",
+      "it": "Superior",
+      "fr": "Supérieur"
+    },
+    "Devero Hotel’s illuminated courtyard and pool at dusk": {
+      "de": "Beleuchteter Innenhof und Pool des Devero Hotel in der Abenddämmerung",
+      "es": "El patio y la piscina del Devero Hotel iluminados al anochecer",
+      "it": "Il cortile e la piscina illuminati del Devero Hotel al crepuscolo",
+      "fr": "La cour et la piscine du Devero Hotel éclairées à la tombée du jour"
+    },
+    "An evening at Devero": {
+      "de": "Ein Abend im Devero",
+      "es": "Una tarde en el Devero",
+      "it": "Una sera al Devero",
+      "fr": "Un soir au Devero"
+    },
+    "Guest room at Devero Hotel with a tufted headboard and soft window light": {
+      "de": "Zimmer im Devero Hotel mit gepolstertem Kopfteil und sanftem Tageslicht",
+      "es": "Habitación del Devero Hotel con cabecero capitoné y luz suave de la ventana",
+      "it": "Camera del Devero Hotel con testiera imbottita e luce naturale dalla finestra",
+      "fr": "Chambre du Devero Hotel avec tête de lit capitonnée et lumière douce venant de la fenêtre"
+    },
+    "4-star Superior comfort": {
+      "de": "4-Sterne-Superior-Komfort",
+      "es": "Confort de 4 estrellas superior",
+      "it": "Comfort 4 stelle Superior",
+      "fr": "Confort 4 étoiles supérieur"
+    },
+    "AS Hotel Cambiago entrance with its sign, glass canopy and fountain": {
+      "de": "Eingang des AS Hotel Cambiago mit Hotelschild, Glasvordach und Brunnen",
+      "es": "Entrada del AS Hotel Cambiago con su letrero, marquesina de cristal y fuente",
+      "it": "Ingresso dell’AS Hotel Cambiago con insegna, pensilina in vetro e fontana",
+      "fr": "Entrée de l’AS Hotel Cambiago avec son enseigne, sa marquise en verre et sa fontaine"
+    },
+    "AS Hotel Cambiago · Photo:": {
+      "de": "AS Hotel Cambiago · Foto:",
+      "es": "AS Hotel Cambiago · Foto:",
+      "it": "AS Hotel Cambiago · Foto:",
+      "fr": "AS Hotel Cambiago · Photo :"
+    },
+    "Congress shuttle": {
+      "de": "Kongress-Shuttle",
+      "es": "Autobús del congreso",
+      "it": "Navetta per il congresso",
+      "fr": "Navette du congrès"
+    },
+    "to": {
+      "de": "nach",
+      "es": "a",
+      "it": "verso",
+      "fr": "vers"
+    },
+    "Departure time to be confirmed": {
+      "de": "Abfahrtszeit noch zu bestätigen",
+      "es": "Hora de salida por confirmar",
+      "it": "Orario di partenza da confermare",
+      "fr": "Horaire de départ à confirmer"
+    },
+    "5pm": {
+      "de": "17:00",
+      "es": "17:00",
+      "it": "17:00",
+      "fr": "17 h"
+    },
+    "4pm": {
+      "de": "16:00",
+      "es": "16:00",
+      "it": "16:00",
+      "fr": "16 h"
+    },
+    "MXP–Devero bus timetable": {
+      "de": "Busfahrplan MXP–Devero",
+      "es": "Horario del autobús MXP–Devero",
+      "it": "Orari della navetta MXP–Devero",
+      "fr": "Horaires de la navette MXP–Devero"
+    },
+    "TWO DIVISIONS": {
+      "de": "ZWEI KATEGORIEN",
+      "es": "DOS CATEGORÍAS",
+      "it": "DUE DIVISIONI",
+      "fr": "DEUX CATÉGORIES"
+    },
+    "Two separate divisions: Amateur and Semi-pro.": {
+      "de": "Zwei getrennte Kategorien: Amateur und Semi-Pro.",
+      "es": "Dos categorías independientes: Amateur y Semiprofesional.",
+      "it": "Due categorie separate: Amateur e Semi-pro.",
+      "fr": "Deux catégories distinctes : Amateur et Semi-pro."
+    },
+    "Semi-pro": {
+      "de": "Semi-Pro",
+      "es": "Semipro",
+      "it": "Semi-pro",
+      "fr": "Semi-pro"
+    },
+    "Questions": {
+      "de": "Fragen",
+      "es": "Preguntas",
+      "it": "Domande",
+      "fr": "Questions"
+    },
+    "Before you arrive": {
+      "de": "Vor deiner Anreise",
+      "es": "Antes de llegar",
+      "it": "Prima di partire",
+      "fr": "Avant ton arrivée"
+    },
+    "YOUR": {
+      "de": "DEINE",
+      "es": "TUS",
+      "it": "LE TUE",
+      "fr": "TES"
+    },
+    "QUESTIONS.": {
+      "de": "FRAGEN.",
+      "es": "PREGUNTAS.",
+      "it": "DOMANDE.",
+      "fr": "QUESTIONS."
+    },
+    "2027 updates and information from the 2026 edition.": {
+      "de": "Neuigkeiten für 2027 und Informationen zur Ausgabe 2026.",
+      "es": "Novedades de 2027 e información de la edición de 2026.",
+      "it": "Novità 2027 e informazioni dall’edizione 2026.",
+      "fr": "Actualités de 2027 et informations sur l’édition 2026."
+    },
+    "More questions, answered ↗": {
+      "de": "Weitere Fragen und Antworten ↗",
+      "es": "Más preguntas y respuestas ↗",
+      "it": "Altre domande, tutte le risposte ↗",
+      "fr": "D’autres questions et réponses ↗"
+    },
+    "Where is the event located?": {
+      "de": "Wo findet der Kongress statt?",
+      "es": "¿Dónde se celebra el congreso?",
+      "it": "Dove si svolge l'evento?",
+      "fr": "Où se déroule le congrès ?"
+    },
+    "The entire event takes place at the New Devero Hotel & Spa (4 Stars Executive), located in Cavenago di Brianza. It is easily accessible from Milan airports.": {
+      "de": "Der gesamte Kongress findet im New Devero Hotel & Spa (4 Sterne Executive) in Cavenago di Brianza statt. Das Hotel ist von den Mailänder Flughäfen aus gut erreichbar.",
+      "es": "Todo el congreso se celebra en el New Devero Hotel & Spa (4 estrellas Executive), en Cavenago di Brianza. Es fácil llegar desde los aeropuertos de Milán.",
+      "it": "L'intero evento si svolge presso il New Devero Hotel & Spa (4 Stelle Executive), situato a Cavenago di Brianza. È facilmente accessibile dagli aeroporti di Milano.",
+      "fr": "Tout le congrès se déroule au New Devero Hotel & Spa (4 étoiles Executive), à Cavenago di Brianza. L’hôtel est facilement accessible depuis les aéroports de Milan."
+    },
+    "Can I compete in the Jack & Jill?": {
+      "de": "Kann ich beim Jack & Jill mitmachen?",
+      "es": "¿Puedo competir en el Jack & Jill?",
+      "it": "Posso competere nel Jack & Jill?",
+      "fr": "Puis-je participer au Jack & Jill ?"
+    },
+    "Entry to the 2027 Jack & Jill costs €25.": {
+      "de": "Die Teilnahme am Jack & Jill 2027 kostet 25 €.",
+      "es": "La inscripción en el Jack & Jill de 2027 cuesta 25 €.",
+      "it": "La quota di iscrizione al Jack & Jill 2027 è di 25 €.",
+      "fr": "L’inscription au Jack & Jill 2027 coûte 25 €."
+    },
+    "When can I book a hotel for 2027?": {
+      "de": "Wann kann ich ein Hotel für 2027 buchen?",
+      "es": "¿Cuándo podré reservar hotel para 2027?",
+      "it": "Quando posso prenotare l’hotel per il 2027?",
+      "fr": "Quand pourrai-je réserver mon hôtel pour 2027 ?"
+    },
+    "Will there be day socials?": {
+      "de": "Gibt es auch tagsüber Socials?",
+      "es": "¿Habrá baile social durante el día?",
+      "it": "Ci saranno social diurni?",
+      "fr": "Y aura-t-il des après-midis de danse sociale ?"
+    },
+    "Yes, there are afternoon socials on Saturday and Sunday. See the Parties page for times and pass requirements.": {
+      "de": "Ja, am Samstag- und Sonntagnachmittag gibt es Socials. Zeiten und benötigte Pässe findest du auf der Partyseite.",
+      "es": "Sí, habrá baile social el sábado y el domingo por la tarde. Consulta la página de fiestas para ver los horarios y los pases necesarios.",
+      "it": "Sì, sono previsti social pomeridiani sabato e domenica. Consulta la pagina Party per gli orari e i pass richiesti.",
+      "fr": "Oui, tu pourras danser le samedi et le dimanche après-midi. Consulte la page des soirées pour connaître les horaires et les pass requis."
+    },
+    "Are the Bachata Masterclasses taught in English?": {
+      "de": "Werden die Bachata-Masterclasses auf Englisch unterrichtet?",
+      "es": "¿Las masterclasses de bachata se imparten en inglés?",
+      "it": "Le masterclass di bachata si tengono in inglese?",
+      "fr": "Les masterclasses de bachata sont-elles données en anglais ?"
+    },
+    "Yes, all our international workshops, masterclasses, and main stage communications at the Milano Sensual Congress are conducted in English to accommodate our European and global attendees.": {
+      "de": "Ja. Alle internationalen Workshops, Masterclasses und Ansagen auf der Hauptbühne des Milano Sensual Congress sind auf Englisch, damit Gäste aus Europa und der ganzen Welt sie verstehen.",
+      "es": "Sí. Todos los talleres internacionales, las masterclasses y los anuncios del escenario principal del Milano Sensual Congress son en inglés para nuestro público de Europa y del resto del mundo.",
+      "it": "Sì. Tutti i workshop internazionali, le masterclass e gli annunci dal palco principale del Milano Sensual Congress sono in inglese per accogliere chi arriva dall’Europa e dal resto del mondo.",
+      "fr": "Oui. Tous les ateliers internationaux, les masterclasses et les annonces sur la scène principale du Milano Sensual Congress sont en anglais pour accueillir les participants d’Europe et du monde entier."
+    },
+    "Which airport is best for the Milano Sensual Congress?": {
+      "de": "Welcher Flughafen eignet sich am besten für die Anreise zum Milano Sensual Congress?",
+      "es": "¿Cuál es el mejor aeropuerto para llegar al Milano Sensual Congress?",
+      "it": "Qual è l'aeroporto migliore per raggiungere il Milano Sensual Congress?",
+      "fr": "Quel aéroport choisir pour venir au Milano Sensual Congress ?"
+    },
+    "We offer a shuttle from Milan Malpensa Airport (MXP) to the hotel.": {
+      "de": "Wir bieten einen Shuttle vom Flughafen Mailand-Malpensa (MXP) zum Hotel an.",
+      "es": "Ofrecemos un autobús desde el aeropuerto de Milán-Malpensa (MXP) hasta el hotel.",
+      "it": "Offriamo una navetta dall’aeroporto di Milano Malpensa (MXP) all’hotel.",
+      "fr": "Nous proposons une navette entre l’aéroport de Milan-Malpensa (MXP) et l’hôtel."
+    },
+    "Ambassador": {
+      "de": "Botschafterprogramm",
+      "es": "Embajadores",
+      "it": "Ambassador",
+      "fr": "Ambassadeurs"
+    },
+    "Represent Milano Sensual Congress around the world": {
+      "de": "Vertritt den Milano Sensual Congress weltweit",
+      "es": "Representa al Milano Sensual Congress en todo el mundo",
+      "it": "Rappresenta Milano Sensual Congress nel mondo",
+      "fr": "Représente le Milano Sensual Congress à travers le monde"
+    },
+    "Become an": {
+      "de": "Werde",
+      "es": "Únete al equipo de",
+      "it": "Diventa",
+      "fr": "Rejoins notre équipe"
+    },
+    "Ambassador.": {
+      "de": "Botschafter.",
+      "es": "embajadores.",
+      "it": "Ambassador.",
+      "fr": "d’ambassadeurs."
+    },
+    "Bring your community to Milano. Join our Ambassador team.": {
+      "de": "Bring deine Community nach Mailand. Werde Teil unseres Botschafterteams.",
+      "es": "Trae a tu comunidad a Milán. Únete a nuestro equipo de embajadores.",
+      "it": "Porta la tua community a Milano. Entra nel team Ambassador.",
+      "fr": "Viens à Milan avec ta communauté. Rejoins notre équipe d’ambassadeurs."
+    },
+    "Become an Ambassador": {
+      "de": "Jetzt als Botschafter bewerben",
+      "es": "Quiero ser embajador",
+      "it": "Diventa Ambassador",
+      "fr": "Devenir ambassadeur"
+    },
+    "See you on the dance floor.": {
+      "de": "Wir sehen uns auf der Tanzfläche.",
+      "es": "Nos vemos en la pista.",
+      "it": "Ci vediamo in pista.",
+      "fr": "On se retrouve sur la piste."
+    },
+    "The congress": {
+      "de": "Der Kongress",
+      "es": "El congreso",
+      "it": "Il congresso",
+      "fr": "Le congrès"
+    },
+    "Parties": {
+      "de": "Partys",
+      "es": "Fiestas",
+      "it": "Party",
+      "fr": "Soirées"
+    },
+    "Plan your visit": {
+      "de": "Plane deinen Besuch",
+      "es": "Planifica tu visita",
+      "it": "Organizza la visita",
+      "fr": "Prépare ta visite"
+    },
+    "Pass": {
+      "de": "Pass",
+      "es": "Pase",
+      "it": "Pass",
+      "fr": "Pass"
+    },
+    "Hotel": {
+      "de": "Hotel",
+      "es": "Hotel",
+      "it": "Hotel",
+      "fr": "Hôtel"
+    },
+    "Shuttle": {
+      "de": "Shuttle",
+      "es": "Autobús",
+      "it": "Navetta",
+      "fr": "Navette"
+    },
+    "FAQ": {
+      "de": "Häufige Fragen",
+      "es": "Preguntas frecuentes",
+      "it": "FAQ",
+      "fr": "Questions fréquentes"
+    },
+    "Contact": {
+      "de": "Kontakt",
+      "es": "Contacto",
+      "it": "Contatti",
+      "fr": "Contact"
+    },
+    "Stay connected": {
+      "de": "In Kontakt bleiben",
+      "es": "Sigue en contacto",
+      "it": "Restiamo in contatto",
+      "fr": "Gardons le contact"
+    },
+    "Promoters": {
+      "de": "Promoter",
+      "es": "Promotores",
+      "it": "Promoter",
+      "fr": "Promoteurs"
+    },
+    "Journal": {
+      "de": "Magazin",
+      "es": "Revista",
+      "it": "Notizie",
+      "fr": "Journal"
+    },
+    "2026 congress guide": {
+      "de": "Kongressführer 2026",
+      "es": "Guía del congreso de 2026",
+      "it": "Guida al congresso 2026",
+      "fr": "Guide du congrès 2026"
+    },
+    "© 2026 Milano Sensual Congress · 2027 edition preview": {
+      "de": "© 2026 Milano Sensual Congress · Vorschau auf 2027",
+      "es": "© 2026 Milano Sensual Congress · Avance de la edición 2027",
+      "it": "© 2026 Milano Sensual Congress · Anteprima edizione 2027",
+      "fr": "© 2026 Milano Sensual Congress · Aperçu de l’édition 2027"
+    },
+    "Terms & privacy": {
+      "de": "Bedingungen und Datenschutz",
+      "es": "Condiciones y privacidad",
+      "it": "Termini e privacy",
+      "fr": "Conditions et confidentialité"
+    },
+    "Thank you!": {
+      "de": "Danke!",
+      "es": "¡Gracias!",
+      "it": "Grazie!",
+      "fr": "Merci !"
+    },
+    "Your reminder request is saved.": {
+      "de": "Dein Erinnerungswunsch wurde gespeichert.",
+      "es": "Hemos guardado tu solicitud de recordatorio.",
+      "it": "La tua richiesta di promemoria è stata salvata.",
+      "fr": "Ta demande de rappel a été enregistrée."
+    },
+    "Meet the artists →": {
+      "de": "Zu den Künstlern →",
+      "es": "Conoce a los artistas →",
+      "it": "Scopri gli artisti →",
+      "fr": "Découvre les artistes →"
+    },
+    "Milano Sensual Congress 2027 | 19–21 November · Devero Hotel": {
+      "de": "Milano Sensual Congress 2027 | 19.–21. November · Devero Hotel",
+      "es": "Milano Sensual Congress 2027 | 19–21 de noviembre · Devero Hotel",
+      "it": "Milano Sensual Congress 2027 | 19–21 novembre · Devero Hotel",
+      "fr": "Milano Sensual Congress 2027 | Du 19 au 21 novembre · Devero Hotel"
+    },
+    "Milano Sensual Congress returns to Devero Hotel on 19–21 November 2027. Explore the new edition: artists, workshops and social dancing. Booking details to follow.": {
+      "de": "Der Milano Sensual Congress kehrt vom 19. bis 21. November 2027 ins Devero Hotel zurück. Entdecke die neue Ausgabe mit Künstlern, Workshops und Social Dancing. Buchungsdetails folgen.",
+      "es": "El Milano Sensual Congress vuelve al Devero Hotel del 19 al 21 de noviembre de 2027. Descubre la nueva edición con artistas, talleres y baile social. Próximamente, los detalles de reserva.",
+      "it": "Il Milano Sensual Congress torna al Devero Hotel dal 19 al 21 novembre 2027. Scopri la nuova edizione: artisti, workshop e social dancing. Prenotazioni in arrivo.",
+      "fr": "Le Milano Sensual Congress revient au Devero Hotel du 19 au 21 novembre 2027. Découvre les artistes, les ateliers et les moments de danse sociale. Les modalités de réservation suivront."
+    },
+    "Bachata Congress Europe, Europe's Leading Bachata Congress, International Bachata Festival 2027, Bachata Congress Italy, Bachata Sensual Congress, International Bachata Congress, World Class Bachata Festival, Bachata Congress Milan, Bachata Festival Italy, Milan Dance Event, Milano Sensual Congress, Devero Hotel Congress": {
+      "de": "Bachata-Kongress Europa, führender europäischer Bachata-Kongress, internationales Bachata-Festival 2027, Bachata-Kongress Italien, Bachata-Sensual-Kongress, internationaler Bachata-Kongress, internationales Bachata-Festival, Bachata-Kongress Mailand, Bachata-Festival Italien, Tanzevent Mailand, Milano Sensual Congress, Kongress Devero Hotel",
+      "es": "Congreso de bachata en Europa, congreso de bachata de referencia en Europa, festival internacional de bachata 2027, congreso de bachata en Italia, congreso de bachata sensual, congreso internacional de bachata, festival de bachata de primer nivel, congreso de bachata en Milán, festival de bachata en Italia, evento de baile en Milán, Milano Sensual Congress, congreso Devero Hotel",
+      "it": "Congresso di bachata in Europa, congresso di bachata di riferimento in Europa, festival internazionale di bachata 2027, congresso di bachata in Italia, congresso di bachata sensual, congresso internazionale di bachata, festival di bachata di livello mondiale, congresso di bachata a Milano, festival di bachata in Italia, evento di danza a Milano, Milano Sensual Congress, congresso al Devero Hotel",
+      "fr": "Congrès de bachata en Europe, congrès de bachata de référence en Europe, festival international de bachata 2027, congrès de bachata en Italie, congrès de bachata sensual, congrès international de bachata, festival de bachata de premier plan, congrès de bachata à Milan, festival de bachata en Italie, événement de danse à Milan, Milano Sensual Congress, congrès au Devero Hotel"
+    },
+    "Milano Sensual Congress News (RSS)": {
+      "de": "Neuigkeiten vom Milano Sensual Congress (RSS)",
+      "es": "Noticias del Milano Sensual Congress (RSS)",
+      "it": "News Milano Sensual Congress (RSS)",
+      "fr": "Actualités du Milano Sensual Congress (RSS)"
+    },
+    "Organizer of Milano Sensual Congress, the international Bachata Sensual congress in Milan, Italy, with workshops, shows and social dancing at Devero Hotel.": {
+      "de": "Veranstalter des Milano Sensual Congress, des internationalen Bachata-Sensual-Kongresses in Mailand, Italien, mit Workshops, Shows und Social Dancing im Devero Hotel.",
+      "es": "Organización del Milano Sensual Congress, el congreso internacional de bachata sensual en Milán, Italia, con talleres, espectáculos y baile social en el Devero Hotel.",
+      "it": "Organizzatore del Milano Sensual Congress, il congresso internazionale di bachata sensual a Milano, in Italia, con workshop, spettacoli e ballo sociale al Devero Hotel.",
+      "fr": "Organisateur du Milano Sensual Congress, le congrès international de bachata sensual à Milan, en Italie, avec des ateliers, des spectacles et de la danse sociale au Devero Hotel."
+    },
+    "Bachata Congress Europe, Europe's Leading Bachata Congress, International Bachata Festival 2027, Bachata Congress Italy, Bachata Sensual Congress": {
+      "de": "Bachata-Kongress Europa, führender europäischer Bachata-Kongress, internationales Bachata-Festival 2027, Bachata-Kongress Italien, Bachata-Sensual-Kongress",
+      "es": "Congreso de bachata en Europa, congreso de bachata de referencia en Europa, festival internacional de bachata 2027, congreso de bachata en Italia, congreso de bachata sensual",
+      "it": "Congresso di bachata in Europa, congresso di bachata di riferimento in Europa, festival internazionale di bachata 2027, congresso di bachata in Italia, congresso di bachata sensual",
+      "fr": "Congrès de bachata en Europe, congrès de bachata de référence en Europe, festival international de bachata 2027, congrès de bachata en Italie, congrès de bachata sensual"
+    },
+    "Bachata Dancers": {
+      "de": "Bachata-Tanzende",
+      "es": "Bailarines de bachata",
+      "it": "Ballerini di bachata",
+      "fr": "Danseurs de bachata"
+    },
+    "The ultimate Bachata experience in Italy. World-class lineup, executive venue, and unforgettable parties.": {
+      "de": "Ein besonderes Bachata-Erlebnis in Italien mit internationalem Spitzenprogramm, einem Veranstaltungsort der gehobenen Klasse und unvergesslichen Partys.",
+      "es": "Una gran experiencia de bachata en Italia, con un cartel de primer nivel, un recinto de categoría ejecutiva y fiestas inolvidables.",
+      "it": "L'esperienza Bachata definitiva in Italia. Lineup di classe mondiale, location executive e feste indimenticabili.",
+      "fr": "Une expérience de bachata exceptionnelle en Italie, avec une programmation de haut niveau, un lieu de standing et des soirées inoubliables."
+    },
+    "Dominican & Sensual Bachata Artist & Instructor": {
+      "de": "Künstler und Lehrer für dominikanische und Sensual Bachata",
+      "es": "Artista y profesor de bachata dominicana y sensual",
+      "it": "Artista e insegnante di bachata dominicana e sensual",
+      "fr": "Artiste et professeur de bachata dominicaine et sensual"
+    },
+    "Current Full Pass": {
+      "de": "Aktueller Full Pass",
+      "es": "Full Pass actual",
+      "it": "Full Pass attuale",
+      "fr": "Full Pass actuel"
+    },
+    "Choose a language": {
+      "de": "Sprache wählen",
+      "es": "Elegir idioma",
+      "it": "Scegli la lingua",
+      "fr": "Choisir la langue"
+    },
+    "Milan, Italy": {
+      "de": "Mailand, Italien",
+      "es": "Milán, Italia",
+      "it": "Milano, Italia",
+      "fr": "Milan, Italie"
+    },
+    "Dominican bachata": {
+      "de": "Dominikanische Bachata",
+      "es": "Bachata dominicana",
+      "it": "Bachata dominicana",
+      "fr": "Bachata dominicaine"
+    },
+    "date: 19": {
+      "de": "19.",
+      "es": "19",
+      "it": "19",
+      "fr": "19"
+    },
+    "date: 21": {
+      "de": "21.",
+      "es": "21",
+      "it": "21",
+      "fr": "21"
+    }
+  }
+}

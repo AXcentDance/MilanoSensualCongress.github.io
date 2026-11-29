@@ -15,7 +15,7 @@ async function expectPhoneFlyer(page, path) {
   expect(box.x).toBeGreaterThanOrEqual(0);
   expect(box.x + box.width).toBeLessThanOrEqual(page.viewportSize().width);
   const sources = await page.locator('#artist-showcase .e27-artist img').evaluateAll(images => images.map(img => img.currentSrc));
-  expect(sources.every(src => src.startsWith('data:image/'))).toBe(true);
+  expect(sources.every(src => !src || src.startsWith('data:image/'))).toBe(true);
 }
 
 for (const path of ['/', '/it/']) {
@@ -79,6 +79,7 @@ for (const path of ['/', '/it/']) {
 
   test(`${path}: artist portraits retain static information without JavaScript`, async ({ browser, baseURL }, info) => {
     const context = await browser.newContext({ javaScriptEnabled: false, viewport: info.project.use.viewport });
+    await context.route('https://**/*', route => route.fulfill({ status: 200, body: '' }));
     const page = await context.newPage();
     await page.goto(baseURL + path);
     const cards = page.locator('.home-premiere .e27-artist');

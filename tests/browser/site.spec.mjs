@@ -1,5 +1,8 @@
 import { test, expect } from '@playwright/test';
 import { sitePages } from '../../scripts/site-pages.mjs';
+import { readFileSync } from 'node:fs';
+
+const { messages } = JSON.parse(readFileSync(new URL('../../data/homepage-translations.json', import.meta.url), 'utf8'));
 
 // Functional tests isolate external services. Lighthouse separately loads them normally.
 test.beforeEach(async ({ context }) => {
@@ -14,7 +17,8 @@ for (const entry of sitePages()) {
     expect(response.status()).toBe(200);
     await expect(page.locator('h1')).toBeVisible();
     await expect(page.locator('main')).toBeVisible();
-    if (['index.html', 'it/index.html'].includes(entry.file)) await expect(page.locator('.premiere-copy')).toHaveCSS('opacity', '1');
+    const isHome = /^\/(?:de\/|es\/|it\/|fr\/)?$/.test(entry.path);
+    if (isHome) await expect(page.locator('.premiere-copy')).toHaveCSS('opacity', '1');
     expect(await page.locator('h1').evaluate(el => {
       for (let node = el; node; node = node.parentElement) {
         if (+getComputedStyle(node).opacity <= .05) return false;
@@ -30,11 +34,12 @@ for (const entry of sitePages()) {
     const navLogo = page.locator(`nav img[src*="${logoStem}"]`);
     await expect(navLogo).toHaveCount(1);
     await expect(navLogo).toBeVisible();
-    const home = entry.file.startsWith('it/') ? '/it/' : '/';
-    const homeOnlyNav = ['index.html', 'it/index.html', 'shuttle.html', 'it/navetta.html'].includes(entry.file);
+    const language = await page.locator('html').getAttribute('lang');
+    const home = language === 'en' ? '/' : '/' + language + '/';
+    const homeOnlyNav = isHome || ['shuttle.html', 'it/navetta.html'].includes(entry.file);
     if (homeOnlyNav) {
-      await expect(page.locator('nav.e27-nav a')).toHaveCount(1);
-      await expect(page.locator('nav.e27-nav a')).toHaveAttribute('href', home);
+      await expect(page.locator('nav.e27-nav .e27-brand')).toHaveAttribute('href', home);
+      await expect(page.locator('nav.e27-nav a')).toHaveCount(isHome ? 6 : 1);
       await expect(page.locator('nav.e27-nav button')).toHaveCount(0);
     } else for (const language of ['en', 'it']) {
       await expect(page.locator(`.e27-desktop .e27-languages a[lang="${language}"]`)).toHaveText(language.toUpperCase());
@@ -60,7 +65,7 @@ for (const entry of sitePages()) {
     expect(Math.abs(logoGeometry.rendered.width / logoGeometry.rendered.height - logoGeometry.pixels.width / logoGeometry.pixels.height), 'The navigation logo retains its image proportions').toBeLessThan(.03);
 
     const breadcrumb = page.locator('nav[aria-label*="readcrumb"]');
-    if (entry.indexable && !['index.html', 'it/index.html'].includes(entry.file)) {
+    if (entry.indexable && !isHome) {
       await expect(breadcrumb).toBeHidden();
       await expect(breadcrumb).toHaveAttribute('hidden', '');
     }
@@ -139,7 +144,9 @@ for (const entry of sitePages()) {
   });
 }
 
-for (const path of ['/', '/it/', '/tickets', '/it/tickets']) {
+for (const path of ['/', '/de/', '/es/', '/it/', '/fr/', '/tickets', '/it/tickets']) {
+  const language = /^\/(de|es|it|fr)\//.exec(path)?.[1] || 'en';
+  const text = key => language === 'en' ? key : messages[key][language];
   for (const outcome of ['success', 'failure']) test(`${path}: reminder ${outcome} with a stubbed response`, async ({ page }, testInfo) => {
     const requests = [];
     await page.route('https://script.google.com/**', route => {
@@ -165,8 +172,8 @@ for (const path of ['/', '/it/', '/tickets', '/it/tickets']) {
     if (testInfo.project.use.hasTouch) await submit.tap();
     else await submit.click();
     if (outcome === 'success') {
-      await expect(page.locator('#reminder-container')).toContainText(path.startsWith('/it') ? 'Grazie' : 'Thank you');
-      if (!path.includes('tickets')) await expect(page.locator('#reminder-container')).toContainText(path.startsWith('/it') ? 'La tua richiesta di promemoria è stata salvata.' : 'Your reminder request is saved.');
+      await expect(page.locator('#reminder-container')).toContainText(text('Thank you!'));
+      if (!path.includes('tickets')) await expect(page.locator('#reminder-container')).toContainText(text('Your reminder request is saved.'));
     }
     else {
       await expect(page.getByRole('alert')).toBeVisible();
@@ -174,7 +181,7 @@ for (const path of ['/', '/it/', '/tickets', '/it/tickets']) {
       await expect(form.locator('input[type="email"]')).toHaveValue('audit@example.invalid');
     }
     expect(requests.length).toBe(1);
-    const analyticsSource = `${path.includes('tickets') ? 'Tickets' : 'Home'} - ${path.startsWith('/it') ? 'IT' : 'EN'}`;
+    const analyticsSource = `${path.includes('tickets') ? 'Tickets' : 'Home'} - ${language.toUpperCase()}`;
     const submitted = new URL(requests[0]);
     expect(submitted.searchParams.get('email')).toBe('audit@example.invalid');
     expect(submitted.searchParams.get('source')).toBe(path.includes('tickets') ? analyticsSource : `${analyticsSource} | 2027 early bird`);
@@ -196,12 +203,13 @@ test('Missing URLs return a usable, noindex 404', async ({ page }) => {
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
 });
 
-for (const path of ['/', '/it/']) test(`${path}: reduced motion retains the tricolour image and visible text`, async ({ page }) => {
+for (const path of ['/', '/it/']) test(`${path}: reduced motion retains the date and booking action`, async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto(path);
   await expect(page.locator('h1')).toBeVisible();
   await expect(page.locator('.premiere-copy')).toHaveCSS('opacity', '1');
-  await expect(page.locator('.premiere-star-trails')).toBeVisible();
+  await expect(page.locator('#edition-facts')).toBeVisible();
+  await expect(page.locator('.premiere-hero-ticket')).toBeVisible();
   await expect(page.locator('.premiere-hero video')).toHaveCount(0);
 });
 
@@ -209,10 +217,13 @@ for (const path of ['/', '/it/', '/news/bachata-workshop-levels-guide-congress',
   test(`${path}: content with JavaScript disabled`, async ({ browser, baseURL }, info) => {
     const context = await browser.newContext({ javaScriptEnabled: false, viewport: info.project.use.viewport });
     const page = await context.newPage();
+    await context.route('https://**/*', route => route.fulfill({ status: 200, body: '' }));
     await page.goto(baseURL + path);
     await expect(page.locator('h1')).toBeVisible();
     if (path === '/' || path === '/it/') {
-      // Film enhancement never hides the event details without JavaScript.
+      await expect(page.locator('[data-countdown-status] time')).toBeVisible();
+      await expect(page.locator('#early-bird-email')).toBeVisible();
+      await expect(page.locator('[data-early-bird-countdown]')).toBeHidden();
       await expect(page.locator('.premiere-copy')).toHaveCSS('opacity', '1');
     }
     const display = await page.locator('h1').evaluate(el => getComputedStyle(el).opacity);

@@ -7,7 +7,7 @@ trigger: always_on
 Every new website page must follow the same style and color palette as the
 homepage so that Milano Sensual Congress has one coherent visual identity.
 This applies to all page types, including news articles, guides, landing pages,
-and forms, and equally to the English and Italian versions.
+and forms, and equally to all five published language versions.
 
 ## Source of truth
 
@@ -72,7 +72,7 @@ precedence in [AGENTS.md](../../AGENTS.md#precedence-and-scope).
 
 Before considering a new page complete, compare it visually with the homepage
 at mobile, tablet, and desktop widths (375, 768, and 1440px), and check equivalent
-styling in both languages. Fix unintended differences in palette, typography,
+English styling during editing and all four translations at push time. Fix unintended differences in palette, typography,
 navigation, buttons, and surfaces. Complete the shared
 [delivery checks](delivery.md#verification-and-completion); automated checks do
 not replace this visual comparison.

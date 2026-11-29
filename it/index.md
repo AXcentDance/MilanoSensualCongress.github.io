@@ -6,9 +6,13 @@ Il Milano Sensual Congress torna al Devero Hotel dal 19 al 21 novembre 2027. Sco
 
 Canonical: https://milanosensualcongress.com/it/
 
+19–21 novembre 2027
+
 Il mondo della bachata si incontra a Milano
 
-19–21 NOVEMBRE 2027
+### Early bird fino al 30 dic 2026
+
+[Acquista il tuo biglietto](https://lasalsadelbaile.com/MSC2027)
 
 ### Artisti
 
@@ -31,16 +35,6 @@ Il mondo della bachata si incontra a Milano
 #### David y Ines
 
 #### Aitor
-
-### Non perdere il prezzo early bird.
-
-[ACQUISTA IL TUO BIGLIETTO](https://lasalsadelbaile.com/MSC2027)
-
-Termina il 30 dicembre 2026
-
-**--** GIORNI **--** ORE **--** MIN **--** SEC
-
-Ricevi un promemoria prima che il prezzo salga.
 
 Edizione 2026
 
@@ -163,8 +157,8 @@ Scegli il livello giusto per te.
 | Ora | Sala 01 | Sala 02 | Sala 03 |
 | --- | --- | --- | --- |
 | 19:00 | **Principianti** Bachata Sensual | **Intermedio** Esencia Style | **Avanzato** Bachazouk |
-| 20:00 | **Avanzato** Esencia Style | **Principianti** Bachata Dominicana | **Intermedio** Bachata Sensual |
-| 21:00 | **Intermedio** Bachazouk | **Masterclass** | **Principianti** Bachata Dominicana |
+| 20:00 | **Avanzato** Esencia Style | **Principianti** Bachata dominicana | **Intermedio** Bachata Sensual |
+| 21:00 | **Intermedio** Bachazouk | **Masterclass** | **Principianti** Bachata dominicana |
 
 #### Biglietti *masterclass.*
 
@@ -174,10 +168,6 @@ Tre incontri
 
 ##### 3 Masterclass
 
-- Gero y Migle
-- Pablo y Raquel
-- Klau y Ros
-
 [Scopri la masterclass](https://milanosensualcongress.com/it/masterclass-bachata-partnerwork)
 
 [Prendi il tuo biglietto.](https://lasalsadelbaile.com/MSC2027)
@@ -186,8 +176,6 @@ Masterclass
 
 ##### Ladystyle
 
-- Alba
-
 [Scopri la masterclass](https://milanosensualcongress.com/it/masterclass-bachata-sensual-lady-style)
 
 [Prendi il tuo biglietto.](https://lasalsadelbaile.com/MSC2027)
@@ -195,8 +183,6 @@ Masterclass
 Masterclass
 
 ##### Bachata Dominicana
-
-- Aitor Gomez
 
 [Scopri la masterclass](https://milanosensualcongress.com/it/masterclass-bachata-dominicana)
 
@@ -252,7 +238,7 @@ Due categorie separate: Amateur e Semi-pro.
 
 Prima di partire
 
-### LE TUE
+### LE TUE DOMANDE.
 
 Novità 2027 e informazioni dall’edizione 2026.
 
@@ -274,9 +260,9 @@ Le prenotazioni degli hotel apriranno a breve.
 
 Sì, sono previsti social pomeridiani sabato e domenica. Consulta la pagina Party per gli orari e i pass richiesti.
 
-**Le lezioni e le masterclass di Bachata sono tradotte o in inglese?**
+**Le masterclass di bachata si tengono in inglese?**
 
-Sì, tutti i workshop internazionali, le masterclass e le comunicazioni dal palco per il Milano Sensual Congress si tengono in lingua inglese per accogliere il nostro pubblico europeo.
+Sì. Tutti i workshop internazionali, le masterclass e gli annunci dal palco principale del Milano Sensual Congress sono in inglese per accogliere chi arriva dall’Europa e dal resto del mondo.
 
 **Qual è l'aeroporto migliore per raggiungere il Milano Sensual Congress?**
 

@@ -18,10 +18,11 @@ only for missing information that affects a decision. Read the
 3. For SEO scope, inspect robots, canonical/hreflang reciprocity, sitemap
    coverage, internal links, headings, image alt text, social metadata, and
    structured data. Check live statuses/headers when delivery is in scope.
-4. Make the smallest justified fix in both languages. Preserve the current
-   look, URLs, event facts, forms, ticket links, and tracking requirements.
-5. Regenerate affected derived files through
-   [sync-indexes](../sync-indexes/SKILL.md), then follow delivery completion,
+4. Make the smallest justified fix in English. Apply it to the other languages
+   at push time under the [website language workflow](../../rules/delivery.md#website-languages).
+   Preserve the current look, URLs, event facts, forms, ticket links, and tracking requirements.
+5. At push time, regenerate affected derived files through
+   [sync-indexes](../sync-indexes/SKILL.md). Follow delivery completion in each phase,
    including the required browser checks and repeat performance measurements.
 
 For a saved static report, run `python3 scripts/generate_report.py`; the default

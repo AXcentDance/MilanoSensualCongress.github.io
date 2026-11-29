@@ -6,7 +6,7 @@ import sys
 from collections import defaultdict
 from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
-from site_files import ROOT, indexing_issues, page_is_indexable, page_url_path, site_pages
+from site_files import HOMEPAGES, LOCALES, ROOT, indexing_issues, page_is_indexable, page_language, page_url_path, site_pages
 
 
 def audit_page(html, page):
@@ -15,7 +15,7 @@ def audit_page(html, page):
     def require(condition, message):
         if not condition:
             errors.append(message)
-    require(soup.html and soup.html.get('lang') in ('en', 'it'), 'html needs en/it lang')
+    require(soup.html and soup.html.get('lang') == page_language(page), 'html lang must match its URL')
     require(bool(soup.head) and bool(soup.body), 'head and body required')
     if not soup.head or not soup.body:
         return errors
@@ -81,10 +81,11 @@ def audit_page(html, page):
                 require(isinstance(data.get('@graph'), list), 'JSON-LD needs @graph')
             except (ValueError, AttributeError):
                 errors.append('invalid JSON-LD graph')
-        if page not in ['index.html', 'it/index.html']:
+        if page not in HOMEPAGES.values():
             trail = soup.find('nav', attrs={'aria-label': re.compile('breadcrumb', re.I)})
             require(trail is not None and trail.has_attr('hidden') and 'display:none!important' in trail.get('style', '').replace(' ', ''), 'subpage needs the hidden breadcrumb trail')
-        for lang in ['en', 'it', 'x-default']:
+        required_languages = LOCALES if page in HOMEPAGES.values() else ('en', 'it', page_language(page))
+        for lang in {*required_languages, 'x-default'}:
             require(len(soup.head.find_all('link', hreflang=lang)) == 1, 'one hreflang ' + lang + ' required')
     for node in soup.body.find_all(attrs={'itemprop': re.compile(r'^(author|datePublished|dateModified)$')}):
         errors.append('article editorial metadata must stay in the head: ' + node.get('itemprop'))

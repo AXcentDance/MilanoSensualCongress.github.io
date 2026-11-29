@@ -13,7 +13,7 @@ import tempfile
 from urllib.parse import unquote, urlsplit
 
 from generation_support import BeautifulSoup, GenerationError, run_generator, write_outputs
-from site_files import indexable_pages
+from site_files import LOCALES, indexable_pages, page_language
 from generate_responsive_images import digest, run_tool
 from apply_responsive_images import dims, _dims_cache
 
@@ -163,8 +163,8 @@ class CardBuild:
         write_outputs(self.outputs)
 
 
-def process(path, build):
-    html = orig = Path(path).read_text(encoding='utf-8')
+def process(path, build, source=None):
+    html = orig = Path(path).read_text(encoding='utf-8') if source is None else source
     soup = BeautifulSoup(html, 'html.parser')
     if soup.head is None:
         raise GenerationError(f'{path}: required head is missing')
@@ -178,9 +178,12 @@ def process(path, build):
     canonical = canonicals[0].get('href', '').strip()
     if not (title and desc and canonical):
         raise GenerationError(f'{path}: title, description, and canonical URL must not be empty')
-    is_it = path.startswith('it/') or path.startswith('it\\')
     is_article = '/news/' in ('/' + path)
-    locale, alt_locale = ('it_IT', 'en_US') if is_it else ('en_US', 'it_IT')
+    language = page_language(path)
+    locale = LOCALES[language]
+    alternatives = {tag['hreflang'] for tag in soup.head.select('link[rel="alternate"][hreflang]')}
+    alternate_tags = ''.join(f'  <meta property="og:locale:alternate" content="{other_locale}">\n'
+                             for lang, other_locale in LOCALES.items() if lang != language and lang in alternatives)
     old_image = soup.head.find('meta', attrs={'property': 'og:image'}) or soup.head.find('meta', attrs={'name': 'og:image'})
     card, (card_w, card_h) = build.card(old_image.get('content') if old_image else None)
     esc_title, desc, canonical = (escape(value, quote=False).replace('"', '&quot;') for value in (title, desc, canonical))
@@ -201,8 +204,7 @@ def process(path, build):
   <meta property="og:image:alt" content="{esc_title}">
   <meta property="og:site_name" content="Milano Sensual Congress">
   <meta property="og:locale" content="{locale}">
-  <meta property="og:locale:alternate" content="{alt_locale}">
-  <meta name="twitter:card" content="summary_large_image">
+{alternate_tags}  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{esc_title}">
   <meta name="twitter:description" content="{desc}">
   <meta name="twitter:image" content="{SITE}{card}">

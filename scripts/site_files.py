@@ -21,6 +21,14 @@ NONINDEXED_PAGES = {
     'it/insurance.html': 'Italian participant insurance data-entry utility',
 }
 
+LOCALES = {'en': 'en_US', 'de': 'de_DE', 'es': 'es_ES', 'it': 'it_IT', 'fr': 'fr_FR'}
+HOMEPAGES = {lang: ('index.html' if lang == 'en' else f'{lang}/index.html') for lang in LOCALES}
+
+
+def page_language(page):
+    prefix = str(page).replace('\\', '/').split('/')[0]
+    return prefix if prefix in LOCALES else 'en'
+
 
 def ignored_directory(name):
     return name.startswith('.') or name in EXCLUDED

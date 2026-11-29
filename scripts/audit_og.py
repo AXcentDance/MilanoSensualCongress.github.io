@@ -2,12 +2,11 @@ import os
 import re
 import sys
 from bs4 import BeautifulSoup
-from site_files import indexable_pages
+from site_files import LOCALES, indexable_pages, page_language
 from generation_support import GenerationError
 from sync_social_meta import CardBuild
 
 ROOT_DIR = "."
-IT_DIR = "it"
 
 # Pages allowed a deliberate og:title that diverges from <title>
 # (SERP-vs-social divergence). Repo-relative paths with forward slashes,
@@ -85,7 +84,7 @@ def audit_og_tags():
     try:
         with CardBuild(ROOT_DIR) as cards:
             for path in indexable_pages():
-                file_issues = check_file(path, 'it_IT' if path.startswith('it/') else 'en_US', cards)
+                file_issues = check_file(path, LOCALES[page_language(path)], cards)
                 if file_issues:
                     print(f"{path:<40} | Found {len(file_issues)} issues:")
                     for issue in file_issues:

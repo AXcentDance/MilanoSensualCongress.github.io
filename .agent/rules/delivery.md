@@ -10,10 +10,41 @@ dancers discover Milano Sensual Congress, understand the event, and buy tickets.
 Use accurate, useful content and accessible, fast pages. Do not promise rankings,
 clicks, rich results, or AI-crawler inclusion.
 
-Apply equivalent site changes to English and Italian. Use the actual reciprocal
-`hreflang` URLs to find translated counterparts; translated slugs often differ.
-The English root and `/it/` are the two supported languages. Preserve established
-URLs and event facts; obtain facts from the current site and verified sources.
+## Website languages
+
+English is the default at `/`. Use German at `/de/`, Spanish at `/es/`,
+Italian at `/it/` and French at `/fr/`. Keep that order in the language
+selector and show each language by its native name. The root always serves English.
+
+**During editing**, create, change, preview and test only the English pages.
+Keep translation catalogs and translated pages at their previous revision.
+If an asset change would affect a translated preview, give the English draft
+its own asset URL and keep the existing asset available until the push. Use
+English-only rendering when a draft needs a generated section or style.
+Reserve multilingual generators for a requested push.
+
+**When the owner explicitly says “push”**, apply the accumulated English edits
+in the requested release to German, Spanish, Italian and French. Create any
+missing counterparts of new or changed pages, then build all four translations.
+Verify that all five versions have the same sections, artwork, layout,
+interactions and information. This includes dates, prices, availability, links,
+forms, feedback, accessibility text, metadata and structured data.
+Push the verified English pages and their translations together. The push
+request authorizes this sequence, including the push itself.
+
+Each page has its own canonical URL and links to its actual counterparts through
+reciprocal `hreflang` entries. Use the English page for `x-default`. Prefer a
+translated destination for internal links. Where a legacy detail page still
+awaits translation, link to its existing English version. Keep its existing
+Italian URL when available. The initial five-language rollout covers the homepages.
+
+For homepage drafts, edit the English `index.html`. Community figures come from
+the shared roster and its renderer. At push time, translate the final English
+messages in `data/homepage-translations.json` and run `npm run sync:indexes`.
+This builds the translated homepages and discovery files together. The static
+gate checks all four translations against the English page and their messages.
+
+## Page implementation
 
 Use static HTML, the existing self-hosted assets, and small shared scripts.
 Do not add a framework, font family, icon library, or animation dependency to
@@ -22,7 +53,8 @@ solve a problem that the current stack handles simply.
 For a new page, start from the closest current page and follow the
 [design](../skills/frontend-design/SKILL.md) and
 [schema](../skills/schema-graph/SKILL.md) workflows.
-Include a useful internal link from an existing page and the translated partner.
+Link a new English page from an existing English page. Add the equivalent
+internal links and reciprocal language links when preparing the requested push.
 The static gate and page-discovery tools find new HTML pages automatically; copied markup still
 needs inspection and testing.
 [`scripts/site_files.py`](../../scripts/site_files.py) owns public-page discovery
@@ -30,8 +62,8 @@ and the approved nonindexed utility-page policy; use it for page selection
 instead of maintaining another exclusion list or robots parser.
 
 For page additions, removals, renames, metadata or substantive content changes,
-follow [sync-indexes](../skills/sync-indexes/SKILL.md) once after the edits; it
-owns social metadata, sitemap, feeds, and LLM/Markdown outputs. For asset builds,
+run [sync-indexes](../skills/sync-indexes/SKILL.md) when preparing the requested
+push. It owns social metadata, sitemap, feeds, and LLM/Markdown outputs. For asset builds,
 follow [performance](performance.md#render-and-load). Editorial dates follow
 [article metadata](article-metadata-only.md); CSS-only work needs no content rewrite.
 
@@ -49,11 +81,10 @@ including unstaged exclusion rules; ignored Finder metadata is left alone.
 Choose checks for the complete change set. Before a release, consider all files
 being released, not only the latest task.
 
-While editing, run the checker or regression tests that cover the affected
-behavior. The [performance rule](performance.md#measured-acceptance) owns the
-scope of rendered checks: affected pages and views, including their shared
-dependencies and translations. Its selectors support both quick diagnosis and
-the final required coverage; retain its browser, device and score requirements.
+While editing, verify the affected English pages and behavior. During a
+requested push, extend verification to their translated counterparts and shared
+dependencies. The [performance rule](performance.md#measured-acceptance)
+defines the required browser, device and score coverage.
 
 An internal-instructions or memory-only change set may contain only:
 
@@ -74,7 +105,9 @@ and dependencies are outside this exception. If the change set includes any
 file outside the list, or its classification is uncertain, use the normal gates
 below. Explicitly requested checks still apply.
 
-For all other change sets, after the necessary generators, run locally:
+For English website drafts, use the focused English checks above. Run the
+following full local check after the multilingual build for a requested push.
+Other technical change sets outside this drafting workflow also use this check.
 
 ```bash
 npm run check

@@ -2,6 +2,18 @@
 (() => {
   const body = document.body;
   if (!body.classList.contains('home-premiere')) return;
+  const languages = document.querySelector('.home-languages');
+  if (languages) {
+    document.addEventListener('click', event => {
+      if (languages.open && !languages.contains(event.target)) languages.open = false;
+    });
+    languages.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && languages.open) {
+        languages.open = false;
+        languages.querySelector('summary').focus();
+      }
+    });
+  }
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   let paused = false;
   try { paused = sessionStorage.getItem('msc-motion-paused') === 'true'; } catch (_) { /* Storage is optional. */ }

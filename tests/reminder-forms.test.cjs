@@ -4,11 +4,12 @@ const { resolve } = require('node:path');
 const { test } = require('node:test');
 const vm = require('node:vm');
 
-const pages = ['index.html', 'tickets.html', 'it/index.html', 'it/tickets.html'];
+const pages = ['index.html', 'de/index.html', 'es/index.html', 'it/index.html', 'fr/index.html', 'tickets.html', 'it/tickets.html'];
+const messages = require('../data/homepage-translations.json').messages;
 
 function mount(page, { reply = 'success', httpOK = true, networkError = false, analyticsError = false, sourceOverride, analyticsSourceOverride } = {}) {
   const html = readFileSync(resolve(__dirname, '..', page), 'utf8');
-  const script = /<script src="(\/js\/reminder-form\.js\?v=\d+)" defer><\/script>/.exec(html);
+  const script = /<script\b(?=[^>]*\bdefer\b)[^>]*\bsrc="(\/js\/reminder-form\.js\?v=\d+)"[^>]*>/.exec(html);
   assert.ok(script, `${page} loads the shared reminder handler`);
   const handler = readFileSync(resolve(__dirname, '..', script[1].split('?')[0].slice(1)), 'utf8');
   const success = { innerHTML: /<template id="reminder-success">([\s\S]*?)<\/template>/.exec(html)[1] };
@@ -67,6 +68,8 @@ function mount(page, { reply = 'success', httpOK = true, networkError = false, a
 }
 
 for (const page of pages) {
+  const language = page.includes('/') ? page.split('/')[0] : 'en';
+  const text = key => language === 'en' ? key : messages[key][language];
   test(`${page}: CSP permits the request and Google response redirect`, () => {
     const { html } = mount(page);
     for (const directive of ['connect-src', 'form-action']) {
@@ -87,17 +90,18 @@ for (const page of pages) {
     assert.equal(request.options.mode, 'cors');
     assert.equal(request.options.cache, 'no-store');
     assert.equal(app.button.disabled, true);
-    assert.match(app.button.innerHTML, page.startsWith('it/') ? /Invio in corso/ : /Processing/);
+    assert.ok(app.button.innerHTML.includes(text('Processing...').replace(/\.{3}|…/g, '').trim()));
     assert.equal(app.container.innerHTML, 'Original form');
     assert.equal(app.leads.length, 0);
     await app.submit();
     assert.equal(app.request(), request);
     app.finish();
     await pending;
-    assert.match(app.container.innerHTML, page.startsWith('it/') ? /Grazie!/ : /Thank you!/);
-    assert.equal(app.container.innerHTML.includes('href="artists"'), page.endsWith('index.html'));
+    assert.ok(app.container.innerHTML.includes(text('Thank you!')));
+    const artistsPath = language === 'it' ? '/it/artists' : '/artists';
+    assert.equal(app.container.innerHTML.includes('href="' + artistsPath + '"'), page.endsWith('index.html'));
     assert.equal(app.leads.length, 1);
-    const expectedAnalyticsSource = `${page.endsWith('index.html') ? 'Home' : 'Tickets'} - ${page.startsWith('it/') ? 'IT' : 'EN'}`;
+    const expectedAnalyticsSource = `${page.endsWith('index.html') ? 'Home' : 'Tickets'} - ${language.toUpperCase()}`;
     assert.equal(app.analyticsSource, expectedAnalyticsSource);
     assert.deepEqual(app.leads[0], { source: app.analyticsSource });
     assert.equal(app.timer(), null);
@@ -118,7 +122,7 @@ for (const page of pages) {
       assert.equal(app.button.disabled, false);
       assert.equal(app.button.innerHTML, 'Submit');
       assert.equal(app.status.hidden, false);
-      assert.match(app.status.textContent, page.startsWith('it/') ? /Non è stato possibile/ : /could not confirm/);
+      assert.equal(app.status.textContent, text('We could not confirm your reminder. Please try again or contact us on WhatsApp.'));
       assert.equal(app.leads.length, 0);
       assert.equal(app.timer(), null);
     });
@@ -145,7 +149,7 @@ for (const page of pages) {
     const pending = app.submit();
     app.finish();
     await pending;
-    assert.match(app.container.innerHTML, page.startsWith('it/') ? /Grazie!/ : /Thank you!/);
+    assert.ok(app.container.innerHTML.includes(text('Thank you!')));
     assert.equal(app.status.hidden, true);
   });
 }

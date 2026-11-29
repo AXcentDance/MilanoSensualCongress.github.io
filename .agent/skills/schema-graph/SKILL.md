@@ -1,6 +1,6 @@
 ---
 name: schema-graph
-description: Maintain accurate page metadata and a connected head JSON-LD graph for this bilingual site, including new pages and SEO fixes.
+description: Maintain accurate page metadata and a connected head JSON-LD graph for this multilingual site, including new pages and SEO fixes.
 ---
 
 # Metadata and schema
@@ -45,11 +45,11 @@ absent from the page merely to increase markup coverage.
 ## Current facts, not frozen templates
 
 - `index.html` owns shared organization/event identity, dates, venue and ticket
-  destination. `it/index.html` supplies translated copy. The visible
+  destination. Each translated homepage supplies its own copy. The visible
   `#congress-facts` paragraph on each homepage owns that language's statistics;
   the LLM summary reads these sources through `scripts/event_facts.py`.
   `scripts/check_event_facts.py` checks copied global event/organization facts
-  and bilingual statistics quantities. Keep translations and subevents distinct.
+  and the statistics quantities in each language. Keep translations and subevents distinct.
   Timed facts accept valid `Z` or numeric offsets and compare the actual instant;
   the LLM summary renders event calendar dates in Europe/Rome. Preserve the
   original schema spelling and editorial timestamps.
@@ -81,17 +81,18 @@ python3 scripts/check_event_facts.py --review-copy --base HEAD
 
 For already committed edits, replace `HEAD` with the commit before those facts
 changed. The report compares the homepage sources and canonical price constants,
-then lists candidate public passages with file/line locations. Review their
-translated counterparts and any schedule images/countdowns; reconcile current
-sales copy and dates with the new source. Preserve clearly historical article
+then lists candidate public passages with file/line locations. Review the
+English copy, schedule images and countdowns during editing. At push time,
+reconcile their translated counterparts with the same facts. Preserve clearly historical article
 prices/dates, independent offers and other hotels/events when their context is
 still accurate. Record the reviewed pages and intentional exceptions in the task
 result. The report does not rewrite prose or certify factual accuracy; its
 candidate matching is a search aid. If Git/source comparison fails, resolve it
 or perform the same explicit review against the verified prior facts.
 
-Use one canonical URL, reciprocal `en`/`it`/`x-default`, language-correct titles,
-descriptions and `inLanguage`. Apply equivalent graph changes to both languages.
+Use one canonical URL, reciprocal alternates for each available language and English `x-default`, language-correct titles,
+descriptions and `inLanguage`. Apply equivalent graph changes to the four
+translations during the requested push.
 Follow [sync-indexes](../sync-indexes/SKILL.md) for social metadata and generated
 files, then [delivery completion](../../rules/delivery.md#verification-and-completion).
 The schema checks validate local invariants, not search-engine eligibility;

@@ -8,11 +8,13 @@ async function expectIntegratedHeroBelowNavigation(page) {
   const nav = await page.locator('.e27-nav').boundingBox();
   const media = await page.locator('.premiere-media').boundingBox();
   expect(media.y).toBeGreaterThanOrEqual(nav.y + nav.height - 1);
-  await expect(page.locator('.premiere-star-trails')).toBeVisible();
   await expect(page.locator('.premiere-hero video, .premiere-film-control')).toHaveCount(0);
   const dates = await page.locator('#edition-facts').boundingBox();
   const panel = await page.locator('#early-bird').boundingBox();
-  expect(dates.y + dates.height).toBeLessThanOrEqual(panel.y);
+  const title = await page.locator('h1').boundingBox();
+  expect(dates.y + dates.height).toBeLessThanOrEqual(title.y);
+  expect(title.y + title.height).toBeLessThanOrEqual(panel.y);
+  expect(panel.y + panel.height, 'The entire early-bird panel fits on the opening screen').toBeLessThanOrEqual(page.viewportSize().height);
 }
 
 for (const path of ['/', '/it/']) {
@@ -43,18 +45,17 @@ for (const path of ['/', '/it/']) {
     await expect(facts.locator('time[datetime="2027-11-19"]')).toBeVisible();
     await expect(facts.locator('time[datetime="2027-11-21"]')).toBeVisible();
     expect(await facts.evaluate(dates => Boolean(dates.compareDocumentPosition(document.getElementById('early-bird')) & Node.DOCUMENT_POSITION_FOLLOWING)), 'The event dates introduce the signup in reading order').toBe(true);
-    const heroTicket = page.locator('#early-bird').getByRole('link', { name: path === '/it/' ? 'ACQUISTA IL TUO BIGLIETTO' : 'BUY YOUR TICKET', exact: true });
+    const heroTicket = page.locator('#early-bird').getByRole('link', { name: path === '/it/' ? 'Acquista il tuo biglietto' : 'Buy your ticket', exact: true });
     await expect(heroTicket).toBeVisible();
     await expect(heroTicket).toHaveAttribute('href', 'https://lasalsadelbaile.com/MSC2027');
     const heroTicketBounds = await heroTicket.boundingBox();
     const signupBounds = await page.locator('#early-bird').boundingBox();
     expect(heroTicketBounds.height, 'The hero ticket link retains a usable touch target').toBeGreaterThanOrEqual(44);
-    expect(heroTicketBounds.y, 'Ticket purchase is inside the early-bird panel').toBeGreaterThan(signupBounds.y);
-    expect(heroTicketBounds.y + heroTicketBounds.height).toBeLessThan(signupBounds.y + signupBounds.height);
-    const reminderBounds = await page.locator('#reminder-form').boundingBox();
-    if (page.viewportSize().width <= 700) expect(heroTicketBounds.y + heroTicketBounds.height, 'Ticket purchase precedes the reminder form').toBeLessThanOrEqual(reminderBounds.y);
-    else expect(heroTicketBounds.x + heroTicketBounds.width).toBeLessThanOrEqual(reminderBounds.x);
-
+    expect(heroTicketBounds.y).toBeGreaterThanOrEqual(signupBounds.y);
+    const reminder = page.locator('#reminder-form');
+    await expect(reminder.locator('input[type="email"]')).toBeInViewport({ ratio: 1 });
+    await expect(reminder.getByRole('button')).toBeInViewport({ ratio: 1 });
+    await expect(page.locator('#early-bird details')).toHaveCount(0);
 
     await expect(page.locator('.scene-home, .e27-spark, .home-play-seal, .premiere-poster, #congress-film')).toHaveCount(0);
     expect(await page.locator('#artist-showcase').evaluate(artists => {
@@ -68,7 +69,7 @@ for (const path of ['/', '/it/']) {
     const copyBox = await page.locator('.premiere-copy').boundingBox();
     const dateBox = await facts.boundingBox();
     expect(dateBox.y + dateBox.height, 'The date introduces the full lineup').toBeLessThanOrEqual(lineupBox.y);
-    expect(copyBox.y, 'Booking follows the entire lineup at every width').toBeGreaterThanOrEqual(lineupBox.y + lineupBox.height);
+    expect(copyBox.y + copyBox.height, 'The lineup follows the booking panel').toBeLessThanOrEqual(lineupBox.y);
     if (page.viewportSize().width > 700) {
       const cards = await page.locator('#artist-showcase .e27-artist').evaluateAll(items => items.map(item => item.getBoundingClientRect().toJSON()));
       expect(Math.abs(cards[0].y - cards[4].y)).toBeLessThan(1);
@@ -76,6 +77,13 @@ for (const path of ['/', '/it/']) {
       expect(cards[5].y).toBeGreaterThan(cards[0].bottom);
       expect(cards[2].y).toBeLessThan(cards[1].y);
       expect(cards[1].y).toBeLessThan(cards[0].y);
+      const accentGaps = await page.locator('#artist-showcase .e27-artist').evaluateAll(items => items.map(card => {
+        const accent = getComputedStyle(card, '::after');
+        const bottomOffset = accent.position === 'absolute' ? parseFloat(accent.bottom) : 0;
+        const lineTop = card.getBoundingClientRect().bottom - bottomOffset - parseFloat(accent.height);
+        return lineTop - card.querySelector('.e27-artist-heading').getBoundingClientRect().bottom;
+      }));
+      for (const gap of accentGaps) expect(gap, 'The gradient sits 8px below each nameplate').toBeCloseTo(8, 1);
     }
     const learning = page.locator('#your-level');
     const italian = path === '/it/';
@@ -164,11 +172,14 @@ for (const path of ['/', '/it/']) {
     const options = masterclasses.locator('.learning-masterclass-option');
     await expect(options).toHaveCount(3);
     const optionBounds = [];
-    for (const option of await options.all()) {
+    const detailPaths = italian
+      ? ['/it/masterclass-bachata-partnerwork', '/it/masterclass-bachata-sensual-lady-style', '/it/masterclass-bachata-dominicana']
+      : ['/bachata-partnerwork-masterclasses', '/bachata-sensual-lady-style-masterclass', '/dominican-bachata-masterclass'];
+    for (const [index, option] of (await options.all()).entries()) {
       const ticket = option.locator('.learning-masterclass-ticket');
       await expect(ticket).toHaveAttribute('href', 'https://lasalsadelbaile.com/MSC2027');
       expect((await ticket.boundingBox()).height).toBeGreaterThanOrEqual(44);
-      await expect(option.locator('.learning-masterclass-details')).toHaveAttribute('href', /masterclass#(three-masterclasses|ladystyle|dominican-bachata)$/);
+      await expect(option.locator('.learning-masterclass-details')).toHaveAttribute('href', detailPaths[index]);
       optionBounds.push(await option.boundingBox());
     }
     if (page.viewportSize().width > 1100) {
@@ -207,12 +218,16 @@ for (const path of ['/', '/it/']) {
     expect(await stylesheet.textContent()).toMatch(/\.home-premiere\b/);
   });
 
-  test(`${path}: a wide short desktop preserves the hero and text below the header`, async ({ page }, testInfo) => {
-    test.skip(testInfo.project.use.viewport.width < 1000, 'Additional desktop geometry; standard phone and tablet are covered above');
-    await page.setViewportSize({ width: 2048, height: 720 });
-    await page.goto(path);
-    await page.evaluate(() => document.fonts.ready);
-    await expectIntegratedHeroBelowNavigation(page);
-    expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1)).toBe(true);
+  test(`${path}: the opening panel also fits short phones and desktops`, async ({ page }, testInfo) => {
+    const width = testInfo.project.use.viewport.width;
+    test.skip(width > 700 && width < 1000, 'The standard tablet is covered above');
+    const viewports = width <= 700 ? [{ width: 320, height: 568 }] : [{ width: 1023, height: 874 }, { width: 2048, height: 720 }];
+    for (const viewport of viewports) {
+      await page.setViewportSize(viewport);
+      await page.goto(path);
+      await page.evaluate(() => document.fonts.ready);
+      await expectIntegratedHeroBelowNavigation(page);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1)).toBe(true);
+    }
   });
 }

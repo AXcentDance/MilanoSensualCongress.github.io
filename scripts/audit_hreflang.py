@@ -1,25 +1,30 @@
 #!/usr/bin/env python3
 """Check complete, genuinely reciprocal language clusters on every public page."""
 import sys
-from site_files import classified_pages
+from site_files import HOMEPAGES, LOCALES, classified_pages, page_language
 
 
 def validate_clusters(pages):
     issues = []
-    by_url = {data['canonical']: data for data in pages.values()}
+    by_url = {data['canonical']: name for name, data in pages.items()}
     for name, page in pages.items():
         links = page['links']
-        language = 'it' if name.startswith('it/') else 'en'
+        language = page_language(name)
         if links.get(language) != page['canonical']:
             issues.append(f'{name}: own-language hreflang must equal canonical')
         if links.get('x-default') != links.get('en'):
             issues.append(f'{name}: x-default must identify the English counterpart')
-        for lang in ['en', 'it', 'x-default']:
+        expanded = name in HOMEPAGES.values() or any(lang in links for lang in ('de', 'es', 'fr'))
+        required = LOCALES if expanded else ('en', 'it')
+        for lang in sorted(set(required) | set(links) | {'x-default'}):
             target = by_url.get(links.get(lang))
+            expected = 'en' if lang == 'x-default' else lang
             if target is None:
                 issues.append(f'{name}: {lang} does not resolve to an indexable canonical page')
-            elif target['links'] != links:
-                issues.append(f'{name}: {lang} target does not link back to the same EN/IT cluster')
+            elif expected not in LOCALES or page_language(target) != expected:
+                issues.append(f'{name}: wrong target for {lang}')
+            elif pages[target]['links'] != links:
+                issues.append(f'{name}: {lang} target does not link back to the same language cluster')
     return issues
 
 

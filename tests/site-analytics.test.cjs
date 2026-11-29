@@ -115,9 +115,9 @@ test('reminder conversions send the known form source without contact details', 
   assert.equal(page.tracks().filter(args => args[1] === 'Lead').length, 1);
 });
 
-for (const language of ['en', 'it']) {
+for (const [language, group] of Object.entries({ en: 'English', de: 'German', es: 'Spanish', it: 'Italian', fr: 'French' })) {
   test(language + ': page reporting preserves UTM campaigns and removes other query strings', () => {
-    const path = language === 'it' ? '/it/' : '/';
+    const path = language === 'en' ? '/' : '/' + language + '/';
     const page = mount({
       complete: true, language,
       url: 'https://milanosensualcongress.com' + path + '?utm_source=instagram&utm_campaign=congress&email=private@example.com#secret'
@@ -127,7 +127,7 @@ for (const language of ['en', 'it']) {
     assert.equal(config[1], 'G-YR3PM2QG8J');
     assert.equal(config[2].page_location, 'https://milanosensualcongress.com' + path + '?utm_source=instagram&utm_campaign=congress');
     assert.equal(config[2].page_referrer, 'https://www.google.com/search');
-    assert.equal(config[2].content_group, language === 'it' ? 'Italian' : 'English');
+    assert.equal(config[2].content_group, group);
     assert.equal(config[2].allow_google_signals, false);
     assert.equal(config[2].allow_ad_personalization_signals, false);
     assert.equal('debug_mode' in config[2], false);

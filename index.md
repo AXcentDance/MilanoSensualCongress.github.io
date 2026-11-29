@@ -6,9 +6,13 @@ Milano Sensual Congress returns to Devero Hotel on 19–21 November 2027. Explor
 
 Canonical: https://milanosensualcongress.com/
 
+19–21 November 2027
+
 The Bachata World Meets in Milano
 
-19–21 NOVEMBER 2027
+### Early bird until 30 Dec 2026
+
+[Buy your ticket](https://lasalsadelbaile.com/MSC2027)
 
 ### Artists
 
@@ -31,16 +35,6 @@ The Bachata World Meets in Milano
 #### David y Ines
 
 #### Aitor
-
-### Don’t miss early bird price.
-
-[BUY YOUR TICKET](https://lasalsadelbaile.com/MSC2027)
-
-Ends 30 December 2026
-
-**--** DAYS **--** HRS **--** MIN **--** SEC
-
-Get a reminder before the price goes up.
 
 2026 edition
 
@@ -163,8 +157,8 @@ Attend the right level for you.
 | Time | Room 01 | Room 02 | Room 03 |
 | --- | --- | --- | --- |
 | 19:00 | **Beginner** Bachata Sensual | **Intermediate** Esencia Style | **Advanced** Bachazouk |
-| 20:00 | **Advanced** Esencia Style | **Beginner** Bachata Dominicana | **Intermediate** Bachata Sensual |
-| 21:00 | **Intermediate** Bachazouk | **Masterclass** | **Beginner** Bachata Dominicana |
+| 20:00 | **Advanced** Esencia Style | **Beginner** Dominican bachata | **Intermediate** Bachata Sensual |
+| 21:00 | **Intermediate** Bachazouk | **Masterclass** | **Beginner** Dominican bachata |
 
 #### Masterclass *tickets.*
 

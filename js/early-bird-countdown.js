@@ -1,52 +1,37 @@
 (() => {
   'use strict';
 
-  document.querySelectorAll('[data-early-bird-countdown]').forEach(root => {
-    const units = ['days', 'hours', 'minutes', 'seconds'].map(unit =>
-      root.querySelector(`[data-countdown-unit="${unit}"]`));
-    if (units.some(unit => !unit)) return;
-
-    root.setAttribute('role', 'timer');
-    root.setAttribute('aria-live', 'off');
-    const value = root.dataset.deadline || '';
+  const day = 24 * 60 * 60 * 1000;
+  document.querySelectorAll('[data-early-bird-countdown]').forEach(timer => {
+    const { deadline: value, daysLeft, tomorrow, lastDay, expiredMessage, expiredDescription } = timer.dataset;
     const format = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,3})?(?:Z|[+-]\d{2}:\d{2})$/;
-    const deadline = format.test(value) ? Date.parse(value) : NaN;
-    const calendar = format.test(value) ? new Date(`${value.slice(0, 19)}Z`) : null;
-    // Require an explicit offset and a real date; Date.parse alone normalizes February 30.
-    if (!Number.isFinite(deadline) || !calendar || !Number.isFinite(calendar.getTime()) ||
-        calendar.toISOString().slice(0, 19) !== value.slice(0, 19)) {
-      units.forEach(unit => { unit.textContent = '--'; });
-      return;
-    }
+    if (!format.test(value) || !daysLeft || !tomorrow || !lastDay) return;
+    const deadline = Date.parse(value);
+    const calendar = new Date(`${value.slice(0, 19)}Z`);
+    // Date.parse alone normalizes dates such as February 30.
+    if (!Number.isFinite(deadline) || !Number.isFinite(calendar.getTime()) ||
+        calendar.toISOString().slice(0, 19) !== value.slice(0, 19)) return;
 
-    const status = root.parentElement?.querySelector('[data-countdown-status]');
-    let interval;
-    const stop = () => {
-      if (interval !== undefined) clearInterval(interval);
-      interval = undefined;
-    };
-    const update = () => {
-      const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
-      const values = [Math.floor(remaining / 86400), Math.floor(remaining / 3600) % 24,
-        Math.floor(remaining / 60) % 60, remaining % 60];
-      units.forEach((unit, index) => {
-        const text = String(values[index]).padStart(2, '0');
-        if (unit.textContent !== text) unit.textContent = text;
-      });
-      if (!remaining) {
-        stop();
-        if (status && root.dataset.expiredMessage) status.textContent = root.dataset.expiredMessage;
-        [['h2', 'expiredHeading'], ['#early-bird-description', 'expiredDescription']].forEach(([selector, key]) => {
-          const element = root.parentElement?.querySelector(selector);
-          if (element && root.dataset[key]) element.textContent = root.dataset[key];
-        });
+    const offer = timer.closest('section');
+    const status = offer.querySelector('[data-countdown-status]');
+    const description = offer.querySelector('#early-bird-description');
+    let nextUpdate;
+    function refresh() {
+      clearTimeout(nextUpdate);
+      const remaining = deadline - Date.now();
+      timer.hidden = remaining <= 0;
+      if (timer.hidden) {
+        if (status && expiredMessage) status.textContent = expiredMessage;
+        if (description && expiredDescription) description.textContent = expiredDescription;
+        return;
       }
-      return remaining;
-    };
-    const refresh = () => {
-      stop();
-      if (update() && !document.hidden) interval = setInterval(update, 1000);
-    };
+      // The cutoff is midnight after the final day in Italy.
+      const days = Math.ceil(remaining / day) - 1;
+      if (days === 0) timer.textContent = lastDay;
+      else if (days === 1) timer.textContent = tomorrow;
+      else timer.textContent = daysLeft.replace('{days}', String(days));
+      if (!document.hidden) nextUpdate = setTimeout(refresh, remaining - days * day);
+    }
     document.addEventListener('visibilitychange', refresh);
     refresh();
   });

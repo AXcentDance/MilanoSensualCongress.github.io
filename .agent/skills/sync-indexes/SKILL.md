@@ -1,19 +1,22 @@
 ---
 name: sync-indexes
-description: Regenerate the sitemap, AI context, Markdown twins and feeds after page, metadata or substantive content changes; the single index workflow for this site.
+description: Build homepage translations and discovery files for an explicitly requested website push.
 ---
 
 # Synchronize derived files
 
-Run once after completing bilingual page additions/removals/renames, metadata
-changes, or substantive content edits, from the repository root:
+Use the [website language workflow](../../rules/delivery.md#website-languages).
+During routine edits, preview the English page directly. This command writes
+the other language versions. Run it from the repository root only when the
+owner explicitly asks to push, after preparing the translations of pending
+page, metadata and content changes.
 
 ```bash
 npm run sync:indexes
 ```
 
 [`scripts/sync_indexes.py`](../../../scripts/sync_indexes.py) owns the order:
-validate shared facts, synchronize social metadata, then produce Markdown twins,
+render the homepage translations, validate shared facts, synchronize social metadata, then produce Markdown twins,
 feeds, sitemap and LLM exports. It stops at the first failure. Earlier completed
 steps may already have updated files; resolve the error, rerun the workflow and
 review the complete diff before publication. Preserved older outputs do not

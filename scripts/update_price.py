@@ -88,7 +88,7 @@ def visit(node, price, valid_through, problems, page, apply_changes, valid_from=
         name = node.get('name')
 
         if 'Offer' in types:
-            if is_full_pass_name(name):
+            if node.get('@id') == 'https://milanosensualcongress.com/tickets#full-pass' or is_full_pass_name(name):
                 handle_field(node, 'price', price, f'offer "{name}"')
                 if valid_from is not None:
                     handle_field(node, 'validFrom', valid_from, f'offer "{name}"')

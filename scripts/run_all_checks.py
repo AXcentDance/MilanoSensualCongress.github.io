@@ -29,6 +29,7 @@ CHECKERS = [
     (['scripts/audit_schema.py'], 'Structured data'),
     (['scripts/check_event_facts.py'], 'Shared congress facts'),
     (['scripts/audit_hreflang.py'], 'Language relationships'),
+    (['scripts/render_homepages.py', '--check'], 'Homepage translation parity'),
     (['scripts/audit_og.py'], 'Social metadata'),
     (['scripts/audit_headings.py'], 'Heading structure'),
     (['scripts/check_orphans.py'], 'Page reachability'),

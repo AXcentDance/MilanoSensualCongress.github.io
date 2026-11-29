@@ -5,134 +5,85 @@ const { test } = require('node:test');
 const vm = require('node:vm');
 
 const script = readFileSync(resolve(__dirname, '../js/early-bird-countdown.js'), 'utf8');
+const deadline = '2026-12-31T00:00:00+01:00';
 
-function mount({ deadline, now = '2026-12-29T20:58:55Z', hidden = false,
-  expiredMessage = 'Early bird has ended.', expiredHeading, expiredDescription } = {}) {
-  let time = Date.parse(now);
-  let nextId = 0;
-  let visibility;
-  const intervals = new Map();
-  const fields = Object.fromEntries(['days', 'hours', 'minutes', 'seconds']
-    .map(unit => [unit, { textContent: '--' }]));
-  const attributes = {};
-  const status = { textContent: 'Time until early bird ends.' };
-  const heading = { textContent: 'Don’t miss the early bird price.' };
-  const description = { textContent: 'Get a reminder before the price goes up.' };
-  const root = {
-    dataset: { deadline, expiredMessage, expiredHeading, expiredDescription },
-    querySelector: selector => fields[/"(\w+)"/.exec(selector)[1]],
-    parentElement: { querySelector: selector => ({
-      '[data-countdown-status]': status, h2: heading, '#early-bird-description': description
-    })[selector] },
-    setAttribute: (name, value) => { attributes[name] = value; }
+function mount({ cutoff = deadline, now = '2026-11-28T12:00:00Z' } = {}) {
+  let clock = Date.parse(now);
+  let visibilityChanged;
+  let next;
+  const status = { textContent: 'Early bird until 30 Dec 2026' };
+  const description = { textContent: 'Get a reminder before the price goes up' };
+  const offer = { querySelector: selector => ({ '[data-countdown-status]': status, '#early-bird-description': description })[selector] };
+  const timer = {
+    hidden: true, textContent: '', closest: () => offer,
+    dataset: { deadline: cutoff, daysLeft: '{days} days left', tomorrow: 'Ends tomorrow', lastDay: 'Last day',
+      expiredMessage: 'Early bird has ended.', expiredDescription: 'Leave your email for 2027 congress updates.' }
   };
   const document = {
-    hidden,
-    querySelectorAll: () => [root],
-    addEventListener: (event, listener) => { assert.equal(event, 'visibilitychange'); visibility = listener; }
+    hidden: false, querySelectorAll: () => [timer],
+    addEventListener(event, listener) { assert.equal(event, 'visibilitychange'); visibilityChanged = listener; }
   };
-  class Clock extends Date { static now() { return time; } }
+  class Clock extends Date { static now() { return clock; } }
   vm.runInNewContext(script, {
     document, Date: Clock,
-    setInterval: (callback, delay) => {
-      assert.equal(delay, 1000);
-      intervals.set(++nextId, callback);
-      return nextId;
-    },
-    clearInterval: id => intervals.delete(id)
+    setTimeout(callback, delay) { next = { callback, at: clock + delay }; return 1; },
+    clearTimeout() { next = undefined; }
   });
-  return {
-    attributes, status, heading, description,
-    display: () => Object.values(fields).map(field => field.textContent).join(':'),
-    ticking: () => intervals.size,
-    advance: milliseconds => { time += milliseconds; [...intervals.values()].forEach(tick => tick()); },
-    visibility: isHidden => { document.hidden = isHidden; visibility?.(); }
+  return { timer, status, description, nextUpdate: () => next?.at,
+    advance(to) { clock = Date.parse(to); if (next && clock >= next.at) next.callback(); },
+    visibility(hidden) { document.hidden = hidden; visibilityChanged(); }
   };
 }
 
-test('early-bird timer uses the supplied timezone offset, not the viewer timezone', () => {
-  const timer = mount({ deadline: '2026-12-30T23:00:00+01:00' });
-  assert.equal(timer.display(), '01:01:01:05');
-  timer.advance(1000);
-  assert.equal(timer.display(), '01:01:01:04');
-  assert.equal(timer.ticking(), 1);
-  assert.deepEqual(timer.attributes, { role: 'timer', 'aria-live': 'off' });
-  assert.equal(mount({ deadline: '2026-12-30T22:00:00Z' }).display(), '01:01:01:05');
-  assert.equal(mount({ deadline: '2026-12-30T17:00:00-05:00' }).display(), '01:01:01:05');
+test('the short countdown changes at midnight in Italy and keeps the final deadline visible', () => {
+  const app = mount();
+  assert.equal(app.timer.hidden, false);
+  assert.equal(app.timer.textContent, '32 days left');
+  assert.equal(app.nextUpdate(), Date.parse('2026-11-29T00:00:00+01:00'));
+  app.advance('2026-12-29T00:00:00+01:00');
+  assert.equal(app.timer.textContent, 'Ends tomorrow');
+  app.advance('2026-12-30T00:00:00+01:00');
+  assert.equal(app.timer.textContent, 'Last day');
+  app.advance('2026-12-30T23:59:59.999+01:00');
+  assert.equal(app.timer.textContent, 'Last day');
+  assert.match(app.status.textContent, /30 Dec 2026/);
+  app.advance(deadline);
+  assert.equal(app.timer.hidden, true);
+  assert.equal(app.status.textContent, 'Early bird has ended.');
+  assert.match(app.description.textContent, /congress updates/);
+  assert.equal(app.nextUpdate(), undefined);
 });
 
-test('early-bird timer stays positive during its last fraction of a second', () => {
-  const timer = mount({ deadline: '2026-12-29T20:58:55.001Z' });
-  assert.equal(timer.display(), '00:00:00:01');
-  timer.advance(1);
-  assert.equal(timer.display(), '00:00:00:00');
-  assert.equal(timer.ticking(), 0);
-});
-
-for (const deadline of [undefined, '', 'not a date', '2026-12-30', '2026-12-30T23:00:00',
-  '2026-02-30T23:00:00+01:00', '2026-12-30T24:00:00+01:00', '2026-12-30T23:00:00+25:00']) {
-  test(`early-bird timer does not invent a deadline for ${JSON.stringify(deadline)}`, () => {
-    const timer = mount({ deadline });
-    assert.equal(timer.display(), '--:--:--:--');
-    assert.equal(timer.ticking(), 0);
-    assert.equal(timer.status.textContent, 'Time until early bird ends.');
-  });
-}
-
-test('early-bird timer clamps at expiry and shows the localised message', () => {
-  const timer = mount({ deadline: '2026-12-29T20:59:00Z', expiredMessage: 'La tariffa early bird è terminata.' });
-  timer.advance(7000);
-  assert.equal(timer.display(), '00:00:00:00');
-  assert.equal(timer.status.textContent, 'La tariffa early bird è terminata.');
-  assert.equal(timer.ticking(), 0);
-  timer.advance(86400000);
-  assert.equal(timer.display(), '00:00:00:00');
-});
-
-test('early-bird timer never starts an interval when already expired', () => {
-  for (const deadline of ['2026-12-29T20:58:55Z', '2026-12-29T20:58:54Z']) {
-    const timer = mount({ deadline });
-    assert.equal(timer.display(), '00:00:00:00');
-    assert.equal(timer.ticking(), 0);
-    assert.equal(timer.status.textContent, 'Early bird has ended.');
+test('equivalent offsets give the same day count and next update', () => {
+  const original = mount();
+  for (const cutoff of ['2026-12-30T23:00:00Z', '2026-12-30T18:00:00-05:00']) {
+    const result = mount({ cutoff });
+    assert.equal(result.timer.textContent, original.timer.textContent);
+    assert.equal(result.nextUpdate(), original.nextUpdate());
   }
 });
 
-test('early-bird timer updates optional expiry copy only when the offer has ended', () => {
-  const timer = mount({ deadline: '2026-12-29T20:59:00Z',
-    expiredHeading: 'Ci vediamo a Milano.', expiredDescription: 'Scopri il congresso.' });
-  assert.equal(timer.heading.textContent, 'Don’t miss the early bird price.');
-  assert.equal(timer.description.textContent, 'Get a reminder before the price goes up.');
-  timer.advance(5000);
-  assert.equal(timer.heading.textContent, 'Ci vediamo a Milano.');
-  assert.equal(timer.description.textContent, 'Scopri il congresso.');
-});
+for (const cutoff of [null, '', 'invalid', '2026-12-30', '2026-12-30T23:00:00',
+  '2026-02-30T23:00:00+01:00', '2026-12-30T24:00:00+01:00', '2026-12-30T23:00:00+25:00']) {
+  test(`an invalid cutoff leaves the published date and reminder available: ${cutoff}`, () => {
+    const app = mount({ cutoff });
+    assert.equal(app.timer.hidden, true);
+    assert.match(app.status.textContent, /30 Dec 2026/);
+    assert.equal(app.nextUpdate(), undefined);
+  });
+}
 
-test('early-bird timer leaves optional copy unchanged when no expiry copy is configured', () => {
-  const timer = mount({ deadline: '2026-12-29T20:58:55Z' });
-  assert.equal(timer.heading.textContent, 'Don’t miss the early bird price.');
-  assert.equal(timer.description.textContent, 'Get a reminder before the price goes up.');
-});
-
-test('early-bird timer suspends while hidden and resumes from the current clock', () => {
-  const timer = mount({ deadline: '2026-12-29T21:00:00Z' });
-  timer.visibility(true);
-  assert.equal(timer.ticking(), 0);
-  timer.advance(30000);
-  assert.equal(timer.display(), '00:00:01:05');
-  timer.visibility(false);
-  assert.equal(timer.display(), '00:00:00:35');
-  assert.equal(timer.ticking(), 1);
-  timer.visibility(false);
-  assert.equal(timer.ticking(), 1);
-});
-
-test('early-bird timer refreshes to zero after a hidden tab crosses the deadline', () => {
-  const timer = mount({ deadline: '2026-12-29T20:59:00Z', hidden: true });
-  assert.equal(timer.ticking(), 0);
-  timer.advance(10000);
-  timer.visibility(false);
-  assert.equal(timer.display(), '00:00:00:00');
-  assert.equal(timer.ticking(), 0);
-  assert.equal(timer.status.textContent, 'Early bird has ended.');
+test('a hidden tab catches up on return and a fresh visit after expiry shows the same offer state', () => {
+  const app = mount();
+  app.visibility(true);
+  assert.equal(app.nextUpdate(), undefined);
+  app.advance(deadline);
+  app.visibility(false);
+  const fresh = mount({ now: deadline });
+  for (const result of [app, fresh]) {
+    assert.equal(result.timer.hidden, true);
+    assert.equal(result.status.textContent, 'Early bird has ended.');
+    assert.match(result.description.textContent, /congress updates/);
+    assert.equal(result.nextUpdate(), undefined);
+  }
 });

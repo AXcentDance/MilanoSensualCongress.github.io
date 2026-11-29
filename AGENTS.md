@@ -25,9 +25,14 @@ project's brand, languages, accessibility, performance, or factual requirements.
 Ask about unresolved conflicts that materially change the result while
 continuing independent work. Prefer the smallest verified fix.
 
+Make routine website edits in English only. When the owner explicitly says
+“push”, translate the pending English changes, build and verify all four other
+language versions, then push all five together. Follow the
+[website language workflow](.agent/rules/delivery.md#website-languages).
+
 ## Canonical rules
 
-- [Delivery](.agent/rules/delivery.md): stack, bilingual workflow, final checks,
+- [Delivery](.agent/rules/delivery.md): stack, five-language website workflow, final checks,
   and publication permissions.
 - [Performance](.agent/rules/performance.md): targets, measurement procedure,
   asset builds/loading, accessibility, and browser behavior.

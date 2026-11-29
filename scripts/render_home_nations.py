@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Render the bilingual, read-only community section from data/community-2026.json.
+"""Render the localized, read-only community section from data/community-2026.json.
 
 Run after editing the roster, then regenerate critical CSS and run sync:indexes.
-Use --check to verify the generated sections without writing to either homepage.
+Use --check to verify the generated sections without writing to any homepage.
 """
 import argparse
 import html
@@ -12,6 +12,7 @@ import re
 from pathlib import Path
 
 from edition_facts import load_announced_edition
+from site_files import HOMEPAGES
 
 ROOT = Path(__file__).resolve().parents[1]
 START = '<!-- home-nations:start -->'
@@ -37,6 +38,30 @@ COPY = {
         'shares': 'Quota di ballerini', 'estimate': '≈ stima', 'pending': 'Da confermare',
         'show_more': 'Mostra altri {count} paesi', 'show_one': 'Mostra un altro paese',
         'show_less': 'Mostra meno paesi',
+    },
+    'de': {
+        'title': 'Unser Kongress <em>in Zahlen</em>', 'edition': 'Ausgabe 2026',
+        'chapter': 'Unsere Community', 'breakdown': 'Die häufigsten Herkunftsländer', 'remaining': 'Weitere Länder',
+        'attendance': '1.000+', 'labels': ('Tanzende', 'Länder', 'Gastkünstler', 'Lehrende'),
+        'shares': 'Anteil der Tanzenden', 'estimate': '≈ Schätzung', 'pending': 'Noch offen',
+        'show_more': '{count} weitere Länder anzeigen', 'show_one': 'Ein weiteres Land anzeigen',
+        'show_less': 'Weniger Länder anzeigen',
+    },
+    'es': {
+        'title': 'Nuestro congreso <em>en cifras</em>', 'edition': 'Edición 2026',
+        'chapter': 'Nuestra comunidad', 'breakdown': 'Países más representados', 'remaining': 'Otros países',
+        'attendance': '1000+', 'labels': ('bailarines', 'países', 'artistas invitados', 'profesores'),
+        'shares': 'Porcentaje de bailarines', 'estimate': '≈ estimación', 'pending': 'Por confirmar',
+        'show_more': 'Ver otros {count} países', 'show_one': 'Ver un país más',
+        'show_less': 'Ver menos países',
+    },
+    'fr': {
+        'title': 'Notre congrès <em>en chiffres</em>', 'edition': 'Édition 2026',
+        'chapter': 'Notre communauté', 'breakdown': 'Pays les plus représentés', 'remaining': 'Autres pays',
+        'attendance': '1 000+', 'labels': ('danseurs', 'pays', 'artistes invités', 'enseignants'),
+        'shares': 'Part des danseurs', 'estimate': '≈ estimation', 'pending': 'À confirmer',
+        'show_more': 'Afficher {count} autres pays', 'show_one': 'Afficher un autre pays',
+        'show_less': 'Afficher moins de pays',
     },
 }
 
@@ -65,7 +90,9 @@ def stat_text(value, lang, percent=False):
     if value is None:
         return COPY[lang]['pending']
     text = format(value, '.15g') if percent else str(value)
-    return (text.replace('.', ',') if lang == 'it' else text) + ('%' if percent else '')
+    number = text if lang == 'en' else text.replace('.', ',')
+    unit = ' %' if lang in ('de', 'es', 'fr') else '%'
+    return number + (unit if percent else '')
 
 
 def is_estimate(data, code, field, value):
@@ -144,7 +171,7 @@ def main():
         raise ValueError('Copy and roster must agree on the edition')
     pattern = re.compile(re.escape(START) + r'.*?' + re.escape(END), re.S)
     stale = []
-    for lang, file in [('en', 'index.html'), ('it', 'it/index.html')]:
+    for lang, file in HOMEPAGES.items():
         path = ROOT / file
         source = path.read_text()
         if source.count(START) != 1 or source.count(END) != 1 or not pattern.search(source):
@@ -157,7 +184,7 @@ def main():
                 path.write_text(new)
     if stale:
         raise SystemExit('Stale community section: ' + ', '.join(stale))
-    print('Homepage community section ' + ('fresh' if args.check else 'rendered') + ' in English and Italian.')
+    print('Homepage community section ' + ('fresh' if args.check else 'rendered') + ' in all five languages.')
 
 
 if __name__ == '__main__':

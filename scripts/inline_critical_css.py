@@ -63,7 +63,7 @@ import os
 import re
 import statistics
 import sys
-from site_files import site_pages
+from site_files import HOMEPAGES, site_pages
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -641,8 +641,8 @@ INLINE_SUPPLEMENTS = {
     "it/change-name-ticket.html": ["css/edition-2026-notice.css"],
     "artists.html": ["css/artist-title.css", "css/artist-previews.css"],
     "it/artists.html": ["css/artist-title.css", "css/artist-previews.css"],
-    "index.html": ["css/home-premiere.css", "css/home-nations.css", "css/home-learning.css", "css/home-venue.css"],
-    "it/index.html": ["css/home-premiere.css", "css/home-nations.css", "css/home-learning.css", "css/home-venue.css"],
+    **{page: ["css/home-premiere.css", "css/home-nations.css", "css/home-learning.css", "css/home-venue.css"]
+       for page in HOMEPAGES.values()},
     "promoters.html": ["css/promoters-application.css"],
     "it/promoters.html": ["css/promoters-application.css"],
     "news.html": ["css/edition-journal.css"],

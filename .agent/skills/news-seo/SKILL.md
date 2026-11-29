@@ -1,6 +1,6 @@
 ---
 name: news-seo
-description: Create or update bilingual congress news, articles, and guides with truthful metadata, useful internal links, and the site's established visual style.
+description: Create or update multilingual congress news, articles, and guides with truthful metadata, useful internal links, and the site's established visual style.
 ---
 
 # News and articles
@@ -12,10 +12,11 @@ Use a descriptive unique title, one H1, an honest meta description, and logical
 headings. Mention Bachata/event/location context when relevant; no keyword or
 word-count quotas.
 
-Create/update the English article in `news/` and its Italian counterpart in
-`it/news/`. Pair their actual slugs with reciprocal hreflang links. When adding
-an article, link it from both news indexes and relevant existing pages; add
-contextual links to tickets, artists, hotel, or transport where useful.
+Create or update the English article in `news/` and link it from the English
+news index and relevant pages. At push time, prepare its four counterparts in
+the [language directories](../../rules/delivery.md#website-languages), add
+reciprocal hreflang links and update the translated indexes and internal links.
+Include contextual links to tickets, artists, hotel, or transport where useful.
 
 Follow the [article metadata rule](../../rules/article-metadata-only.md) for
 authorship, date placement, and when editorial dates may change.

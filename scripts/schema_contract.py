@@ -9,6 +9,7 @@ from decimal import Decimal, InvalidOperation
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
+from site_files import HOMEPAGES
 
 SITE = 'https://milanosensualcongress.com'
 PAGE_TYPES = {'WebPage', 'ContactPage', 'FAQPage', 'CollectionPage'}
@@ -85,7 +86,7 @@ def check_graph(page, soup, data):
             require(entity_id in definitions, f'unresolved local entity reference {entity_id}')
 
     breadcrumbs = [n for n in graph if 'BreadcrumbList' in types(n)]
-    homepage = page in ('index.html', 'it/index.html')
+    homepage = page in HOMEPAGES.values()
     if not homepage:
         require(len(breadcrumbs) == 1, 'subpage needs exactly one BreadcrumbList')
     for breadcrumb in breadcrumbs:

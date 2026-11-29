@@ -98,15 +98,19 @@ def generate_llms_summary(html_files_data, facts, edition=None):
     summary += "## Quick Links\n"
     summary += "- **Full Documentation**: [llms-full.txt](llms-full.txt) - Comprehensive site structure and content details.\n"
     summary += "- **English Site**: https://milanosensualcongress.com/\n"
-    summary += "- **Italian Site**: https://milanosensualcongress.com/it/\n\n"
+    for language, language_name in [('de', 'German'), ('es', 'Spanish'), ('it', 'Italian'), ('fr', 'French')]:
+        if any(page['path'] == f'{language}/index.html' for page in html_files_data):
+            summary += f"- **{language_name} Site**: {BASE_URL}/{language}/\n"
+    summary += "\n"
     summary += "## Event Summary\n"
     summary += f"- **Name**: {name}\n"
     summary += f"- **Dates**: {dates}\n"
     summary += f"- **Location**: {location}\n"
     summary += "- **Focus**: Bachata Sensual, International Artists, Workshops, Social Parties\n"
     reference = '2026 reference facts' if edition else 'Facts'
-    summary += f"- **{reference} (EN)**: {facts['statistics']['en']}\n"
-    summary += f"- **{reference} (IT)**: {facts['statistics']['it']}\n\n"
+    for language, text in facts['statistics'].items():
+        summary += f"- **{reference} ({language.upper()})**: {text}\n"
+    summary += "\n"
     summary += "## Site Map (AI Context)\n"
 
     for data in html_files_data:

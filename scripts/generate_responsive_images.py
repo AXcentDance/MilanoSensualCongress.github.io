@@ -44,8 +44,10 @@ EXCLUDE_BASENAMES = {
 
 
 def variant_widths(path):
-    """Keep the small homepage portraits close to their measured card sizes."""
+    """Match the widths of the homepage flyer and artist cards."""
     path = Path(path)
+    if path.name == 'msc-2027-lineup-flyer-v48.webp':
+        return (480, 640, 800, 1200)
     if path.parent.name == 'artists' and path.name.startswith('msc-2027-') and re.search(r'-portrait-v\d+$', path.stem):
         return (320, *VARIANTS)
     return VARIANTS
