@@ -564,23 +564,23 @@
 /* Compact opening hero and its ticket and reminder actions. */
 .home-premiere .premiere-hero { isolation:isolate; position:relative; overflow:clip; padding:0; text-align:center; background:#031e1c; }
 .home-premiere .hero-stage { background:radial-gradient(ellipse at 50% 0%,#0b3d33,#031e1c 78%); }
-.home-premiere .hero-layout { display:grid; grid-template-columns:minmax(0,1fr); justify-items:center; gap:17px; width:min(90%,1232px); margin-inline:auto; padding-block:19px 14px; }
-.home-premiere .premiere-branding { width:100%; min-width:0; }
+.home-premiere .hero-layout { display:grid; grid-template-columns:minmax(0,1fr); justify-items:center; gap:clamp(17px,1.6vw,26px); padding-block:clamp(24px,2.8vw,46px) 14px; }
+.home-premiere .premiere-branding { width:96%; min-width:0; }
 .home-premiere .premiere-statement {
-  width:fit-content; max-width:100%; margin:0 auto; color:#2ac3be; font:810 clamp(38px,5.6vw,80px)/1.03 Inter,'Inter Fallback',sans-serif;
-  letter-spacing:-.04em; word-spacing:.075em; white-space:nowrap; text-transform:uppercase;
+  margin:0; color:#61e3cf; font:900 min(6.7vw,13rem)/1.12 Inter,'Inter Fallback',sans-serif;
+  letter-spacing:-.054em; word-spacing:.075em; white-space:nowrap; text-transform:uppercase; scale:1 1.2;
 }
 @supports ((background-clip:text) or (-webkit-background-clip:text)) {
-  .home-premiere .premiere-statement { background:linear-gradient(90deg,#14bb90,#2ac3be 50%,#4bb9dc); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent; }
+  .home-premiere .premiere-statement { background:linear-gradient(90deg,#40e3a6,#61e3cf 50%,#78d6f1); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent; }
 }
-.home-premiere .hero-facts { display:flex; align-items:baseline; justify-content:center; flex-wrap:wrap; gap:6px 22px; margin-top:9px; }
+.home-premiere .hero-facts { display:flex; align-items:baseline; justify-content:center; flex-wrap:wrap; gap:6px 22px; margin-top:clamp(10px,1.2vw,28px); }
 .home-premiere .premiere-date-line { margin:0; color:#f1ce8c; font:700 clamp(24px,2.1vw,32px)/1.15 Inter,'Inter Fallback',sans-serif; letter-spacing:-.02em; font-variant-numeric:lining-nums tabular-nums; white-space:nowrap; }
 .home-premiere .date-dash { margin-inline:.055em; }
 .home-premiere .premiere-subtitle { margin:0; padding-inline-start:21px; border-inline-start:1px solid #54796d; color:var(--e27-sage); font:500 clamp(15px,1.3vw,19px)/1.35 Inter,'Inter Fallback',sans-serif; text-wrap:balance; }
 .home-premiere .premiere-media { display:flex; flex-direction:column; align-items:center; width:min(100%,1440px); margin-inline:auto; padding:18px 5% 72px; }
 .home-premiere .premiere-early-bird {
   --pass-ink:#fff6e6; --pass-dim:#c5d8ca; --pass-accent:#efcd8d; --pass-rule:#497367;
-  display:flex; flex-direction:column; align-items:center; width:min(100%,446px); padding:15px clamp(15px,3vw,26px) 11px;
+  display:flex; flex-direction:column; align-items:center; width:min(91%,446px); padding:15px clamp(15px,3vw,26px) 11px;
   border:1px solid var(--pass-rule); background:#103b32; color:var(--pass-ink); text-align:center;
 }
 .home-premiere a.premiere-hero-ticket {
@@ -635,9 +635,8 @@
   .home-premiere .premiere-media { padding-inline:6%; padding-bottom:54px; }
 }
 @media (max-width:740px) {
-  .home-premiere .hero-layout { width:min(91%,560px); gap:13px; padding-block:14px 12px; }
-  .home-premiere .premiere-statement { font-size:clamp(28px,7.2vw,43px); line-height:1; white-space:normal; text-wrap:balance; }
-  .home-premiere .hero-facts { display:grid; gap:3px; margin-top:7px; }
+  .home-premiere .hero-layout { gap:14px; padding-block:clamp(22px,4vw,28px) 12px; }
+  .home-premiere .hero-facts { display:grid; gap:3px; }
   .home-premiere .premiere-date-line { font-size:21px; }
   .home-premiere .premiere-subtitle { padding:0; border:0; font-size:14px; }
   .home-premiere .premiere-early-bird { padding-inline:13px; }
@@ -648,6 +647,9 @@
   .home-premiere [data-countdown-hours] { font-size:14px; }
   .home-premiere .premiere-price-pair, .home-premiere .premiere-price-reference { gap:6px; }
   .home-premiere .premiere-price-reference > span:last-child { padding-inline-start:6px; }
+}
+@media (max-height:650px) {
+  .home-premiere .hero-layout { gap:10px; padding-block-start:12px; }
 }
 @media (forced-colors:active), print {
   .home-premiere .premiere-statement { background:none; color:CanvasText; -webkit-text-fill-color:currentColor; }
