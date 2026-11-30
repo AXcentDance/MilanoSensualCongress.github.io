@@ -166,9 +166,7 @@ Attend the right level for you.
 
 #### Masterclass *tickets.*
 
-[All masterclasses](https://milanosensualcongress.com/masterclass)
-
-Three sessions
+Partnerwork
 
 ##### 3 Masterclasses
 

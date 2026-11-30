@@ -320,10 +320,8 @@ Dominikanische Bachata
 
 Tickets für
 Masterclasses.
-Alle Masterclasses
-↗
 
-Drei Einheiten
+Partnerwork
 
 3 Masterclasses
 
@@ -750,10 +748,8 @@ Bachata dominicana
 
 Entradas para
 las masterclasses.
-Todas las masterclasses
-↗
 
-Tres sesiones
+Trabajo en pareja
 
 3 masterclasses
 
@@ -1180,10 +1176,8 @@ Bachata dominicaine
 
 Billets pour les
 masterclasses.
-Toutes les masterclasses
-↗
 
-Trois séances
+Travail en couple
 
 3 masterclasses
 
@@ -1610,10 +1604,8 @@ Dominican bachata
 
 Masterclass
 tickets.
-All masterclasses
-↗
 
-Three sessions
+Partnerwork
 
 3 Masterclasses
 
@@ -2041,10 +2033,8 @@ Bachata dominicana
 
 Biglietti
 masterclass.
-Tutte le masterclass
-↗
 
-Tre incontri
+In coppia
 
 3 Masterclass
 

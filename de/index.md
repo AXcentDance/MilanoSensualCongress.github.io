@@ -166,9 +166,7 @@ Wähle den Kurs, der zu deinem Niveau passt.
 
 #### Tickets für *Masterclasses.*
 
-[Alle Masterclasses](https://milanosensualcongress.com/masterclass)
-
-Drei Einheiten
+Partnerwork
 
 ##### 3 Masterclasses
 

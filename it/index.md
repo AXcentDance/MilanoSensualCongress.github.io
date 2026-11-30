@@ -166,9 +166,7 @@ Scegli il livello giusto per te.
 
 #### Biglietti *masterclass.*
 
-[Tutte le masterclass](https://milanosensualcongress.com/it/masterclass)
-
-Tre incontri
+In coppia
 
 ##### 3 Masterclass
 

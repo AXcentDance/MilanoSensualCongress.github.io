@@ -351,17 +351,11 @@
       "it": "masterclass.",
       "fr": "masterclasses."
     },
-    "All masterclasses": {
-      "de": "Alle Masterclasses",
-      "es": "Todas las masterclasses",
-      "it": "Tutte le masterclass",
-      "fr": "Toutes les masterclasses"
-    },
-    "Three sessions": {
-      "de": "Drei Einheiten",
-      "es": "Tres sesiones",
-      "it": "Tre incontri",
-      "fr": "Trois séances"
+    "Partnerwork": {
+      "de": "Partnerwork",
+      "es": "Trabajo en pareja",
+      "it": "In coppia",
+      "fr": "Travail en couple"
     },
     "3 Masterclasses": {
       "de": "3 Masterclasses",

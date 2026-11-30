@@ -6,6 +6,21 @@ const options = [
   { id: 'dominican-bachata', en: 'dominican-bachata-masterclass', it: 'masterclass-bachata-dominicana', teachers: ['Aitor Gomez'] },
 ];
 
+const partnerworkLabels = { en: 'Partnerwork', de: 'Partnerwork', es: 'Trabajo en pareja', it: 'In coppia', fr: 'Travail en couple' };
+
+for (const [lang, label] of Object.entries(partnerworkLabels)) {
+  const home = lang === 'en' ? '/' : `/${lang}/`;
+  test(`${home}: the first masterclass ticket is labeled as partnerwork`, async ({ page }) => {
+    await page.goto(home);
+    const section = page.locator('.learning-masterclass');
+    await expect(section.locator('.learning-masterclass-title').getByRole('link')).toHaveCount(0);
+    const firstCard = section.getByRole('article').first();
+    await expect(firstCard.locator('.learning-masterclass-category')).toHaveText(label);
+    await expect(firstCard.locator('.learning-masterclass-details')).toBeVisible();
+    await expect(firstCard.locator('.learning-masterclass-ticket')).toBeVisible();
+  });
+}
+
 for (const lang of ['en', 'it']) {
   const base = lang === 'en' ? '/' : '/it/';
   test(`${base}: each masterclass card opens its own translated 2027 page`, async ({ page }) => {
@@ -16,7 +31,7 @@ for (const lang of ['en', 'it']) {
     for (const [index, option] of options.entries()) {
       await expect(cards.nth(index)).toHaveAttribute('href', base + option[lang]);
     }
-    await page.locator('.learning-masterclass-title a').click();
+    await page.locator('footer').getByRole('link', { name: 'Masterclass', exact: true }).click();
     await expect(page).toHaveURL(new RegExp(base + 'masterclass$'));
     for (const option of options) {
       await page.locator('#' + option.id).getByRole('link').click();
