@@ -558,7 +558,8 @@
 .home-premiere .hero-layout { display:grid; grid-template-columns:minmax(0,1fr); justify-items:center; gap:clamp(17px,1.6vw,26px); padding-block:clamp(24px,2.8vw,46px) 14px; }
 .home-premiere .premiere-branding { width:96%; min-width:0; }
 .home-premiere .premiere-statement {
-  margin:0; color:#61e3cf; font:900 min(6.7vw,13rem)/1.12 Inter,'Inter Fallback',sans-serif;
+  /* Arial's uppercase advances match the width of this title while Inter loads. */
+  margin:0; color:#61e3cf; font:900 min(6.7vw,13rem)/1.12 Inter,Arial,sans-serif;
   letter-spacing:-.054em; word-spacing:.075em; white-space:nowrap; text-transform:uppercase; scale:1 1.2;
 }
 @supports ((background-clip:text) or (-webkit-background-clip:text)) {

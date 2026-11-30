@@ -17,6 +17,28 @@ async function expectIntegratedHeroBelowNavigation(page) {
   expect(panel.y + panel.height, 'The entire early-bird panel fits on the opening screen').toBeLessThanOrEqual(page.viewportSize().height);
 }
 
+async function expectSingleLineTitle(heading) {
+  const title = await heading.evaluate(element => {
+    const range = document.createRange();
+    range.selectNodeContents(element);
+    const { left, right, width } = range.getBoundingClientRect();
+    const viewport = document.documentElement.clientWidth;
+    const lines = new Set(Array.from(range.getClientRects(), rect => Math.round(rect.top)));
+    return { lines: lines.size, width, viewport, centerOffset: (left + right - viewport) / 2 };
+  });
+  expect(title.lines, 'The entire event name fits on one line').toBe(1);
+  expect(title.width).toBeGreaterThan(title.viewport * .88);
+  expect(title.width).toBeLessThan(title.viewport);
+  expect(Math.abs(title.centerOffset)).toBeLessThan(2);
+}
+
+test('The homepage title stays centered on one line when web fonts fail', async ({ page }) => {
+  await page.route('**/*.woff2*', route => route.abort());
+  await page.goto('/');
+  await page.evaluate(() => document.fonts.ready);
+  await expectSingleLineTitle(page.getByRole('heading', { level: 1 }));
+});
+
 for (const path of ['/', '/it/']) {
   test(`${path}: Static image homepage preserves confirmed facts and immediate artist discovery`, async ({ page }) => {
     await page.goto(path);
@@ -26,18 +48,7 @@ for (const path of ['/', '/it/']) {
     await expect(page.locator('h1')).toHaveCount(1);
     await expect(heading).toHaveText('Milano Sensual Congress');
     await page.evaluate(() => document.fonts.ready);
-    const title = await heading.evaluate(element => {
-      const range = document.createRange();
-      range.selectNodeContents(element);
-      const { left, right, width } = range.getBoundingClientRect();
-      const viewport = document.documentElement.clientWidth;
-      const lines = new Set(Array.from(range.getClientRects(), rect => Math.round(rect.top)));
-      return { lines: lines.size, width, viewport, centerOffset: (left + right - viewport) / 2 };
-    });
-    expect(title.lines, 'The entire event name fits on one line').toBe(1);
-    expect(title.width).toBeGreaterThan(title.viewport * .88);
-    expect(title.width).toBeLessThan(title.viewport);
-    expect(Math.abs(title.centerOffset)).toBeLessThan(2);
+    await expectSingleLineTitle(heading);
     await expect(page.locator('.premiere-subtitle')).toHaveText(path === '/it/' ? 'Il mondo della bachata si incontra a Milano' : 'The Bachata World Meets in Milan');
     await expect(page.locator('.premiere-lineup-action, #artist-showcase .e27-section-head')).toHaveCount(0);
     await expect(heading).toHaveCSS('opacity', '1');
