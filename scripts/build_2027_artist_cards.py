@@ -4,7 +4,7 @@
 The original embedded photo layers are retained in a compact source bundle.
 Website frames, headings and preview controls remain HTML/CSS. Older complete
 flyer masters were removed at the owner's request; their photo pixels remain.
-The two former placeholders use the approved official-photo cutouts below.
+Selected cards use the approved roll-up cutouts, including the two former placeholders.
 """
 from pathlib import Path
 import base64
@@ -31,9 +31,10 @@ CARDS = [
     ('Luis y Andrea', 'luis-andrea', 38, False),
     ('Aitor', 'aitor', 39, False),
 ]
+CLEANED_HERO_PORTRAITS = ('agustin-alba', 'cristian-gabriella', 'miguel-sunsire')
 OFFICIAL_PHOTOS = {
     slug: ROOT / f'materials/2027/sources/rollup-canva-cutouts-v01/{slug}-canva-fitted.png'
-    for slug in ('pablo-raquel', 'luis-andrea')
+    for slug in (*CLEANED_HERO_PORTRAITS, 'pablo-raquel', 'luis-andrea')
 }
 
 
@@ -56,6 +57,9 @@ def main():
             # The Aitor source is only 309 x 448. Retain its native detail;
             # the other nine confirmed photographs are larger.
             width, height, inset, top = (320, 384, 6, 16) if slug == 'aitor' else (800, 960, 16, 32)
+            if slug in CLEANED_HERO_PORTRAITS:
+                # Leave a little space above the hair after the hero's 1.06× zoom.
+                top = 72
             photo_width = width - 2 * inset
             filters = (f'scale={photo_width}:-1:flags=lanczos,format=rgba,'
                        f'crop={photo_width}:min(ih\\,{height - top}):0:0:exact=1,'
