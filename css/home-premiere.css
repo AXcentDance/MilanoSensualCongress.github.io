@@ -157,8 +157,7 @@
 .home-premiere .premiere-mobile-flyer img { display:block; width:100%; height:auto; }
 /* Layered artist posters: portraits emerge above lit panels and angular nameplates. */
 .home-premiere .e27-artist { position:relative; isolation:isolate; cursor:default; display:flex; flex-direction:column; min-width:0; padding:0; border:0; border-radius:0; overflow:visible; background:none; box-shadow:none; }
-.home-premiere .e27-artist::before { content:''; position:absolute; z-index:-1; inset:22px 0 12px; border:1px solid #84bc9d70; background:linear-gradient(130deg,transparent 42%,#bcebd720 42.3%,transparent 43%),radial-gradient(ellipse at 50% 35%,#3e8f69,#124b3b 48%,#052a23 84%); clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%); }
-.home-premiere .e27-artist::after { content:''; flex:none; width:calc(100% - 16px); height:4px; margin-top:8px; background:linear-gradient(90deg,#21c587,#bcebd7 70%,#bcebd700); }
+.home-premiere .e27-artist::before { content:''; position:absolute; z-index:-1; inset:22px 0 0; border:1px solid #84bc9d70; background:linear-gradient(130deg,transparent 42%,#bcebd720 42.3%,transparent 43%),radial-gradient(ellipse at 50% 35%,#3e8f69,#124b3b 48%,#052a23 84%); clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%); }
 .home-premiere .e27-artist-photo { position:relative; z-index:1; border:0; overflow:hidden; mask-image:linear-gradient(#000 70%,transparent 100%); }
 .home-premiere .e27-artist img { display:block; aspect-ratio:4/4.8; background:transparent; filter:drop-shadow(0 8px 7px #001c1a66); transform:scale(1.06); transform-origin:center bottom; }
 .home-premiere .e27-artist h3 { display:block; margin:0; color:#062b25; font:900 clamp(15px,1.45vw,21px)/1.15 Inter,'Inter Fallback',sans-serif; letter-spacing:-.035em; text-align:left; text-transform:uppercase; }

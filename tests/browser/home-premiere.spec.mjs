@@ -95,19 +95,16 @@ for (const path of ['/', '/it/']) {
     expect(dateBox.y + dateBox.height, 'The date introduces the full lineup').toBeLessThanOrEqual(lineupBox.y);
     expect(copyBox.y + copyBox.height, 'The lineup follows the booking panel').toBeLessThanOrEqual(lineupBox.y);
     if (page.viewportSize().width > 700) {
-      const cards = await page.locator('#artist-showcase .e27-artist').evaluateAll(items => items.map(item => item.getBoundingClientRect().toJSON()));
+      const cards = await page.locator('#artist-showcase .e27-artist').evaluateAll(items => items.map(card => {
+        const { y, bottom } = card.getBoundingClientRect();
+        return { y, bottom, nameplateBottom: card.querySelector('.e27-artist-heading').getBoundingClientRect().bottom };
+      }));
       expect(Math.abs(cards[0].y - cards[4].y)).toBeLessThan(1);
       expect(Math.abs(cards[5].y - cards[9].y)).toBeLessThan(1);
       expect(cards[5].y).toBeGreaterThan(cards[0].bottom);
       expect(cards[2].y).toBeLessThan(cards[1].y);
       expect(cards[1].y).toBeLessThan(cards[0].y);
-      const accentGaps = await page.locator('#artist-showcase .e27-artist').evaluateAll(items => items.map(card => {
-        const accent = getComputedStyle(card, '::after');
-        const bottomOffset = accent.position === 'absolute' ? parseFloat(accent.bottom) : 0;
-        const lineTop = card.getBoundingClientRect().bottom - bottomOffset - parseFloat(accent.height);
-        return lineTop - card.querySelector('.e27-artist-heading').getBoundingClientRect().bottom;
-      }));
-      for (const gap of accentGaps) expect(gap, 'The gradient sits 8px below each nameplate').toBeCloseTo(8, 1);
+      for (const card of cards) expect(card.bottom, 'Each artist card ends at its nameplate').toBeCloseTo(card.nameplateBottom, 1);
     }
     const learning = page.locator('#your-level');
     const italian = path === '/it/';
