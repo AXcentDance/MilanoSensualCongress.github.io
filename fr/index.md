@@ -10,13 +10,13 @@ Canonical: https://milanosensualcongress.com/fr/
 
 Le monde de la bachata se retrouve à Milan
 
-### Full Pass
+### Billets
+
+[Achète ton billet](https://lasalsadelbaile.com/MSC2027)
 
 **Tarif réduit 110 €** Plein tarif ~~160 €~~ 50 € d’économie
 
-Tarif réduit jusqu’au 31 janvier 120 € dès le 1er février
-
-[Achète ton billet](https://lasalsadelbaile.com/MSC2027)
+Tarif réduit jusqu’au 31 janvier · 120 € dès le 1er février
 
 ### Artistes
 

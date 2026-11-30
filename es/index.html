@@ -552,82 +552,102 @@
  .home-premiere.e27-motion-on:not(.e27-motion-paused) .premiere-ticket:active .premiere-entry-surface { transform:translateY(1px); box-shadow:0 4px 0 #21c587; }
 }
 
-/* Opening hero and its two booking actions. */
+/* Compact opening hero and its ticket and reminder actions. */
 .home-premiere .premiere-hero { isolation:isolate; position:relative; overflow:clip; padding:0; text-align:center; background:#031e1c; }
-.home-premiere .premiere-media { display:flex; flex-direction:column; align-items:center; gap:clamp(20px,3svh,32px); width:min(100%,1440px); margin-inline:auto; padding:clamp(28px,4.5svh,56px) 5% 72px; background:radial-gradient(ellipse at 50% 20%,#0a684f45,transparent 65%); }
-.home-premiere .premiere-branding { width:100%; }
-.home-premiere .premiere-date-line { margin:0 0 clamp(12px,1.8svh,20px); color:var(--e27-gold); font:650 clamp(17px,1.5vw,22px)/1.3 Inter,'Inter Fallback',sans-serif; letter-spacing:.015em; }
-.home-premiere .premiere-statement { margin:0; color:var(--e27-paper); font:900 clamp(48px,min(7.5vw,10svh),108px)/.94 Inter,'Inter Fallback',sans-serif; letter-spacing:-.065em; text-transform:uppercase; }
-.home-premiere .premiere-statement > span { display:block; }
-.home-premiere .premiere-statement > span:first-child { color:#bcebd7; }
-.home-premiere .premiere-subtitle { margin:12px 0 0; color:var(--e27-sage); font:500 clamp(16px,1.45vw,21px)/1.4 Inter,'Inter Fallback',sans-serif; text-wrap:balance; }
-.home-premiere .premiere-early-bird { display:grid; justify-items:center; gap:clamp(20px,3svh,32px); width:min(100%,40rem); margin-block:clamp(4px,1svh,12px); color:var(--e27-paper); text-align:center; }
-.home-premiere .premiere-offer { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; column-gap:12px; width:100%; }
-.home-premiere #early-bird-title { margin:0; color:var(--e27-paper); font:740 13px/1.35 Inter,'Inter Fallback',sans-serif; text-transform:uppercase; letter-spacing:.15em; }
-.home-premiere .premiere-countdown { display:inline-block; padding-inline-start:12px; border-inline-start:1px solid #78948a; color:var(--e27-gold); font:600 14px/1.25 Inter,'Inter Fallback',sans-serif; font-variant-numeric:tabular-nums; white-space:nowrap; }
-.home-premiere .premiere-countdown[hidden] { display:none; }
-.home-premiere .premiere-price-summary { flex-basis:100%; margin-top:9px; font-size:clamp(56px,5.6vw,78px); line-height:1; font-weight:790; letter-spacing:-.06em; }
-.home-premiere .premiere-price-pair { display:flex; align-items:center; justify-content:center; gap:18px; margin:0; }
-.home-premiere .premiere-price-now { color:var(--e27-paper); font-weight:820; }
+.home-premiere .hero-stage { background:radial-gradient(ellipse at 50% 0%,#0b3d33,#031e1c 78%); }
+.home-premiere .hero-layout { display:grid; grid-template-columns:minmax(0,1fr); justify-items:center; gap:17px; width:min(90%,1232px); margin-inline:auto; padding-block:19px 14px; }
+.home-premiere .premiere-branding { width:100%; min-width:0; }
+.home-premiere .premiere-statement {
+  width:fit-content; max-width:100%; margin:0 auto; color:#2ac3be; font:810 clamp(38px,5.6vw,80px)/1.03 Inter,'Inter Fallback',sans-serif;
+  letter-spacing:-.04em; word-spacing:.075em; white-space:nowrap; text-transform:uppercase;
+}
+@supports ((background-clip:text) or (-webkit-background-clip:text)) {
+  .home-premiere .premiere-statement { background:linear-gradient(90deg,#14bb90,#2ac3be 50%,#4bb9dc); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent; }
+}
+.home-premiere .hero-facts { display:flex; align-items:baseline; justify-content:center; flex-wrap:wrap; gap:6px 22px; margin-top:9px; }
+.home-premiere .premiere-date-line { margin:0; color:#f1ce8c; font:700 clamp(24px,2.1vw,32px)/1.15 Inter,'Inter Fallback',sans-serif; letter-spacing:-.02em; font-variant-numeric:lining-nums tabular-nums; white-space:nowrap; }
+.home-premiere .date-dash { margin-inline:.055em; }
+.home-premiere .premiere-subtitle { margin:0; padding-inline-start:21px; border-inline-start:1px solid #54796d; color:var(--e27-sage); font:500 clamp(15px,1.3vw,19px)/1.35 Inter,'Inter Fallback',sans-serif; text-wrap:balance; }
+.home-premiere .premiere-media { display:flex; flex-direction:column; align-items:center; width:min(100%,1440px); margin-inline:auto; padding:18px 5% 72px; }
+.home-premiere .premiere-early-bird {
+  --pass-ink:#fff6e6; --pass-dim:#c5d8ca; --pass-accent:#efcd8d; --pass-rule:#497367;
+  display:flex; flex-direction:column; align-items:center; width:min(100%,446px); padding:15px clamp(15px,3vw,26px) 11px;
+  border:1px solid var(--pass-rule); background:#103b32; color:var(--pass-ink); text-align:center;
+}
+.home-premiere a.premiere-hero-ticket {
+  position:relative; isolation:isolate; display:flex; align-items:center; justify-content:center; gap:clamp(12px,2vw,22px);
+  width:min(100%,348px); min-height:clamp(60px,6vw,66px); padding:0 18px; border-radius:999px;
+  background:linear-gradient(110deg,#e6ba66,#f1d79b 48%,#e7b65a 85%); box-shadow:0 4px 12px #001e1c65;
+  color:#07362e; font:750 clamp(24px,2.3vw,30px)/1.08 Inter,'Inter Fallback',sans-serif; letter-spacing:-.045em; text-decoration:none;
+}
+.home-premiere:is(:lang(es),:lang(it)) a.premiere-hero-ticket { padding-inline:8px; gap:8px; font-size:clamp(19px,6vw,26px); }
+.home-premiere .premiere-hero-ticket::before {
+  content:""; position:absolute; z-index:-1; inset:2.5px; border-radius:inherit; pointer-events:none;
+  background:radial-gradient(ellipse at 22% 0%,#f2ffdd9c,transparent 62%),linear-gradient(108deg,#b4f7da,#65e4c6 56%,#55cbd4);
+  box-shadow:inset 0 1px 0 #e6ffdb80,inset 0 -2px 0 #238e8552,0 0 0 .5px #71623a;
+}
+.home-premiere .premiere-hero-ticket svg { flex:none; width:40px; height:40px; rotate:45deg; stroke-width:2.7; }
+.home-premiere .premiere-hero-ticket:is(:hover,:focus-visible)::before { filter:brightness(1.06); }
+.home-premiere .premiere-hero-ticket:active::before { filter:brightness(.93); }
+.home-premiere a.premiere-hero-ticket:focus-visible { outline:3px solid #ffe2a0; outline-offset:4px; }
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .home-premiere:not(.e27-motion-paused) .premiere-hero-ticket svg { transition:translate .18s ease-out; }
+  .home-premiere:not(.e27-motion-paused) .premiere-hero-ticket:hover svg { translate:3px 0; }
+}
+.home-premiere .pass-details { width:100%; padding-block:11px 12px; }
+.home-premiere .premiere-price-summary { font-size:49px; line-height:1; font-weight:790; letter-spacing:-.06em; }
+.home-premiere .premiere-price-pair { display:flex; align-items:center; justify-content:center; gap:11px; flex-wrap:wrap; margin:0; }
+.home-premiere .premiere-price-now { color:var(--pass-ink); font-weight:820; }
 .home-premiere .premiere-currency { font-size:.58em; vertical-align:.22em; margin-right:2px; }
-.home-premiere .premiere-price-reference { display:grid; justify-items:start; gap:4px; color:var(--e27-gold); font:620 14px/1.2 Inter,'Inter Fallback',sans-serif; letter-spacing:0; }
-.home-premiere .premiere-price-reference s { color:var(--e27-sage); font-size:clamp(23px,2vw,29px); font-weight:500; text-decoration-thickness:2px; }
-.home-premiere .premiere-price-terms { display:flex; flex-wrap:wrap; justify-content:center; gap:3px 0; margin:12px 0 0; color:var(--e27-sage); font:500 15px/1.45 Inter,'Inter Fallback',sans-serif; letter-spacing:0; }
-.home-premiere .premiere-price-terms > span { white-space:nowrap; }
-.home-premiere .premiere-price-terms > span + span::before { content:'·' / ''; padding-inline:9px; }
-.home-premiere a.premiere-hero-ticket { display:inline-flex; justify-content:center; align-items:center; gap:22px; width:min(100%,22rem); min-height:62px; margin-top:18px; padding:14px 25px; border-radius:3px; background:#cef3e2; color:#062b27; text-decoration:none; font:760 clamp(21px,2vw,27px)/1.15 Inter,'Inter Fallback',sans-serif; letter-spacing:-.035em; }
-.home-premiere .premiere-hero-arrow { font-size:1.2em; font-weight:500; line-height:1; }
-.home-premiere a.premiere-hero-ticket:is(:hover,:focus-visible) { background:var(--e27-paper); }
-.home-premiere a.premiere-hero-ticket:focus-visible { outline:3px solid var(--e27-paper); outline-offset:5px; }
+.home-premiere .premiere-price-reference { display:flex; align-items:center; gap:11px; color:var(--pass-accent); font:620 14px/1.2 Inter,'Inter Fallback',sans-serif; letter-spacing:0; }
+.home-premiere .premiere-price-reference s { color:var(--pass-dim); font-size:22px; font-weight:500; text-decoration-thickness:2px; }
+.home-premiere .premiere-price-reference > span:last-child { padding-inline-start:11px; border-inline-start:1px solid var(--pass-rule); }
+.home-premiere .premiere-countdown, .home-premiere .pass-clock-fallback { margin:7px 0 0; color:var(--pass-dim); font:520 14px/1.4 Inter,'Inter Fallback',sans-serif; letter-spacing:0; }
+.home-premiere .premiere-countdown:not([hidden]) { display:flex; align-items:baseline; justify-content:center; flex-wrap:wrap; gap:2px 8px; }
+.home-premiere .premiere-countdown[hidden] { display:none; }
+.home-premiere [data-countdown-hours] { color:var(--pass-accent); font-size:16px; line-height:1.3; font-weight:700; font-variant-numeric:tabular-nums; }
 .home-premiere .premiere-actions { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin:25px 0 18px; }
-.home-premiere #reminder-container { width:min(100%,23rem); }
-.home-premiere #early-bird-description { margin:0 0 8px; color:var(--e27-sage); font:530 14px/1.4 Inter,'Inter Fallback',sans-serif; }
-.home-premiere .premiere-reminder-fields { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:8px; align-items:center; }
-.home-premiere .premiere-early-bird input[type="email"] { width:100%; min-width:0; min-height:46px; padding:10px 17px; border:1px solid #73978b; border-radius:999px; background:#092d27; color:var(--e27-paper); font-size:16px; }
-.home-premiere .premiere-early-bird input::placeholder { color:var(--e27-sage); opacity:1; }
-.home-premiere .premiere-early-bird .premiere-submit { position:relative; flex-shrink:0; justify-content:center; min-height:46px; gap:8px; padding:10px 16px; border:1px solid #e878604f; border-radius:999px; background:var(--e27-red); color:var(--e27-paper); box-shadow:0 5px 22px #bc3b2824; font-size:14px; font-weight:650; letter-spacing:-.01em; transition:background .2s,transform .2s,box-shadow .2s; }
+.home-premiere #reminder-container { width:100%; padding-top:11px; border-top:1px solid var(--pass-rule); }
+.home-premiere #early-bird-description { margin:0 0 6px; color:var(--pass-dim); font:530 14px/1.3 Inter,'Inter Fallback',sans-serif; }
+.home-premiere .premiere-reminder-fields { display:grid; grid-template-columns:minmax(0,1fr); justify-items:center; gap:5px; }
+.home-premiere .premiere-early-bird input[type="email"] { width:min(100%,290px); min-width:0; min-height:44px; padding:8px 13px; border:1px solid var(--pass-rule); border-radius:3px; background:#0d332b; color:var(--pass-ink); font-size:16px; }
+.home-premiere .premiere-early-bird input::placeholder { color:var(--pass-dim); opacity:1; }
+.home-premiere .premiere-early-bird .premiere-submit { position:relative; justify-content:center; min-height:44px; gap:6px; padding:8px 16px; border:1px solid #e878604f; border-radius:999px; background:#a93224; color:#fff9ef; font-size:14px; font-weight:650; letter-spacing:-.01em; }
 .home-premiere .premiere-submit .premiere-submit-icon { display:block; flex:0 0 20px; width:20px; height:20px; color:currentColor; transform-origin:50% 12%; }
-.home-premiere .premiere-early-bird .premiere-submit:hover { background:#a93022; color:var(--e27-paper); box-shadow:0 7px 26px #bc3b2840; }
-.home-premiere .premiere-early-bird .premiere-submit:active { transform:translateY(1px); box-shadow:0 2px 10px #bc3b2824; }
+.home-premiere .premiere-early-bird .premiere-submit:hover { background:#8c281c; }
+.home-premiere .premiere-early-bird .premiere-submit:active { background:#7e211b; }
 .home-premiere .premiere-submit:disabled { opacity:.75; cursor:wait; }
-.home-premiere .premiere-early-bird :is(input,button,a):focus-visible { outline-color:var(--e27-gold); outline-offset:5px; }
+.home-premiere .premiere-early-bird :is(input,button):focus-visible { outline:3px solid var(--pass-accent); outline-offset:3px; }
 .home-premiere .premiere-early-bird [role="alert"] { color:#ffb8a7 !important; text-align:center !important; }
 .home-premiere .premiere-reminder-success p { font-size:15px; line-height:1.6; margin-bottom:7px; }
 .home-premiere .premiere-reminder-success strong { color:var(--e27-gold); font:italic 500 31px/1.2 'Playfair Display','Playfair Display Fallback',serif; }
 .home-premiere .premiere-reminder-success a { display:inline-flex; align-items:center; min-height:44px; color:var(--e27-gold); font-size:13px; font-weight:600; text-decoration:underline; text-underline-offset:4px; }
 @media (max-width:999px) {
- .home-premiere .premiere-media { padding-inline:6%; padding-bottom:54px; }
+  .home-premiere .premiere-media { padding-inline:6%; padding-bottom:54px; }
 }
-@media (max-width:700px) {
- .home-premiere .premiere-media { padding-block:20px 44px; gap:18px; }
- .home-premiere .premiere-statement { font-size:clamp(27px,8.5vw,60px); }
- .home-premiere .premiere-subtitle { margin-top:9px; }
- .home-premiere a.premiere-hero-ticket { min-height:56px; margin-top:15px; }
+@media (max-width:740px) {
+  .home-premiere .hero-layout { width:min(91%,560px); gap:13px; padding-block:14px 12px; }
+  .home-premiere .premiere-statement { font-size:clamp(28px,7.2vw,43px); line-height:1; white-space:normal; text-wrap:balance; }
+  .home-premiere .hero-facts { display:grid; gap:3px; margin-top:7px; }
+  .home-premiere .premiere-date-line { font-size:21px; }
+  .home-premiere .premiere-subtitle { padding:0; border:0; font-size:14px; }
+  .home-premiere .premiere-early-bird { padding-inline:13px; }
+  .home-premiere .premiere-media { padding-block:14px 44px; }
 }
-@media (max-width:440px) {
- .home-premiere .premiere-price-terms { flex-direction:column; font-size:14px; }
- .home-premiere .premiere-price-terms > span + span::before { content:none; }
- .home-premiere .premiere-reminder-fields { gap:6px; }
- .home-premiere .premiere-early-bird input[type="email"], .home-premiere .premiere-early-bird .premiere-submit { min-height:46px; padding:10px 13px; }
- .home-premiere .premiere-early-bird .premiere-submit { gap:6px; }
+@media (max-width:399px) {
+  .home-premiere .premiere-countdown { column-gap:6px; font-size:13px; }
+  .home-premiere [data-countdown-hours] { font-size:14px; }
+  .home-premiere .premiere-price-pair, .home-premiere .premiere-price-reference { gap:6px; }
+  .home-premiere .premiere-price-reference > span:last-child { padding-inline-start:6px; }
 }
-@media (max-width:700px) and (max-height:600px) {
- .home-premiere .premiere-media { padding-top:12px; gap:12px; }
- .home-premiere .premiere-date-line { margin-bottom:8px; }
- .home-premiere .premiere-subtitle { margin-top:6px; }
- .home-premiere .premiere-early-bird { margin-block:0; gap:15px; }
-}
-@media (min-width:701px) and (max-height:760px) {
- .home-premiere .premiere-media { padding-top:20px; gap:18px; }
- .home-premiere .premiere-date-line { margin-bottom:9px; }
- .home-premiere .premiere-statement { font-size:clamp(48px,min(7.5vw,9svh),80px); }
- .home-premiere .premiere-subtitle { margin-top:8px; }
- .home-premiere .premiere-early-bird { margin-block:2px; gap:19px; }
+@media (forced-colors:active), print {
+  .home-premiere .premiere-statement { background:none; color:CanvasText; -webkit-text-fill-color:currentColor; }
 }
 @media (forced-colors:active) {
- .home-premiere a.premiere-hero-ticket { background:ButtonFace; color:LinkText; border:1px solid ButtonText; }
+  .home-premiere a.premiere-hero-ticket { background:ButtonFace; color:LinkText; border:2px solid LinkText; }
+  .home-premiere .premiere-hero-ticket::before { display:none; }
+  .home-premiere a.premiere-hero-ticket:focus-visible { outline-color:Highlight; }
 }
-@media (prefers-reduced-motion:reduce) { .home-premiere .premiere-early-bird .premiere-submit { transition:none; transform:none; } }
 .home-premiere #artist-showcase { position:relative; width:100%; max-width:1120px; min-width:0; padding:0; background:radial-gradient(ellipse at 50% 50%,#10453966,transparent 70%); }
 .home-premiere #artist-showcase > .e27-wrap { width:100%; }
 .home-premiere .premiere-mobile-flyer { display:none; }
@@ -1062,26 +1082,28 @@
 </div></nav>
 <main id="main-content">
 <header class="premiere-hero">
-<div class="premiere-media">
+<div class="hero-stage"><div class="hero-layout">
 <div class="premiere-branding">
-<p class="premiere-date-line" id="edition-facts"><time datetime="2027-11-19">19</time>–<time datetime="2027-11-21">21</time> de noviembre de 2027</p>
-<h1 class="premiere-statement"><span>Milano</span> <span>Sensual Congress</span></h1>
+<h1 class="premiere-statement">Milano Sensual Congress</h1>
+<div class="hero-facts">
+<p class="premiere-date-line" id="edition-facts"><time datetime="2027-11-19">19</time><span class="date-dash">–</span><time datetime="2027-11-21">21</time> de noviembre de 2027</p>
 <p class="premiere-subtitle">El mundo de la bachata se reúne en Milán</p>
-</div>
+</div></div>
 <section aria-labelledby="early-bird-title" class="premiere-copy premiere-early-bird" id="early-bird">
-<div class="premiere-offer">
-<h2 id="early-bird-title">Full Pass</h2>
-<span aria-live="off" class="premiere-countdown" data-days-left="Quedan {days} días" data-deadline="2027-02-01T00:00:00+01:00" data-early-bird-countdown="" data-expired-description="Déjanos tu correo para recibir novedades del congreso de 2027." data-expired-message="120 €" data-last-day="Último día" data-tomorrow="Termina mañana" hidden="" role="timer"></span>
+<h2 class="sr-only" id="early-bird-title">Entradas</h2>
+<a class="premiere-hero-ticket" href="https://lasalsadelbaile.com/MSC2027"><span>Compra tu entrada</span>
+<svg aria-hidden="true" class="premiere-entry-icon" fill="none" focusable="false" height="40" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 48 48" width="40"><path d="M12 36 36 12M14 12h22v22"></path></svg></a>
+<div class="pass-details">
 <div aria-live="polite" class="premiere-price-summary" data-countdown-status="">
 <p class="premiere-price-pair"><strong class="premiere-price-now"><span class="sr-only">Precio anticipado </span>110 <span class="premiere-currency">€</span></strong>
 <span class="premiere-price-reference"><span class="sr-only">Precio normal </span><s>160 €</s> <span>Ahorra 50 €</span></span></p>
-<p class="premiere-price-terms"><span>Precio anticipado hasta el <time datetime="2027-01-31">31 de enero</time></span> <span>120 € desde el 1 de febrero</span></p>
+<p class="pass-clock-fallback" data-countdown-fallback=""><span>Precio anticipado hasta el <time datetime="2027-01-31">31 de enero</time></span> · <span>120 € desde el 1 de febrero</span></p>
 </div>
-<a class="premiere-hero-ticket" href="https://lasalsadelbaile.com/MSC2027"><span>Compra tu entrada</span><span aria-hidden="true" class="premiere-hero-arrow">→</span></a>
+<span aria-labelledby="pass-clock-label" aria-live="off" class="premiere-countdown" data-deadline="2027-02-01T00:00:00+01:00" data-early-bird-countdown="" data-expired-description="Déjanos tu correo para recibir novedades del congreso de 2027." data-expired-message="120 €" data-last-hour="menos de 1 hora" data-md-skip="" hidden="" role="timer"><span id="pass-clock-label">El precio sube en</span> <span data-countdown-hours=""></span></span>
 </div>
 <div id="reminder-container"><label class="sr-only" for="early-bird-email">Tu dirección de correo electrónico</label>
 <form action="https://script.google.com/macros/s/AKfycbzNaU95FbDrYx2kp3uwYi5Kxu0_ziFrh2gL28OZicVla0zkfj7wVuafgDdeffkBaPKZmg/exec" data-analytics-source="Home - ES" data-error="No hemos podido confirmar tu recordatorio. Inténtalo de nuevo o escríbenos por WhatsApp." data-processing="Enviando…" id="reminder-form" method="GET">
-<p id="early-bird-description">Recibe un aviso antes de que suba el precio</p>
+<p id="early-bird-description">Programa un aviso antes de que suba el precio</p>
 <input name="source" type="hidden" value="Home - ES | 2027 early bird"/>
 <div class="premiere-reminder-fields">
 <input aria-describedby="early-bird-description" autocomplete="email" id="early-bird-email" name="email" placeholder="Tu correo" required="" type="email"/>
@@ -1089,6 +1111,8 @@
 </div>
 </form></div>
 </section>
+</div></div>
+<div class="premiere-media">
 <section aria-labelledby="artists-title" class="premiere-lineup" data-chapter="Artistas" id="artist-showcase"><div class="e27-wrap">
 <h2 class="sr-only" id="artists-title">Artistas</h2>
 <picture class="premiere-mobile-flyer">
@@ -1237,7 +1261,7 @@
 <div class="premiere-reminder-success"><p><strong>¡Gracias!</strong></p><p>Hemos guardado tu solicitud de recordatorio.</p><a href="/artists" hreflang="en">Conoce a los artistas →</a></div>
 </template>
 <script defer="" src="/js/reminder-form.js?v=4"></script>
-<script defer="" src="/js/early-bird-countdown.js?v=2"></script>
+<script defer="" src="/js/early-bird-countdown.js?v=4"></script>
 <script defer="" src="/js/home-motion.js?v=13"></script>
 <script defer="" src="/js/home-nations.js?v=14"></script>
 <script defer="" src="/js/home-hotels.js?v=1"></script>

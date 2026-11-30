@@ -13,7 +13,7 @@ for (const path of ['/', '/it/']) {
     page.on('request', request => { if (/\.(mp4|m3u8|m4s)(?:\?|$)/.test(request.url())) mediaRequests.push(request.url()); });
     await page.goto(path);
     await page.evaluate(() => document.fonts.ready);
-    const hero = page.locator('.premiere-media');
+    const hero = page.locator('.premiere-hero');
     await expect(hero.locator('video, [data-artist-preview], .premiere-film-control, .e27-artist-play')).toHaveCount(0);
     const cards = hero.locator('.e27-artist');
     await expect(cards).toHaveCount(10);

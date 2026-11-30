@@ -19,7 +19,7 @@ MENU = re.compile(r'<!-- home-languages:start -->.*?<!-- home-languages:end -->'
 COMMUNITY = re.compile(re.escape(nations.START) + '.*?' + re.escape(nations.END), re.S)
 TEXT_ATTRIBUTES = ('alt', 'aria-label', 'title', 'placeholder', 'data-chapter', 'data-error',
                    'data-processing', 'data-days-left', 'data-tomorrow', 'data-last-day',
-                   'data-expired-message', 'data-expired-description')
+                   'data-last-hour', 'data-expired-message', 'data-expired-description')
 
 
 def language_menu(lang, label):

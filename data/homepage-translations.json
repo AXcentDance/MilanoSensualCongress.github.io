@@ -75,7 +75,7 @@
       "it": "novembre 2027",
       "fr": "novembre 2027"
     },
-    "The Bachata World Meets in Milano": {
+    "The Bachata World Meets in Milan": {
       "de": "Die Bachata-Welt trifft sich in Mailand",
       "es": "El mundo de la bachata se reúne en Milán",
       "it": "Il mondo della bachata si incontra a Milano",
@@ -135,24 +135,6 @@
       "it": "Lascia la tua email per le novità del congresso 2027.",
       "fr": "Laisse ton adresse e-mail pour recevoir les nouvelles du congrès 2027."
     },
-    "{days} days left": {
-      "de": "Noch {days} Tage",
-      "es": "Quedan {days} días",
-      "it": "ancora {days} giorni",
-      "fr": "Encore {days} jours"
-    },
-    "Ends tomorrow": {
-      "de": "Endet morgen",
-      "es": "Termina mañana",
-      "it": "Scade domani",
-      "fr": "Se termine demain"
-    },
-    "Last day": {
-      "de": "Letzter Tag",
-      "es": "Último día",
-      "it": "Ultimo giorno",
-      "fr": "Dernier jour"
-    },
     "Buy your ticket": {
       "de": "Ticket kaufen",
       "es": "Compra tu entrada",
@@ -177,23 +159,41 @@
       "it": "Invio in corso...",
       "fr": "Envoi en cours…"
     },
-    "Get a reminder before the price goes up": {
-      "de": "Lass dich vor der Preiserhöhung erinnern",
-      "es": "Recibe un aviso antes de que suba el precio",
-      "it": "Ricevi un promemoria prima dell’aumento",
-      "fr": "Reçois un rappel avant la hausse du prix"
+    "Set up a reminder before price increase": {
+      "de": "Richte eine Erinnerung vor der Preiserhöhung ein",
+      "es": "Programa un aviso antes de que suba el precio",
+      "it": "Imposta un promemoria prima dell’aumento di prezzo",
+      "fr": "Programme un rappel avant la hausse du prix"
+    },
+    "Get reminded": {
+      "de": "Erinnern lassen",
+      "es": "Avísame",
+      "it": "Ricevi il promemoria",
+      "fr": "Recevoir le rappel"
+    },
+    "Tickets": {
+      "de": "Tickets",
+      "es": "Entradas",
+      "it": "Biglietti",
+      "fr": "Billets"
+    },
+    "Price increase in": {
+      "de": "Preiserhöhung in",
+      "es": "El precio sube en",
+      "it": "Il prezzo aumenta tra",
+      "fr": "Hausse du prix dans"
+    },
+    "less than 1 hour": {
+      "de": "weniger als 1 Stunde",
+      "es": "menos de 1 hora",
+      "it": "meno di 1 ora",
+      "fr": "moins d’une heure"
     },
     "Your email": {
       "de": "Deine E-Mail",
       "es": "Tu correo",
       "it": "La tua email",
       "fr": "Ton e-mail"
-    },
-    "Remind me": {
-      "de": "Erinnere mich",
-      "es": "Avísame",
-      "it": "Ricordamelo",
-      "fr": "Me prévenir"
     },
     "Artists": {
       "de": "Künstler",

@@ -12,8 +12,8 @@ async function expectIntegratedHeroBelowNavigation(page) {
   const dates = await page.locator('#edition-facts').boundingBox();
   const panel = await page.locator('#early-bird').boundingBox();
   const title = await page.locator('h1').boundingBox();
-  expect(dates.y + dates.height).toBeLessThanOrEqual(title.y);
-  expect(title.y + title.height).toBeLessThanOrEqual(panel.y);
+  expect(title.y + title.height).toBeLessThanOrEqual(dates.y + 1);
+  expect(dates.y + dates.height).toBeLessThanOrEqual(panel.y);
   expect(panel.y + panel.height, 'The entire early-bird panel fits on the opening screen').toBeLessThanOrEqual(page.viewportSize().height);
 }
 
@@ -25,7 +25,7 @@ for (const path of ['/', '/it/']) {
     await expect(heading).toBeVisible();
     await expect(page.locator('h1')).toHaveCount(1);
     await expect(heading).toHaveText('Milano Sensual Congress');
-    await expect(page.locator('.premiere-subtitle')).toHaveText(path === '/it/' ? 'Il mondo della bachata si incontra a Milano' : 'The Bachata World Meets in Milano');
+    await expect(page.locator('.premiere-subtitle')).toHaveText(path === '/it/' ? 'Il mondo della bachata si incontra a Milano' : 'The Bachata World Meets in Milan');
     await expect(page.locator('.premiere-lineup-action, #artist-showcase .e27-section-head')).toHaveCount(0);
     await expect(heading).toHaveCSS('opacity', '1');
 

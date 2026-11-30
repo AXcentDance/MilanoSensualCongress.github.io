@@ -10,13 +10,13 @@ Canonical: https://milanosensualcongress.com/de/
 
 Die Bachata-Welt trifft sich in Mailand
 
-### Full Pass
+### Tickets
+
+[Ticket kaufen](https://lasalsadelbaile.com/MSC2027)
 
 **Frühbucherpreis 110 €** Regulärer Preis ~~160 €~~ 50 € sparen
 
-Frühbucherpreis bis 31. Januar 120 € ab 1. Februar
-
-[Ticket kaufen](https://lasalsadelbaile.com/MSC2027)
+Frühbucherpreis bis 31. Januar · 120 € ab 1. Februar
 
 ### Künstler
 

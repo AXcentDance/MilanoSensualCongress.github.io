@@ -10,13 +10,13 @@ Canonical: https://milanosensualcongress.com/it/
 
 Il mondo della bachata si incontra a Milano
 
-### Full Pass
+### Biglietti
+
+[Acquista il tuo biglietto](https://lasalsadelbaile.com/MSC2027)
 
 **Prezzo scontato 110 €** Prezzo intero ~~160 €~~ Risparmi 50 €
 
-Prezzo scontato fino al 31 gennaio 120 € dal 1° febbraio
-
-[Acquista il tuo biglietto](https://lasalsadelbaile.com/MSC2027)
+Prezzo scontato fino al 31 gennaio · 120 € dal 1° febbraio
 
 ### Artisti
 

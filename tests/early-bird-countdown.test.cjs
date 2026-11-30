@@ -7,20 +7,22 @@ const vm = require('node:vm');
 const script = readFileSync(resolve(__dirname, '../js/early-bird-countdown.js'), 'utf8');
 const deadline = '2026-12-31T00:00:00+01:00';
 
-function mount({ cutoff = deadline, now = '2026-11-28T12:00:00Z' } = {}) {
+function mount({ cutoff = deadline, now = '2026-11-28T12:00:00Z', hours = false } = {}) {
   let clock = Date.parse(now);
   let visibilityChanged;
   let next;
   const status = { textContent: 'Early bird until 30 Dec 2026' };
   const description = { textContent: 'Get a reminder before the price goes up' };
   const offer = { querySelector: selector => ({ '[data-countdown-status]': status, '#early-bird-description': description })[selector] };
+  const duration = { textContent: '' };
   const timer = {
+    querySelector: selector => hours && selector === '[data-countdown-hours]' ? duration : null,
     hidden: true, textContent: '', closest: () => offer,
-    dataset: { deadline: cutoff, daysLeft: '{days} days left', tomorrow: 'Ends tomorrow', lastDay: 'Last day',
+    dataset: { deadline: cutoff, lastHour: 'less than 1 hour', daysLeft: '{days} days left', tomorrow: 'Ends tomorrow', lastDay: 'Last day',
       expiredMessage: 'Early bird has ended.', expiredDescription: 'Leave your email for 2027 congress updates.' }
   };
   const document = {
-    hidden: false, querySelectorAll: () => [timer],
+    documentElement: { lang: 'en' }, hidden: false, querySelectorAll: () => [timer],
     addEventListener(event, listener) { assert.equal(event, 'visibilitychange'); visibilityChanged = listener; }
   };
   class Clock extends Date { static now() { return clock; } }
@@ -29,7 +31,7 @@ function mount({ cutoff = deadline, now = '2026-11-28T12:00:00Z' } = {}) {
     setTimeout(callback, delay) { next = { callback, at: clock + delay }; return 1; },
     clearTimeout() { next = undefined; }
   });
-  return { timer, status, description, nextUpdate: () => next?.at,
+  return { timer, duration, status, description, nextUpdate: () => next?.at,
     advance(to) { clock = Date.parse(to); if (next && clock >= next.at) next.callback(); },
     visibility(hidden) { document.hidden = hidden; visibilityChanged(); }
   };
@@ -86,4 +88,17 @@ test('a hidden tab catches up on return and a fresh visit after expiry shows the
     assert.match(result.description.textContent, /congress updates/);
     assert.equal(result.nextUpdate(), undefined);
   }
+});
+
+test('the hourly timer drops at the next hour and removes the offer at the Milan cutoff', () => {
+  const app = mount({ hours: true, now: '2026-12-29T21:30:00+01:00' });
+  assert.equal(app.duration.textContent, '1 day 2 hours');
+  assert.equal(app.nextUpdate(), Date.parse('2026-12-29T22:00:00.001+01:00'));
+  app.advance('2026-12-29T22:00:00.001+01:00');
+  assert.equal(app.duration.textContent, '1 day 1 hour');
+  app.advance('2026-12-30T23:30:00+01:00');
+  assert.equal(app.duration.textContent, 'less than 1 hour');
+  app.advance(deadline);
+  assert.equal(app.timer.hidden, true);
+  assert.equal(app.status.textContent, 'Early bird has ended.');
 });

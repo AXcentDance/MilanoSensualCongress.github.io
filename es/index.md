@@ -10,13 +10,13 @@ Canonical: https://milanosensualcongress.com/es/
 
 El mundo de la bachata se reúne en Milán
 
-### Full Pass
+### Entradas
+
+[Compra tu entrada](https://lasalsadelbaile.com/MSC2027)
 
 **Precio anticipado 110 €** Precio normal ~~160 €~~ Ahorra 50 €
 
-Precio anticipado hasta el 31 de enero 120 € desde el 1 de febrero
-
-[Compra tu entrada](https://lasalsadelbaile.com/MSC2027)
+Precio anticipado hasta el 31 de enero · 120 € desde el 1 de febrero
 
 ### Artistas
 

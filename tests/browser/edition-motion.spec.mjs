@@ -30,7 +30,7 @@ for (const prefix of ['', '/it']) {
       await expect(heading).toHaveCSS('opacity', '1');
       const initial = await typography();
       expect(initial.family).toContain('Inter');
-      expect(initial.weight).toBe('900');
+      expect(initial.weight).toBe('810');
 
       // Apply the older base layer while holding its later overrides. The
       // complete critical cascade must still win during this intermediate state.

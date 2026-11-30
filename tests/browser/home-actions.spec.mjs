@@ -90,7 +90,7 @@ for (const path of ['/', '/it/']) {
     await expect.poll(async () => (await ringing()).length, { message: 'A changed motion preference cancels the ring' }).toBe(0);
     await request.fulfill({ status: 503, contentType: 'text/plain', body: 'unavailable' });
     await expect(button).toBeEnabled();
-    await expect(button.locator('.premiere-submit-label')).toHaveText(path === '/it/' ? 'Ricordamelo' : 'Remind me');
+    await expect(button.locator('.premiere-submit-label')).toHaveText(path === '/it/' ? 'Ricevi il promemoria' : 'Get reminded');
     expect(await icon.evaluate(el => el.isConnected), 'The same bell remains available for retry').toBe(true);
   });
 

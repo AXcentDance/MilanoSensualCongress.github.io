@@ -8,15 +8,15 @@ Canonical: https://milanosensualcongress.com/
 
 19–21 November 2027
 
-The Bachata World Meets in Milano
+The Bachata World Meets in Milan
 
-### Full Pass
+### Tickets
+
+[Buy your ticket](https://lasalsadelbaile.com/MSC2027)
 
 **Early-bird price €110** Regular price ~~€160~~ Save €50
 
-Early bird through 31 January €120 from 1 February
-
-[Buy your ticket](https://lasalsadelbaile.com/MSC2027)
+Early bird through 31 January · €120 from 1 February
 
 ### Artists
 
