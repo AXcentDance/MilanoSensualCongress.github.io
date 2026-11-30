@@ -47,10 +47,11 @@ for (const lang of ['en', 'de', 'es', 'it', 'fr']) {
     await expect(ticket).toHaveAttribute('href', edition.websiteTicketDestination.url);
     const ticketBox = await ticket.boundingBox();
     const formBox = await form.boundingBox();
+    const priceBox = await status.boundingBox();
     expect(ticketBox.height).toBeGreaterThanOrEqual(56);
     expect(Math.abs(ticketBox.x + ticketBox.width / 2 - page.viewportSize().width / 2)).toBeLessThan(2);
     expect(ticketBox.y + ticketBox.height).toBeLessThan(formBox.y);
-    expect(ticketBox.y + ticketBox.height).toBeLessThanOrEqual((await status.boundingBox()).y);
+    expect(ticketBox.y + ticketBox.height).toBeLessThanOrEqual(priceBox.y);
     await expect(status).toHaveAttribute('aria-live', 'polite');
     const timer = panel.getByRole('timer');
     await expect(timer).toHaveAttribute('data-deadline', edition.earlyBird.countdownDeadline);
@@ -73,12 +74,25 @@ for (const lang of ['en', 'de', 'es', 'it', 'fr']) {
     await expect(panel).toBeInViewport({ ratio: 1 });
     await expect(email).toBeInViewport({ ratio: 1 });
     await expect(button).toBeInViewport({ ratio: 1 });
-    for (const control of [email, button]) {
-      const bounds = await control.boundingBox();
+    const emailBox = await email.boundingBox();
+    const buttonBox = await button.boundingBox();
+    for (const bounds of [emailBox, buttonBox]) {
       expect(bounds.height).toBeGreaterThanOrEqual(44);
       expect(bounds.width).toBeGreaterThanOrEqual(44);
       expect(bounds.x).toBeGreaterThanOrEqual(0);
       expect(bounds.x + bounds.width).toBeLessThanOrEqual(page.viewportSize().width);
+    }
+    const timerBox = await timer.boundingBox();
+    if (page.viewportSize().width >= 1000) {
+      expect((await panel.boundingBox()).width).toBeGreaterThan(800);
+      expect(ticketBox.width).toBeGreaterThan(500);
+      expect(priceBox.x + priceBox.width).toBeLessThan(timerBox.x);
+      expect(timerBox.y).toBeLessThan(priceBox.y + priceBox.height);
+      expect(emailBox.x + emailBox.width).toBeLessThan(buttonBox.x);
+      expect(Math.abs(emailBox.y - buttonBox.y)).toBeLessThan(1);
+    } else {
+      expect(priceBox.y + priceBox.height).toBeLessThanOrEqual(timerBox.y);
+      expect(emailBox.y + emailBox.height).toBeLessThanOrEqual(buttonBox.y);
     }
     await email.focus();
     await expect(email).toBeFocused();

@@ -70,7 +70,6 @@
   background:linear-gradient(110deg,#e6ba66,#f1d79b 48%,#e7b65a 85%); box-shadow:0 4px 12px #001e1c65;
   color:#07362e; font:750 clamp(24px,2.3vw,30px)/1.08 Inter,'Inter Fallback',sans-serif; letter-spacing:-.045em; text-decoration:none;
 }
-.home-premiere:is(:lang(es),:lang(it)) a.premiere-hero-ticket { padding-inline:8px; gap:8px; font-size:clamp(19px,6vw,26px); }
 .home-premiere .premiere-hero-ticket::before {
   content:""; position:absolute; z-index:-1; inset:2.5px; border-radius:inherit; pointer-events:none;
   background:radial-gradient(ellipse at 22% 0%,#f2ffdd9c,transparent 62%),linear-gradient(108deg,#b4f7da,#65e4c6 56%,#55cbd4);
@@ -112,8 +111,20 @@
 .home-premiere .premiere-reminder-success p { font-size:15px; line-height:1.6; margin-bottom:7px; }
 .home-premiere .premiere-reminder-success strong { color:var(--e27-gold); font:italic 500 31px/1.2 'Playfair Display','Playfair Display Fallback',serif; }
 .home-premiere .premiere-reminder-success a { display:inline-flex; align-items:center; min-height:44px; color:var(--e27-gold); font-size:13px; font-weight:600; text-decoration:underline; text-underline-offset:4px; }
+@media (min-width:1000px) {
+  .home-premiere .premiere-early-bird { width:min(84%,56rem); padding:22px 36px; }
+  .home-premiere a.premiere-hero-ticket, .home-premiere .premiere-reminder-fields { width:min(100%,40rem); }
+  .home-premiere .pass-details { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:10px 32px; padding-block:18px; }
+  .home-premiere .premiere-countdown:not([hidden]) { flex-direction:column; align-items:flex-start; gap:2px; margin:0; padding-inline-start:32px; border-inline-start:1px solid var(--pass-rule); }
+  .home-premiere [data-countdown-hours] { font-size:19px; }
+  .home-premiere #reminder-container { padding-top:16px; }
+  .home-premiere #early-bird-description { margin-bottom:10px; font-size:16px; }
+  .home-premiere .premiere-reminder-fields { grid-template-columns:minmax(0,1fr) auto; justify-items:stretch; gap:12px; margin-inline:auto; }
+  .home-premiere .premiere-early-bird input[type="email"] { width:100%; }
+}
 @media (max-width:999px) {
   .home-premiere .premiere-media { padding-inline:6%; padding-bottom:54px; }
+  .home-premiere:is(:lang(es),:lang(it)) a.premiere-hero-ticket { padding-inline:8px; gap:8px; font-size:clamp(19px,6vw,26px); }
 }
 @media (max-width:740px) {
   .home-premiere .hero-layout { gap:14px; padding-block:clamp(22px,4vw,28px) 12px; }
