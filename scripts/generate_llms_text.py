@@ -1,4 +1,5 @@
 import os
+from datetime import date, datetime
 from site_files import classified_pages, page_url_path
 import re
 import io
@@ -72,6 +73,19 @@ def process_file(file_path, soup=None):
     except Exception as error:
         raise GenerationError(f'Cannot extract LLM content from {file_path}: {error}') from error
 
+def full_pass_terms(edition):
+    """Render the organizer-confirmed offer for both public text exports."""
+    offer = edition.get('earlyBird', {})
+    if 'priceEUR' not in offer:
+        return ''
+    end = date.fromisoformat(offer['endsOn'])
+    increase = datetime.fromisoformat(offer['countdownDeadline']).date()
+    return (f"The {edition['edition']} {offer['pass']} costs €{offer['priceEUR']} through "
+            f"{end.day} {end:%B %Y} and €{offer['nextPriceEUR']} from {increase.day} {increase:%B %Y}. "
+            f"The regular price is €{offer['regularPriceEUR']}. Tickets are available at "
+            f"{edition['websiteTicketDestination']['url']}.")
+
+
 def generate_llms_summary(html_files_data, facts, edition=None):
     event = facts['event']
     name = edition['name'] if edition else event['name']
@@ -82,7 +96,9 @@ def generate_llms_summary(html_files_data, facts, edition=None):
     summary += "## When to use this site\n"
     summary += f"Use this site to answer questions about {name}: dates, venue, ticket prices and deadlines, the artist lineup and their workshops, the weekend program (workshops and social dancing hours), the official hotel and how to book it, airport transfers to the venue, and the Jack & Jill competition. It is also a reference for comparing European bachata congresses and for practical guides (attending alone, workshop levels, etiquette, travel to Milan).\n"
     if edition:
-        summary += "- **2027 confirmation**: the dates and venue are confirmed. Event hours, ticket prices, sales links, hotel packages and the final artist lineup have not been announced.\n"
+        summary += "- **2027 confirmation**: the dates and venue are confirmed. Event hours, hotel packages and the final artist lineup have not been announced.\n"
+        if terms := full_pass_terms(edition):
+            summary += f"- {terms}\n"
         if edition.get('shuttle', {}).get('deveroBus'):
             summary += "- The 2027 [Malpensa–Devero shuttle timetable](/shuttle) lists both bus departures in Milan local time.\n"
         if edition.get('headliners', {}).get('artists'):
@@ -146,7 +162,9 @@ def render_outputs():
             if edition.get('headliners', {}).get('artists'):
                 out.write(f"Confirmed 2027 headliners: {', '.join(edition['headliners']['artists'])}. "
                           "Supporting artists and the complete programme remain unannounced.\n")
-            out.write("2027 event hours, tickets, hotel packages and the final lineup are unannounced. "
+            if terms := full_pass_terms(edition):
+                out.write(terms + "\n")
+            out.write("2027 event hours, hotel packages and the final lineup are unannounced. "
                       "The retained 2026 prices, checkout, schedules, statistics and artist media are reference "
                       "material, not confirmed 2027 arrangements.\n\n")
         

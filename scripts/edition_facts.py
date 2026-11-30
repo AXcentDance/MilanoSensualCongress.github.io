@@ -51,15 +51,25 @@ def load_announced_edition(root):
         raise GenerationError(f'{EDITION_PATH}: invalid edition dates: {error}') from error
     for field in ('name', *ADDRESS_FIELDS):
         required(data.get('venue'), field, EDITION_PATH)
+    early_bird = data.get('earlyBird', {})
+    if not isinstance(early_bird, dict):
+        raise GenerationError(f'{EDITION_PATH}: earlyBird must be an object')
+    amounts = ('priceEUR', 'regularPriceEUR', 'nextPriceEUR')
+    priced = any(field in early_bird for field in amounts)
+    if priced:
+        required(early_bird, 'pass', EDITION_PATH)
+        required(data.get('websiteTicketDestination'), 'url', EDITION_PATH)
+        for field in amounts:
+            amount = early_bird.get(field)
+            if type(amount) not in (int, float) or not 0 < amount < float('inf'):
+                raise GenerationError(f'{EDITION_PATH}: earlyBird.{field} must be a positive price')
     status = data.get('status', {})
     for field, expected in [('dates', 'confirmed'), ('venue', 'confirmed'),
-                            ('times', 'unannounced'), ('tickets', 'unannounced'), ('lineup', 'preview')]:
+                            ('times', 'unannounced'), ('tickets', 'full-pass-confirmed' if priced else 'unannounced'),
+                            ('lineup', 'preview')]:
         if not isinstance(status, dict) or status.get(field) != expected:
             raise GenerationError(f'{EDITION_PATH}: status.{field} must be {expected!r}')
     if 'earlyBird' in data:
-        early_bird = data['earlyBird']
-        if not isinstance(early_bird, dict):
-            raise GenerationError(f'{EDITION_PATH}: earlyBird must be an object')
         for field, expected in [('datePrecision', 'day'), ('timezone', 'Europe/Rome')]:
             if early_bird.get(field) != expected:
                 raise GenerationError(f'{EDITION_PATH}: earlyBird.{field} must be {expected!r}')
@@ -81,9 +91,9 @@ def schema_event(edition, language='en'):
     """The announcement intentionally has no admission or lineup relationship."""
     venue = edition['venue']
     description = (f"{edition['name']} torna al {venue['name']}. Date e sede confermate; "
-                   'orari, biglietti e lineup saranno annunciati.' if language == 'it' else
+                   'orari e lineup definitiva saranno annunciati.' if language == 'it' else
                    f"{edition['name']} returns to {venue['name']}. Dates and venue are confirmed; "
-                   'times, tickets and lineup will be announced.')
+                   'times and the final lineup will be announced.')
     return {
         '@type': 'DanceEvent', '@id': edition['eventId'], 'name': edition['name'],
         'startDate': edition['startDate'], 'endDate': edition['endDate'],

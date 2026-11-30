@@ -2,7 +2,7 @@
 
 # Milano Sensual Congress
 
-Milano Sensual Congress returns to Devero Hotel on 19–21 November 2027. Explore the new edition: artists, workshops and social dancing. Booking details to follow.
+Milano Sensual Congress returns to Devero Hotel on 19–21 November 2027. Explore the new edition: artists, workshops and social dancing. Full Pass tickets are available online.
 
 Canonical: https://milanosensualcongress.com/
 
@@ -10,7 +10,11 @@ Canonical: https://milanosensualcongress.com/
 
 The Bachata World Meets in Milano
 
-### Early bird until 30 Dec 2026
+### Full Pass
+
+**Early-bird price €110** Regular price ~~€160~~ Save €50
+
+Early bird through 31 January €120 from 1 February
 
 [Buy your ticket](https://lasalsadelbaile.com/MSC2027)
 

@@ -30,7 +30,7 @@
     "dates": "confirmed",
     "venue": "confirmed",
     "times": "unannounced",
-    "tickets": "unannounced",
+    "tickets": "full-pass-confirmed",
     "lineup": "preview"
   },
   "referenceEdition": 2026,
@@ -38,10 +38,14 @@
     "url": "https://lasalsadelbaile.com/MSC2027"
   },
   "earlyBird": {
-    "endsOn": "2026-12-30",
+    "pass": "Full Pass",
+    "priceEUR": 110,
+    "regularPriceEUR": 160,
+    "nextPriceEUR": 120,
+    "endsOn": "2027-01-31",
     "datePrecision": "day",
     "timezone": "Europe/Rome",
-    "countdownDeadline": "2026-12-31T00:00:00+01:00"
+    "countdownDeadline": "2027-02-01T00:00:00+01:00"
   },
   "headliners": {
     "artists": [

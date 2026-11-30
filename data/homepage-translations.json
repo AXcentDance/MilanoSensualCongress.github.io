@@ -41,7 +41,8 @@
     "MILANO.",
     "Milano Sensual Congress · 2027",
     "Jack & Jill",
-    "Instagram ↗"
+    "Instagram ↗",
+    "Full Pass"
   ],
   "messages": {
     "Skip to content": {
@@ -80,29 +81,59 @@
       "it": "Il mondo della bachata si incontra a Milano",
       "fr": "Le monde de la bachata se retrouve à Milan"
     },
-    "Early bird until": {
+    "Early-bird price": {
+      "de": "Frühbucherpreis",
+      "es": "Precio anticipado",
+      "it": "Prezzo scontato",
+      "fr": "Tarif réduit"
+    },
+    "Regular price": {
+      "de": "Regulärer Preis",
+      "es": "Precio normal",
+      "it": "Prezzo intero",
+      "fr": "Plein tarif"
+    },
+    "€160": {
+      "de": "160 €",
+      "es": "160 €",
+      "it": "160 €",
+      "fr": "160 €"
+    },
+    "Save €50": {
+      "de": "50 € sparen",
+      "es": "Ahorra 50 €",
+      "it": "Risparmi 50 €",
+      "fr": "50 € d’économie"
+    },
+    "Early bird through": {
       "de": "Frühbucherpreis bis",
       "es": "Precio anticipado hasta el",
-      "it": "Early bird fino al",
-      "fr": "Tarif préférentiel jusqu’au"
+      "it": "Prezzo scontato fino al",
+      "fr": "Tarif réduit jusqu’au"
     },
-    "30 Dec 2026": {
-      "de": "30. Dez. 2026",
-      "es": "30 dic 2026",
-      "it": "30 dic 2026",
-      "fr": "30 déc. 2026"
+    "31 January": {
+      "de": "31. Januar",
+      "es": "31 de enero",
+      "it": "31 gennaio",
+      "fr": "31 janvier"
+    },
+    "€120 from 1 February": {
+      "de": "120 € ab 1. Februar",
+      "es": "120 € desde el 1 de febrero",
+      "it": "120 € dal 1° febbraio",
+      "fr": "120 € dès le 1er février"
+    },
+    "€120": {
+      "de": "120 €",
+      "es": "120 €",
+      "it": "120 €",
+      "fr": "120 €"
     },
     "Leave your email for 2027 congress updates.": {
       "de": "Gib deine E-Mail-Adresse an, um Neuigkeiten zum Kongress 2027 zu erhalten.",
       "es": "Déjanos tu correo para recibir novedades del congreso de 2027.",
       "it": "Lascia la tua email per le novità del congresso 2027.",
       "fr": "Laisse ton adresse e-mail pour recevoir les nouvelles du congrès 2027."
-    },
-    "Early bird has ended.": {
-      "de": "Der Frühbuchertarif ist abgelaufen.",
-      "es": "El periodo de venta anticipada ha terminado.",
-      "it": "La tariffa early bird è terminata.",
-      "fr": "Le tarif préférentiel a pris fin."
     },
     "{days} days left": {
       "de": "Noch {days} Tage",
@@ -770,11 +801,11 @@
       "it": "Milano Sensual Congress 2027 | 19–21 novembre · Devero Hotel",
       "fr": "Milano Sensual Congress 2027 | Du 19 au 21 novembre · Devero Hotel"
     },
-    "Milano Sensual Congress returns to Devero Hotel on 19–21 November 2027. Explore the new edition: artists, workshops and social dancing. Booking details to follow.": {
-      "de": "Der Milano Sensual Congress kehrt vom 19. bis 21. November 2027 ins Devero Hotel zurück. Entdecke die neue Ausgabe mit Künstlern, Workshops und Social Dancing. Buchungsdetails folgen.",
-      "es": "El Milano Sensual Congress vuelve al Devero Hotel del 19 al 21 de noviembre de 2027. Descubre la nueva edición con artistas, talleres y baile social. Próximamente, los detalles de reserva.",
-      "it": "Il Milano Sensual Congress torna al Devero Hotel dal 19 al 21 novembre 2027. Scopri la nuova edizione: artisti, workshop e social dancing. Prenotazioni in arrivo.",
-      "fr": "Le Milano Sensual Congress revient au Devero Hotel du 19 au 21 novembre 2027. Découvre les artistes, les ateliers et les moments de danse sociale. Les modalités de réservation suivront."
+    "Milano Sensual Congress returns to Devero Hotel on 19–21 November 2027. Explore the new edition: artists, workshops and social dancing. Full Pass tickets are available online.": {
+      "de": "Der Milano Sensual Congress kehrt vom 19. bis 21. November 2027 ins Devero Hotel zurück. Entdecke die neue Ausgabe mit Künstlern, Workshops und Social Dancing. Der Full Pass ist online erhältlich.",
+      "es": "El Milano Sensual Congress vuelve al Devero Hotel del 19 al 21 de noviembre de 2027. Descubre la nueva edición con artistas, talleres y baile social. El Full Pass está a la venta en línea.",
+      "it": "Il Milano Sensual Congress torna al Devero Hotel dal 19 al 21 novembre 2027. Scopri la nuova edizione: artisti, workshop e social dancing. Il Full Pass è in vendita online.",
+      "fr": "Le Milano Sensual Congress revient au Devero Hotel du 19 au 21 novembre 2027. Découvre les artistes, les ateliers et les moments de danse sociale. Le Full Pass est en vente en ligne."
     },
     "Bachata Congress Europe, Europe's Leading Bachata Congress, International Bachata Festival 2027, Bachata Congress Italy, Bachata Sensual Congress, International Bachata Congress, World Class Bachata Festival, Bachata Congress Milan, Bachata Festival Italy, Milan Dance Event, Milano Sensual Congress, Devero Hotel Congress": {
       "de": "Bachata-Kongress Europa, führender europäischer Bachata-Kongress, internationales Bachata-Festival 2027, Bachata-Kongress Italien, Bachata-Sensual-Kongress, internationaler Bachata-Kongress, internationales Bachata-Festival, Bachata-Kongress Mailand, Bachata-Festival Italien, Tanzevent Mailand, Milano Sensual Congress, Kongress Devero Hotel",

@@ -149,6 +149,9 @@ class PageConverter:
         if name in ('em', 'i'):
             text = collapse_ws(inner).strip()
             return f' *{text}* ' if text else ''
+        if name == 's':
+            text = collapse_ws(inner).strip()
+            return f' ~~{text}~~ ' if text else ''
         if name == 'code':
             text = collapse_ws(inner).strip()
             return f' `{text}` ' if text else ''

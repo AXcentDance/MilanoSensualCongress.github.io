@@ -11,9 +11,12 @@ test.beforeEach(async ({ context }) => {
 const { messages } = JSON.parse(readFileSync(new URL('../../data/homepage-translations.json', import.meta.url), 'utf8'));
 for (const lang of ['en', 'de', 'es', 'it', 'fr']) {
   const text = key => lang === 'en' ? key : messages[key][lang];
+  const { earlyBird } = edition;
+  const price = amount => new Intl.NumberFormat(lang, {
+    style: 'currency', currency: 'EUR', maximumFractionDigits: 0
+  }).format(amount);
   const copy = {
     path: lang === 'en' ? '/' : '/' + lang + '/',
-    title: text('Early bird until') + ' ' + text('30 Dec 2026'),
     days: text('{days} days left').replace('{days}', '32'),
     description: text('Get a reminder before the price goes up'),
     label: text('Your email address'), button: text('Remind me'), source: 'Home - ' + lang.toUpperCase()
@@ -33,7 +36,20 @@ for (const lang of ['en', 'de', 'es', 'it', 'fr']) {
     await expect(panel.locator('details')).toHaveCount(0);
     const status = panel.locator('[data-countdown-status]');
     await expect(status).toBeVisible();
-    await expect(status).toHaveText(copy.title);
+    await expect(panel.getByRole('heading', { name: earlyBird.pass, exact: true })).toBeVisible();
+    await expect(status.locator('.premiere-price-now')).toHaveText(text('Early-bird price') + ' ' + price(earlyBird.priceEUR));
+    await expect(status.locator('s')).toHaveText(price(earlyBird.regularPriceEUR));
+    await expect(status.locator('s')).toHaveCSS('text-decoration-line', 'line-through');
+    await expect(status).toContainText(text('Save €50'));
+    await expect(status.locator('time')).toHaveText(text('31 January'));
+    await expect(status).toContainText(text('€120 from 1 February'));
+    const ticket = panel.getByRole('link', { name: text('Buy your ticket'), exact: true });
+    await expect(ticket).toHaveAttribute('href', edition.websiteTicketDestination.url);
+    const ticketBox = await ticket.boundingBox();
+    const formBox = await form.boundingBox();
+    expect(ticketBox.height).toBeGreaterThanOrEqual(56);
+    expect(Math.abs(ticketBox.x + ticketBox.width / 2 - page.viewportSize().width / 2)).toBeLessThan(2);
+    expect(ticketBox.y + ticketBox.height).toBeLessThan(formBox.y);
     await expect(status.locator('time')).toHaveAttribute('datetime', edition.earlyBird.endsOn);
     await expect(status).toHaveAttribute('aria-live', 'polite');
     const timer = panel.getByRole('timer');
@@ -89,10 +105,14 @@ for (const lang of ['en', 'de', 'es', 'it', 'fr']) {
   });
 
   test(`${copy.path}: the expired offer keeps email updates and tickets accessible`, async ({ page }) => {
-    await page.clock.setFixedTime(Date.parse(edition.earlyBird.countdownDeadline));
+    await page.clock.install({ time: Date.parse(earlyBird.countdownDeadline) - 300000 });
     await page.goto(copy.path);
     const panel = page.locator('#early-bird');
-    await expect(panel.locator('[data-countdown-status]')).toHaveText(text('Early bird has ended.'));
+    await expect(panel.getByRole('timer')).toHaveText(text('Last day'));
+    await expect(panel.locator('s')).toHaveText(price(earlyBird.regularPriceEUR));
+    await page.clock.fastForward(300000);
+    await expect(panel.locator('[data-countdown-status]')).toHaveText(price(earlyBird.nextPriceEUR));
+    await expect(panel.locator('s')).toHaveCount(0);
     await expect(panel.locator('.premiere-countdown')).toBeHidden();
     await expect(panel.locator('#early-bird-description')).toHaveText(text('Leave your email for 2027 congress updates.'));
     await expect(panel.getByRole('textbox', { name: copy.label })).toBeVisible();

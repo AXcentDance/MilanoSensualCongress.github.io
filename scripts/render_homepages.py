@@ -109,6 +109,11 @@ def render(template, styles, roster, catalog, lang, cards):
         if text.parent.name == 'time' and text.parent.parent.get('id') == 'edition-facts':
             context = 'date: '
         text.replace_with(tr(str(text), context))
+    # English places the euro sign before the price. All four translations place it after.
+    currency = soup.select_one('.premiere-price-now .premiere-currency')
+    if currency is not None:
+        currency.parent.append(currency.extract())
+        currency.insert_before('\u00a0')
     for tag in soup.body.find_all(True):
         for attr in TEXT_ATTRIBUTES:
             if tag.get(attr):
