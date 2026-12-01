@@ -112,7 +112,7 @@
     if (!link) return;
     let target;
     try { target = new URL(link.href); } catch (_) { return; }
-    if (target.hostname !== 'lasalsadelbaile.com' || !/^\/MSC2026\/?$/.test(target.pathname)) return;
+    if (target.hostname !== 'lasalsadelbaile.com' || !/^\/MSC(?:2026|2027)\/?$/.test(target.pathname)) return;
     // A ticket click is an outbound referral, not a confirmed purchase.
     trackGoogleEvent('ticket_click', { link_domain: target.hostname, link_url: target.origin + target.pathname });
     if (startMetaPixel()) window.fbq('track', 'InitiateCheckout');

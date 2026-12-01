@@ -102,6 +102,17 @@ test('ticket events only identify the actual destination and never report a purc
   assert.equal(page.commands().filter(args => args[0] === 'config').length, 1);
 });
 
+test('the 2027 congress ticket link records one referral and no purchase', () => {
+  const page = mount({ complete: true });
+  page.clickTicket('https://lasalsadelbaile.com/another-event');
+  page.clickTicket('https://lasalsadelbaile.com/MSC2027/?utm_source=meta');
+  const events = page.commands().filter(args => args[0] === 'event');
+  assert.deepEqual(events.map(args => args[1]), ['ticket_click']);
+  assert.equal(events[0][2].link_url, 'https://lasalsadelbaile.com/MSC2027/');
+  assert.deepEqual(page.tracks().filter(args => args[0] === 'track').map(args => args[1]),
+    ['PageView', 'InitiateCheckout']);
+});
+
 test('reminder conversions send the known form source without contact details', () => {
   const page = mount({ complete: true });
   page.reminder('private@example.com');
