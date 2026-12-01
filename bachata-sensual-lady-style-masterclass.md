@@ -2,13 +2,13 @@
 
 # Bachata Sensual Lady Style *masterclass*
 
-Explore bachata sensual lady style with Alba at Milano Sensual Congress 2027. A solo masterclass on personal expression, musical accents and styling in motion.
+Alba’s 90-minute bachata sensual LadyStyle masterclass is for advanced dancers only. Explore solo styling and musical accents at Milano Sensual Congress 2027.
 
 Canonical: https://milanosensualcongress.com/bachata-sensual-lady-style-masterclass
 
 With Alba
 
-A single basic can look different each time the music changes. Join Alba for a solo masterclass in bachata sensual lady style, with space to explore how you want your dancing to look and feel.
+**For advanced dancers only.** A single basic can look different each time the music changes. Join Alba for a 90-minute solo masterclass in bachata sensual lady style, with space to explore how you want your dancing to look and feel.
 
 [Masterclass tickets](https://lasalsadelbaile.com/MSC2027)
 

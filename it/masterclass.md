@@ -26,7 +26,7 @@ Tre masterclass con tre coppie di artisti, una proposta Ladystyle con Alba e una
 
 BIGLIETTO 01
 
-#### 3 Masterclass
+#### 3 masterclass in coppia
 
 Gero y Migle Klau y Ros Pablo y Raquel
 
@@ -36,7 +36,7 @@ Tre coppie. Tre masterclass.
 
 BIGLIETTO 02
 
-#### Ladystyle
+#### 1,5 ore di LadyStyle
 
 Alba
 
@@ -46,7 +46,7 @@ Una masterclass dedicata al Ladystyle con Alba.
 
 BIGLIETTO 03
 
-#### Bachata Dominicana
+#### 1,5 ore di bachata dominicana
 
 Aitor Gomez
 
@@ -72,7 +72,7 @@ Le tre masterclass riuniscono Gero y Migle, Klau y Ros e Pablo y Raquel. Alba ti
 
 #### Gli orari sono già disponibili?
 
-Il congresso si svolge dal 19 al 21 novembre 2027 al Devero Hotel. La masterclass di bachata dominicana con Aitor Gomez dura 90 minuti ed è a numero chiuso. Giorni e orari delle lezioni saranno annunciati.
+Il congresso si svolge dal 19 al 21 novembre 2027 al Devero Hotel. La masterclass di LadyStyle con Alba e quella di bachata dominicana con Aitor Gomez durano 90 minuti ciascuna. I posti per la bachata dominicana sono limitati. I giorni e gli orari delle lezioni saranno annunciati.
 
 #### Quanto costano e serve il Full Pass?
 

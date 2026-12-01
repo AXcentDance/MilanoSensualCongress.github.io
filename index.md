@@ -168,7 +168,7 @@ Attend the right level for you.
 
 Partnerwork
 
-##### 3 Masterclasses
+##### 3 Partnerwork Masterclasses
 
 - Gero y Migle
 - Pablo y Raquel
@@ -180,7 +180,7 @@ Partnerwork
 
 Masterclass
 
-##### Ladystyle
+##### 1.5h LadyStyle
 
 - Alba
 
@@ -190,7 +190,7 @@ Masterclass
 
 Masterclass
 
-##### Dominican Bachata
+##### 1.5h Dominican Bachata
 
 - Aitor Gomez
 
@@ -198,9 +198,9 @@ Masterclass
 
 [Take your ticket.](https://lasalsadelbaile.com/MSC2027)
 
-### Two hotels. *One congress.*
+### Our Hotels
 
-Hotel bookings will open soon.
+**The congress takes place at Devero Hotel.** Hotel bookings will open soon.
 
 Choose a hotel
 
@@ -248,7 +248,7 @@ Two separate divisions: Amateur and Semi-pro.
 
 Before you arrive
 
-### YOUR
+### YOUR QUESTIONS.
 
 2027 updates and information from the 2026 edition.
 

@@ -26,7 +26,7 @@ Three masterclasses with three artist couples, a Ladystyle option with Alba, and
 
 TICKET OPTION 01
 
-#### 3 Masterclasses
+#### 3 Partnerwork Masterclasses
 
 Gero y Migle Klau y Ros Pablo y Raquel
 
@@ -36,7 +36,7 @@ Three couples. Three masterclasses.
 
 TICKET OPTION 02
 
-#### Ladystyle
+#### 1.5h LadyStyle
 
 Alba
 
@@ -46,7 +46,7 @@ A dedicated Ladystyle masterclass with Alba.
 
 TICKET OPTION 03
 
-#### Dominican Bachata
+#### 1.5h Dominican Bachata
 
 Aitor Gomez
 
@@ -72,7 +72,7 @@ The three masterclasses feature Gero y Migle, Klau y Ros and Pablo y Raquel. Alb
 
 #### Are the class times available?
 
-The congress takes place on 19–21 November 2027 at Devero Hotel. The Dominican bachata masterclass with Aitor Gomez lasts 90 minutes and has limited capacity. Class days and start times will be announced.
+The congress takes place on 19–21 November 2027 at Devero Hotel. The LadyStyle masterclass with Alba and the Dominican Bachata masterclass with Aitor Gomez each last 90 minutes. Places are limited for Dominican Bachata. Class days and start times will be announced.
 
 #### What are the prices, and is a Full Pass required?
 

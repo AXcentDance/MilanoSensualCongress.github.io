@@ -1,6 +1,6 @@
 # Milano Sensual Congress 2027 - Full Site Documentation
 # Generated from the public website; do not edit directly.
-# Total Pages: 87
+# Total Pages: 99
 
 Confirmed 2027 edition: November 19-21, 2027 at Devero Hotel, Cavenago di Brianza (MB), Italy.
 Confirmed 2027 headliners: Gero y Migle, Nacho y Silvia, David y Ines, Agustin y Alba, Miguel y Sunsire, Cristian y Gabriella, Klau y Ros, Pablo y Raquel, Luis y Andrea, Aitor y Sara. Supporting artists and the complete programme remain unannounced.
@@ -323,7 +323,7 @@ Masterclasses.
 
 Partnerwork
 
-3 Masterclasses
+3 Partnerwork-Masterclasses
 
 Gero y Migle
 Pablo y Raquel
@@ -336,7 +336,7 @@ Ticket kaufen.
 
 Masterclass
 
-Ladystyle
+1,5 Std. LadyStyle
 
 Alba
 
@@ -347,7 +347,7 @@ Ticket kaufen.
 
 Masterclass
 
-Dominikanische Bachata
+1,5 Std. dominikanische Bachata
 
 Aitor Gomez
 
@@ -356,9 +356,9 @@ Mehr zur Masterclass
 
 Ticket kaufen.
 
-Zwei Hotels.
-Ein Kongress.
-Hotelbuchungen sind bald möglich.
+Unsere Hotels
+Der Kongress findet im Devero Hotel statt.
+ Hotelbuchungen sind bald möglich.
 
 Hotel auswählen
 Haupthotel
@@ -751,7 +751,7 @@ las masterclasses.
 
 Trabajo en pareja
 
-3 masterclasses
+3 masterclasses en pareja
 
 Gero y Migle
 Pablo y Raquel
@@ -764,7 +764,7 @@ Compra tu entrada.
 
 Masterclass
 
-Ladystyle
+1,5 h de LadyStyle
 
 Alba
 
@@ -775,7 +775,7 @@ Compra tu entrada.
 
 Masterclass
 
-Bachata dominicana
+1,5 h de bachata dominicana
 
 Aitor Gomez
 
@@ -784,9 +784,9 @@ Descubre la masterclass
 
 Compra tu entrada.
 
-Dos hoteles.
-Un congreso.
-Las reservas de hotel abrirán pronto.
+Nuestros hoteles
+El congreso se celebra en el Devero Hotel.
+ Las reservas de hotel abrirán pronto.
 
 Elige un hotel
 Hotel principal
@@ -1179,7 +1179,7 @@ masterclasses.
 
 Travail en couple
 
-3 masterclasses
+3 masterclasses en couple
 
 Gero y Migle
 Pablo y Raquel
@@ -1192,7 +1192,7 @@ Prends ton billet.
 
 Masterclass
 
-Ladystyle
+1 h 30 de LadyStyle
 
 Alba
 
@@ -1203,7 +1203,7 @@ Prends ton billet.
 
 Masterclass
 
-Bachata dominicaine
+1 h 30 de bachata dominicaine
 
 Aitor Gomez
 
@@ -1212,9 +1212,9 @@ Découvre la masterclass
 
 Prends ton billet.
 
-Deux hôtels.
-Un congrès.
-Les réservations d’hôtel ouvriront bientôt.
+Nos hôtels
+Le congrès se déroule au Devero Hotel.
+ Les réservations d’hôtel ouvriront bientôt.
 
 Choisis un hôtel
 Hôtel principal
@@ -1607,7 +1607,7 @@ tickets.
 
 Partnerwork
 
-3 Masterclasses
+3 Partnerwork Masterclasses
 
 Gero y Migle
 Pablo y Raquel
@@ -1620,7 +1620,7 @@ Take your ticket.
 
 Masterclass
 
-Ladystyle
+1.5h LadyStyle
 
 Alba
 
@@ -1631,7 +1631,7 @@ Take your ticket.
 
 Masterclass
 
-Dominican Bachata
+1.5h Dominican Bachata
 
 Aitor Gomez
 
@@ -1640,9 +1640,9 @@ Explore the masterclass
 
 Take your ticket.
 
-Two hotels.
-One congress.
-Hotel bookings will open soon.
+Our Hotels
+The congress takes place at Devero Hotel.
+ Hotel bookings will open soon.
 
 Choose a hotel
 Main hotel
@@ -2036,7 +2036,7 @@ masterclass.
 
 In coppia
 
-3 Masterclass
+3 masterclass in coppia
 
 Gero y Migle
 Pablo y Raquel
@@ -2045,33 +2045,33 @@ Klau y Ros
 Scopri la masterclass
 ↗
 
-Prendi il tuo biglietto.
+Prendi il biglietto.
 
 Masterclass
 
-Ladystyle
+1,5 ore di LadyStyle
 
 Alba
 
 Scopri la masterclass
 ↗
 
-Prendi il tuo biglietto.
+Prendi il biglietto.
 
 Masterclass
 
-Bachata Dominicana
+1,5 ore di bachata dominicana
 
 Aitor Gomez
 
 Scopri la masterclass
 ↗
 
-Prendi il tuo biglietto.
+Prendi il biglietto.
 
-Due hotel.
-Un congresso.
-Le prenotazioni degli hotel apriranno a breve.
+I nostri hotel
+Il congresso si svolge al Devero Hotel.
+ Le prenotazioni degli hotel apriranno a breve.
 
 Scegli un hotel
 Hotel principale
@@ -3660,7 +3660,7 @@ A congress combines workshops, parties, social dancing, shows, artists and trave
 ---
 
 ## Page: Bachata Partnerwork Masterclasses with Gero y Migle and Guests | Milan 2027 (https://milanosensualcongress.com/bachata-partnerwork-masterclasses)
-Description: Dance partnerwork in three bachata masterclasses at Milano Sensual Congress 2027. Gero y Migle, Klau y Ros and Pablo y Raquel each teach one session.
+Description: Three bachata partnerwork masterclasses for advanced dancers only at Milano Sensual Congress 2027. Gero y Migle, Klau y Ros and Pablo y Raquel each teach one.
 
 Bachata Partnerwork Masterclasses with Gero y Migle and Guests | Milan 2027
 
@@ -3671,7 +3671,8 @@ With Gero y Migle, Klau y Ros and Pablo y Raquel
 Bachata partnerwork
 masterclasses
 
-What makes a change of direction feel clear to both dancers? Explore that question across three bachata partnerwork masterclasses. Gero y Migle, Klau y Ros and Pablo y Raquel each teach one session under the same ticket option.
+For advanced dancers only.
+ What makes a change of direction feel clear to both dancers? Explore that question across three bachata partnerwork masterclasses. Gero y Migle, Klau y Ros and Pablo y Raquel each teach one session under the same ticket option.
 
 Masterclass tickets
 ↗
@@ -3699,7 +3700,7 @@ All masterclasses
 ---
 
 ## Page: Bachata Sensual Lady Style Masterclass with Alba | Milan 2027 (https://milanosensualcongress.com/bachata-sensual-lady-style-masterclass)
-Description: Explore bachata sensual lady style with Alba at Milano Sensual Congress 2027. A solo masterclass on personal expression, musical accents and styling in motion.
+Description: Alba’s 90-minute bachata sensual LadyStyle masterclass is for advanced dancers only. Explore solo styling and musical accents at Milano Sensual Congress 2027.
 
 Bachata Sensual Lady Style Masterclass with Alba | Milan 2027
 
@@ -3710,7 +3711,10 @@ With Alba
 Bachata Sensual Lady Style
 masterclass
 
-A single basic can look different each time the music changes. Join Alba for a solo masterclass in bachata sensual lady style, with space to explore how you want your dancing to look and feel.
+For advanced dancers only.
+ A single basic can look different each time the music changes. Join Alba for a
+90-minute
+ solo masterclass in bachata sensual lady style, with space to explore how you want your dancing to look and feel.
 
 Masterclass tickets
 ↗
@@ -3761,8 +3765,199 @@ Terms and conditions
 
 ---
 
+## Page: Bachata-Partnerwork mit Gero y Migle und zwei weiteren Paaren · Mailand 2027 (https://milanosensualcongress.com/de/bachata-partnerwork-masterclasses)
+Description: Drei Bachata-Masterclasses für Fortgeschrittene beim Milano Sensual Congress 2027. Gero y Migle, Klau y Ros und Pablo y Raquel unterrichten je eine Stundeinheit.
+
+Bachata-Partnerwork mit Gero y Migle und zwei weiteren Paaren · Mailand 2027
+
+Zum Inhalt springen
+
+Mit Gero y Migle, Klau y Ros und Pablo y Raquel
+
+Bachata-Partnerwork
+Masterclasses
+
+Nur für Fortgeschrittene.
+ Wie wird ein Richtungswechsel für beide Tanzenden klar? Das erkundest du in drei Bachata-Masterclasses für Paare. Gero y Migle, Klau y Ros und Pablo y Raquel unterrichten je eine Einheit. Ein Ticket gilt für alle drei.
+
+Masterclass-Tickets
+↗
+
+19.–21. November 2027 · Devero Hotel · Cavenago di Brianza
+
+Gero y Migle
+
+Drei Tanzpaare, drei Kurse
+
+Gero y Migle
+Die Gründer von Esencia zeigen ihren eigenen Ansatz für das Tanzen zu zweit. Achte auf die musikalischen Akzente und darauf, wie die beiden aufeinander reagieren.
+
+Klau y Ros
+Klau y Ros sind für Endless Bachata bekannt und zeigen eine weitere Sicht auf die Verbindung im Paar. Beobachte, wie eine Bewegung von einem Partner zum anderen weiterfließt.
+
+Pablo y Raquel
+Das dritte Paar sind Pablo y Raquel. In ihrem Kurs kannst du eine Bewegung aus deiner Rolle heraus spüren und mit deinen Erfahrungen aus den anderen beiden Kursen vergleichen.
+
+Alle Masterclasses
+↗
+
+Ⅱ Animationen
+
+---
+
+## Page: Bachata Sensual LadyStyle mit Alba · Mailand 2027 (https://milanosensualcongress.com/de/bachata-sensual-ladystyle-masterclass)
+Description: Albas 90-minütige LadyStyle-Masterclass für Bachata Sensual ist nur für Fortgeschrittene. Erkunde Solo-Styling und musikalische Akzente beim Milano Sensual Congress 2027.
+
+Bachata Sensual LadyStyle mit Alba · Mailand 2027
+
+Zum Inhalt springen
+
+Mit Alba
+
+Bachata Sensual LadyStyle
+Masterclass
+
+Nur für Fortgeschrittene.
+ Derselbe Grundschritt kann bei jedem Musikwechsel anders aussehen. Tanze mit Alba in einer
+90-minütigen
+ Solo-Masterclass für Bachata Sensual LadyStyle und erkunde, wie sich dein Tanz anfühlen und aussehen soll.
+
+Masterclass-Tickets
+↗
+
+19.–21. November 2027 · Devero Hotel · Cavenago di Brianza
+
+Alba
+
+Einblick in den Kurs
+
+Styling aus dem Schritt heraus
+Sieh die Arme als Fortsetzung einer Bewegung, die in den Füßen beginnt und durch den Oberkörper wandert. Diese Verbindung gibt einer Geste einen klaren Anfang und ein klares Ende.
+
+Musikalische Akzente wählen
+Eine Stimme, eine Gitarrenphrase oder eine Pause können verschiedene Akzente nahelegen. Beim LadyStyle kannst du mit diesen Details spielen und dabei den Grundschritt im Takt halten.
+
+Alle Masterclasses
+↗
+
+Ⅱ Animationen
+
+---
+
+## Page: Masterclass für dominikanische Bachata mit Aitor Gomez · Mailand 2027 (https://milanosensualcongress.com/de/dominikanische-bachata-masterclass)
+Description: Aitor Gomez zeigt Grundschritte und Bodenverbindung. Seine 90-minütige Masterclass für dominikanische Bachata beim Milano Sensual Congress 2027 ist nur für Fortgeschrittene.
+
+Masterclass für dominikanische Bachata mit Aitor Gomez · Mailand 2027
+
+Zum Inhalt springen
+
+Mit Aitor Gomez
+
+Dominikanische Bachata
+Masterclass
+
+Nur für Fortgeschrittene.
+ Entdecke mit Aitor Gomez die Grundlagen der dominikanischen Bachata in dieser
+90-minütigen
+ Masterclass.
+
+Du zerlegst die Grundschritte und untersuchst, wie Knie, Hüften und Oberkörper zusammenspielen. Bei jeder Gewichtsverlagerung übst du, diese Bewegungen über die Füße mit dem Boden zu verbinden. Die Platzzahl ist begrenzt.
+
+Masterclass-Tickets
+↗
+
+19.–21. November 2027 · Devero Hotel · Cavenago di Brianza
+
+Aitor Gomez
+
+Das übst du im Kurs
+
+Aitors Demo ansehen (MP4)
+
+Aitor Gomez bei seiner Solo-Demo auf dem Milano Sensual Congress 2026.
+
+Körperbewegung
+Folge der Bewegung von den Füßen nach oben. Achte darauf, wie bei einer Gewichtsverlagerung Knie, Hüften und Oberkörper zusammenarbeiten.
+
+Ein Grundschritt mit Bodenkontakt
+Gib jedem Schritt Zeit, am Boden anzukommen. Spüre den Unterschied zwischen dem Aufsetzen des Fußes und der Gewichtsübernahme vor dem nächsten Schlag.
+
+Traditionelle Schritte, moderne Varianten
+Beginne mit einem traditionellen dominikanischen Schritt und verändere seinen Akzent oder seine Größe. Halte den Rhythmus erkennbar, während du der Bewegung deinen eigenen Ausdruck gibst.
+
+Alle Masterclasses
+↗
+
+Ⅱ Animationen
+
+---
+
+## Page: Bachata-Masterclasses 2027 · Milano Sensual Congress (https://milanosensualcongress.com/de/masterclass)
+Description: Drei Masterclasses mit Gero y Migle, Klau y Ros und Pablo y Raquel, LadyStyle mit Alba und dominikanische Bachata mit Aitor Gomez. Entdecke das Programm für 2027.
+
+Bachata-Masterclasses 2027 · Milano Sensual Congress
+
+Zum Inhalt springen
+
+MILANO SENSUAL CONGRESS / 2027
+MASTER
+CLASSES.
+Drei Möglichkeiten für deine nächste Inspiration.
+Finde deine Masterclass
+↘
+19.–21. November 2027 · Devero Hotel · 4 Sterne Superior
+
+GERO Y MIGLE / MASTERCLASS 2027
+2027
+MAILAND
+MASTERCLASS
+
+DIE MASTERCLASSES 2027
+Wähle deine
+Masterclass.
+Drei Masterclasses mit drei Tanzpaaren, LadyStyle mit Alba und dominikanische Bachata mit Aitor Gomez. Für jede der drei Optionen gibt es ein eigenes Ticket. Details zur Buchung folgen.
+TICKETOPTION 01
+3 Partnerwork-Masterclasses
+Gero y Migle
+Klau y Ros
+Pablo y Raquel
+Drei Tanzpaare. Drei Masterclasses.
+Bachata-Masterclasses für Paare
+↗
+TICKETOPTION 02
+1,5 Std. LadyStyle
+Alba
+Eine eigene LadyStyle-Masterclass mit Alba.
+Masterclass für Bachata Sensual LadyStyle
+↗
+TICKETOPTION 03
+1,5 Std. dominikanische Bachata
+Aitor Gomez
+Eine Masterclass für dominikanische Bachata mit Aitor Gomez.
+Masterclass für dominikanische Bachata
+↗
+
+TICKETS FÜR 2027
+Dein nächster Schritt.
+Die drei Optionen stehen fest. Preise, Uhrzeiten, Verfügbarkeit und nötige Pässe werden noch bekannt gegeben. Bei Fragen zu den Masterclasses kannst du dich an das Kongressteam wenden.
+Kontaktiere uns
+Programm ansehen
+
+DEINE FRAGEN
+Gut zu wissen.
+Wer unterrichtet die Masterclasses 2027?
+Gero y Migle, Klau y Ros und Pablo y Raquel unterrichten jeweils eine der drei Partnerwork-Masterclasses. Alba unterrichtet LadyStyle und Aitor Gomez dominikanische Bachata.
+Stehen die Kurszeiten schon fest?
+Der Kongress findet vom 19. bis 21. November 2027 im Devero Hotel statt. LadyStyle mit Alba und dominikanische Bachata mit Aitor Gomez dauern jeweils 90 Minuten. Für dominikanische Bachata sind die Plätze begrenzt. Kurstage und Anfangszeiten werden noch bekannt gegeben.
+Was kosten die Kurse und brauche ich einen Full Pass?
+Preise, Verfügbarkeit, erforderliche Pässe und Buchungsdetails für 2027 werden noch bekannt gegeben. Die Ticketbedingungen von 2026 gelten nicht automatisch für 2027.
+
+Ⅱ Animationen
+
+---
+
 ## Page: Dominican Bachata Masterclass with Aitor Gomez | Milan 2027 (https://milanosensualcongress.com/dominican-bachata-masterclass)
-Description: Join Aitor Gomez for a 90-minute Dominican bachata masterclass at Milano Sensual Congress 2027. Explore grounded movement and traditional footwork in a small group.
+Description: Study basic steps and grounded movement with Aitor Gomez. His 90-minute Dominican bachata masterclass at Milano Sensual Congress 2027 is for advanced dancers only.
 
 Dominican Bachata Masterclass with Aitor Gomez | Milan 2027
 
@@ -3773,9 +3968,12 @@ With Aitor Gomez
 Dominican Bachata
 masterclass
 
-How does a simple step change when you let your weight settle into the floor? In this
+For advanced dancers only.
+ Explore the foundations of Dominican bachata in this
 90-minute
-, limited-capacity class, Aitor Gomez takes traditional Dominican bachata steps as the starting point for a modern approach.
+ class with Aitor Gomez.
+
+You will break down the basic steps and study how your knees, hips and torso move together. With each weight shift, you will practise connecting those movements to the floor through your feet. Places are limited.
 
 Masterclass tickets
 ↗
@@ -3784,7 +3982,11 @@ Masterclass tickets
 
 Aitor Gomez
 
-What you’ll practise
+What you will practise
+
+Watch Aitor’s demo (MP4)
+
+Aitor Gomez’s solo demo at Milano Sensual Congress 2026.
 
 Body movement
 Follow the movement up from your feet. Notice how a change of weight lets your knees, hips and torso move together.
@@ -3799,6 +4001,197 @@ All masterclasses
 ↗
 
 Ⅱ Motion
+
+---
+
+## Page: Masterclass de bachata dominicana con Aitor Gomez · Milán 2027 (https://milanosensualcongress.com/es/masterclass-bachata-dominicana)
+Description: Estudia los pasos básicos y la conexión con el suelo con Aitor Gomez. Su masterclass de bachata dominicana de 90 minutos en el Milano Sensual Congress 2027 es solo para nivel avanzado.
+
+Masterclass de bachata dominicana con Aitor Gomez · Milán 2027
+
+Saltar al contenido
+
+Con Aitor Gomez
+
+Masterclass de
+bachata dominicana
+
+Solo para bailarines de nivel avanzado.
+ Explora los fundamentos de la bachata dominicana en esta clase de
+90 minutos
+ con Aitor Gomez.
+
+Desglosarás los pasos básicos y estudiarás cómo se coordinan las rodillas, las caderas y el torso. Con cada cambio de peso practicarás cómo conectar esos movimientos con el suelo a través de los pies. Las plazas son limitadas.
+
+Entradas para las masterclasses
+↗
+
+19–21 de noviembre de 2027 · Devero Hotel · Cavenago di Brianza
+
+Aitor Gomez
+
+Lo que practicarás
+
+Ver la demo de Aitor (MP4)
+
+Demostración en solitario de Aitor Gomez en el Milano Sensual Congress 2026.
+
+Movimiento corporal
+Sigue el movimiento desde los pies hacia arriba. Observa cómo un cambio de peso permite que se muevan juntos las rodillas, las caderas y el torso.
+
+Un paso básico con apoyo
+Dale tiempo a cada paso para que se apoye en el suelo. Siente la diferencia entre colocar el pie y llevar el peso sobre él antes del siguiente pulso.
+
+Pasos tradicionales, variaciones modernas
+Empieza con un paso dominicano tradicional y cambia su acento o su amplitud. Mantén un ritmo reconocible mientras haces tuyo el movimiento.
+
+Todas las masterclasses
+↗
+
+Ⅱ Animaciones
+
+---
+
+## Page: Masterclass de LadyStyle en bachata sensual con Alba · Milán 2027 (https://milanosensualcongress.com/es/masterclass-bachata-sensual-ladystyle)
+Description: La masterclass de LadyStyle con Alba dura 90 minutos y es solo para bailarines de nivel avanzado. Explora el estilo y los acentos musicales en el Milano Sensual Congress 2027.
+
+Masterclass de LadyStyle en bachata sensual con Alba · Milán 2027
+
+Saltar al contenido
+
+Con Alba
+
+Masterclass de
+LadyStyle en bachata sensual
+
+Solo para bailarines de nivel avanzado.
+ Un mismo paso básico puede verse diferente cada vez que cambia la música. Baila con Alba en una masterclass de
+90 minutos
+ de LadyStyle en solo y explora cómo quieres que se vea y se sienta tu baile.
+
+Entradas para las masterclasses
+↗
+
+19–21 de noviembre de 2027 · Devero Hotel · Cavenago di Brianza
+
+Alba
+
+En la masterclass
+
+El estilo nace del paso
+Piensa en los brazos como la continuación de un movimiento que nace en los pies y recorre el torso. Esa conexión da a cada gesto un comienzo y un final claros.
+
+Elige tu acento musical
+Una voz, una frase de guitarra o una pausa pueden sugerir acentos distintos. El LadyStyle te permite jugar con esos detalles sin perder el ritmo del paso básico.
+
+Todas las masterclasses
+↗
+
+Ⅱ Animaciones
+
+---
+
+## Page: Masterclasses de bachata 2027 · Milano Sensual Congress (https://milanosensualcongress.com/es/masterclass)
+Description: Tres masterclasses con Gero y Migle, Klau y Ros y Pablo y Raquel, LadyStyle con Alba y bachata dominicana con Aitor Gomez. Descubre las opciones de 2027.
+
+Masterclasses de bachata 2027 · Milano Sensual Congress
+
+Saltar al contenido
+
+MILANO SENSUAL CONGRESS / 2027
+MASTER
+CLASSES.
+Tres opciones para encontrar tu próxima inspiración.
+Encuentra tu masterclass
+↘
+19–21 de noviembre de 2027 · Devero Hotel · 4 estrellas superior
+
+GERO Y MIGLE / MASTERCLASS 2027
+2027
+MILÁN
+MASTERCLASS
+
+LAS MASTERCLASSES DE 2027
+Elige tu
+masterclass.
+Tres masterclasses con tres parejas de artistas, LadyStyle con Alba y bachata dominicana con Aitor Gomez. Cada opción tiene su propia entrada. Los detalles de la reserva se anunciarán más adelante.
+OPCIÓN 01
+3 masterclasses en pareja
+Gero y Migle
+Klau y Ros
+Pablo y Raquel
+Tres parejas. Tres masterclasses.
+Masterclasses de bachata en pareja
+↗
+OPCIÓN 02
+1,5 h de LadyStyle
+Alba
+Una masterclass dedicada al LadyStyle con Alba.
+Masterclass de LadyStyle en bachata sensual
+↗
+OPCIÓN 03
+1,5 h de bachata dominicana
+Aitor Gomez
+Una masterclass de bachata dominicana con Aitor Gomez.
+Masterclass de bachata dominicana
+↗
+
+ENTRADAS DE 2027
+Tu próximo paso.
+Las tres opciones están confirmadas. Los precios, horarios, plazas y requisitos de pase se anunciarán más adelante. Si tienes preguntas sobre las masterclasses, ponte en contacto con el equipo del congreso.
+Contacta con nosotros
+Explora el programa
+
+TUS PREGUNTAS
+Lo que conviene saber.
+¿Quién imparte las masterclasses de 2027?
+Gero y Migle, Klau y Ros y Pablo y Raquel imparten las tres masterclasses en pareja. Alba imparte la de LadyStyle y Aitor Gomez la de bachata dominicana.
+¿Ya se conocen los horarios de las clases?
+El congreso se celebra del 19 al 21 de noviembre de 2027 en el Devero Hotel. La masterclass de LadyStyle con Alba y la de bachata dominicana con Aitor Gomez duran 90 minutos cada una. Las plazas de bachata dominicana son limitadas. Los días y horarios se anunciarán más adelante.
+¿Cuáles son los precios y hace falta un Full Pass?
+Los precios, la disponibilidad, los requisitos de pase y los detalles de reserva de 2027 se anunciarán más adelante. Las condiciones de las entradas de 2026 no se aplican automáticamente a 2027.
+
+Ⅱ Animaciones
+
+---
+
+## Page: Masterclasses de bachata en pareja con Gero y Migle y más artistas · Milán 2027 (https://milanosensualcongress.com/es/masterclasses-bachata-en-pareja)
+Description: Tres masterclasses de bachata en pareja solo para bailarines de nivel avanzado en el Milano Sensual Congress 2027. Gero y Migle, Klau y Ros y Pablo y Raquel imparten una cada uno.
+
+Masterclasses de bachata en pareja con Gero y Migle y más artistas · Milán 2027
+
+Saltar al contenido
+
+Con Gero y Migle, Klau y Ros y Pablo y Raquel
+
+Masterclasses de
+bachata en pareja
+
+Solo para bailarines de nivel avanzado.
+ ¿Cómo se consigue que ambos bailarines perciban con claridad un cambio de dirección? Lo explorarás en tres masterclasses de bachata en pareja. Gero y Migle, Klau y Ros y Pablo y Raquel impartirán una clase cada uno con una sola entrada para las tres.
+
+Entradas para las masterclasses
+↗
+
+19–21 de noviembre de 2027 · Devero Hotel · Cavenago di Brianza
+
+Gero y Migle
+
+Tres parejas, tres clases
+
+Gero y Migle
+Los creadores de Esencia comparten su manera de bailar en pareja. Escucha los acentos musicales y observa cómo responde cada bailarín a los movimientos del otro.
+
+Klau y Ros
+Klau y Ros, conocidos por Endless Bachata, te ofrecen otra perspectiva sobre la conexión. Observa cómo un movimiento pasa de un bailarín al otro.
+
+Pablo y Raquel
+Pablo y Raquel son la tercera pareja docente. En su clase podrás sentir un movimiento desde tu propio rol y compararlo con lo que hayas experimentado en las otras dos clases.
+
+Todas las masterclasses
+↗
+
+Ⅱ Animaciones
 
 ---
 
@@ -3868,6 +4261,197 @@ Which airport does the 2027 congress shuttle leave from?
 We offer a shuttle from Milan Malpensa Airport (MXP) to the hotel.
 
 Ⅱ Motion
+
+---
+
+## Page: Masterclass de bachata dominicaine avec Aitor Gomez · Milan 2027 (https://milanosensualcongress.com/fr/masterclass-bachata-dominicaine)
+Description: Étudie les pas de base et les appuis avec Aitor Gomez. Sa masterclass de bachata dominicaine de 90 minutes au Milano Sensual Congress 2027 est réservée aux danseurs de niveau avancé.
+
+Masterclass de bachata dominicaine avec Aitor Gomez · Milan 2027
+
+Aller au contenu
+
+Avec Aitor Gomez
+
+Masterclass de
+bachata dominicaine
+
+Réservé aux danseurs de niveau avancé.
+ Découvre les fondements de la bachata dominicaine pendant ce cours de
+90 minutes
+ avec Aitor Gomez.
+
+Tu décomposeras les pas de base et étudieras comment les genoux, les hanches et le buste bougent ensemble. À chaque transfert de poids, tu apprendras à relier ces mouvements au sol par tes appuis. Les places sont limitées.
+
+Billets pour les masterclasses
+↗
+
+Du 19 au 21 novembre 2027 · Devero Hotel · Cavenago di Brianza
+
+Aitor Gomez
+
+Ce que tu vas pratiquer
+
+Voir la démo d’Aitor (MP4)
+
+Démonstration en solo d’Aitor Gomez au Milano Sensual Congress 2026.
+
+Mouvement du corps
+Suis le mouvement depuis les pieds. Observe comment un transfert de poids permet aux genoux, aux hanches et au buste de bouger ensemble.
+
+Un pas de base bien ancré
+Laisse à chaque pas le temps de se poser. Sens la différence entre poser le pied et y transférer ton poids avant le temps suivant.
+
+Pas traditionnels, variations modernes
+Pars d’un pas dominicain traditionnel, puis change son accent ou son amplitude. Garde un rythme reconnaissable tout en t’appropriant le mouvement.
+
+Toutes les masterclasses
+↗
+
+Ⅱ Animations
+
+---
+
+## Page: Masterclass de LadyStyle en bachata sensual avec Alba · Milan 2027 (https://milanosensualcongress.com/fr/masterclass-bachata-sensual-ladystyle)
+Description: La masterclass de LadyStyle de 90 minutes avec Alba est réservée aux danseurs de niveau avancé. Travaille le style en solo et les accents musicaux au Milano Sensual Congress 2027.
+
+Masterclass de LadyStyle en bachata sensual avec Alba · Milan 2027
+
+Aller au contenu
+
+Avec Alba
+
+Masterclass de
+LadyStyle en bachata sensual
+
+Réservé aux danseurs de niveau avancé.
+ Un même pas de base peut prendre une autre allure chaque fois que la musique change. Retrouve Alba pour
+90 minutes
+ de LadyStyle en solo et explore ta manière de bouger et de ressentir la danse.
+
+Billets pour les masterclasses
+↗
+
+Du 19 au 21 novembre 2027 · Devero Hotel · Cavenago di Brianza
+
+Alba
+
+Au programme
+
+Le style part du pas
+Pense aux bras comme au prolongement d’un mouvement qui part des pieds et traverse le buste. Cette connexion donne à chaque geste un début et une fin précis.
+
+Choisis un accent musical
+Une voix, une phrase de guitare ou un silence peuvent suggérer des accents différents. Le LadyStyle te permet de jouer avec ces détails tout en gardant ton pas de base en rythme.
+
+Toutes les masterclasses
+↗
+
+Ⅱ Animations
+
+---
+
+## Page: Masterclasses de bachata à Milan en 2027 · Milano Sensual Congress (https://milanosensualcongress.com/fr/masterclass)
+Description: Trois masterclasses avec Gero y Migle, Klau y Ros et Pablo y Raquel, du LadyStyle avec Alba et de la bachata dominicaine avec Aitor Gomez. Découvre les cours de 2027.
+
+Masterclasses de bachata à Milan en 2027 · Milano Sensual Congress
+
+Aller au contenu
+
+MILANO SENSUAL CONGRESS / 2027
+MASTER
+CLASSES.
+Trois formules pour trouver ta prochaine inspiration.
+Trouve ta masterclass
+↘
+Du 19 au 21 novembre 2027 · Devero Hotel · 4 étoiles supérieur
+
+GERO Y MIGLE / MASTERCLASS 2027
+2027
+MILAN
+MASTERCLASS
+
+LES MASTERCLASSES 2027
+Choisis ta
+masterclass.
+Trois masterclasses avec trois couples de danseurs, du LadyStyle avec Alba et de la bachata dominicaine avec Aitor Gomez. Chaque formule a son propre billet. Les modalités de réservation seront annoncées prochainement.
+FORMULE 01
+3 masterclasses en couple
+Gero y Migle
+Klau y Ros
+Pablo y Raquel
+Trois couples. Trois masterclasses.
+Masterclasses de bachata en couple
+↗
+FORMULE 02
+1 h 30 de LadyStyle
+Alba
+Une masterclass consacrée au LadyStyle avec Alba.
+Masterclass de LadyStyle en bachata sensual
+↗
+FORMULE 03
+1 h 30 de bachata dominicaine
+Aitor Gomez
+Une masterclass de bachata dominicaine avec Aitor Gomez.
+Masterclass de bachata dominicaine
+↗
+
+BILLETS 2027
+Ta prochaine étape.
+Les trois formules sont confirmées. Les tarifs, horaires, places disponibles et conditions de pass seront annoncés ultérieurement. Pour toute question sur les masterclasses, contacte l’équipe du congrès.
+Contacte-nous
+Découvre le programme
+
+TES QUESTIONS
+Bon à savoir.
+Qui donne les masterclasses en 2027 ?
+Gero y Migle, Klau y Ros et Pablo y Raquel donnent les trois masterclasses en couple. Alba enseigne le LadyStyle et Aitor Gomez la bachata dominicaine.
+Les horaires des cours sont-ils disponibles ?
+Le congrès se déroule du 19 au 21 novembre 2027 au Devero Hotel. Le cours de LadyStyle avec Alba et celui de bachata dominicaine avec Aitor Gomez durent chacun 90 minutes. Les places sont limitées pour la bachata dominicaine. Les jours et horaires des cours seront annoncés ultérieurement.
+Quels sont les tarifs et faut-il un Full Pass ?
+Les tarifs, les disponibilités, les conditions de pass et les modalités de réservation pour 2027 seront annoncés ultérieurement. Les conditions de billetterie de 2026 ne s’appliquent pas automatiquement à 2027.
+
+Ⅱ Animations
+
+---
+
+## Page: Bachata en couple avec Gero y Migle et deux autres couples · Milan 2027 (https://milanosensualcongress.com/fr/masterclasses-bachata-en-couple)
+Description: Trois masterclasses de bachata en couple pour les danseurs de niveau avancé au Milano Sensual Congress 2027. Gero y Migle, Klau y Ros et Pablo y Raquel en donnent une chacun.
+
+Bachata en couple avec Gero y Migle et deux autres couples · Milan 2027
+
+Aller au contenu
+
+Avec Gero y Migle, Klau y Ros et Pablo y Raquel
+
+Masterclasses de
+bachata en couple
+
+Réservé aux danseurs de niveau avancé.
+ Comment rendre un changement de direction clair pour les deux partenaires ? Tu exploreras cette question dans trois masterclasses de bachata en couple. Gero y Migle, Klau y Ros et Pablo y Raquel donnent chacun un cours, tous les trois accessibles avec le même billet.
+
+Billets pour les masterclasses
+↗
+
+Du 19 au 21 novembre 2027 · Devero Hotel · Cavenago di Brianza
+
+Gero y Migle
+
+Trois couples, trois cours
+
+Gero y Migle
+Les créateurs d’Esencia partagent leur approche de la danse en couple. Écoute les accents musicaux et observe comment les partenaires se répondent.
+
+Klau y Ros
+Klau y Ros, connus pour Endless Bachata, proposent une autre façon d’aborder la connexion. Observe comment un mouvement passe d’un partenaire à l’autre.
+
+Pablo y Raquel
+Pablo y Raquel forment le troisième couple. Leur cours te permettra de ressentir un mouvement dans ton propre rôle et de le comparer à ton expérience des deux autres cours.
+
+Toutes les masterclasses
+↗
+
+Ⅱ Animations
 
 ---
 
@@ -3964,7 +4548,7 @@ Choose your
 masterclass.
 Three masterclasses with three artist couples, a Ladystyle option with Alba, and Dominican Bachata with Aitor Gomez. Each option has its own ticket; booking details will follow.
 TICKET OPTION 01
-3 Masterclasses
+3 Partnerwork Masterclasses
 Gero y Migle
 Klau y Ros
 Pablo y Raquel
@@ -3972,13 +4556,13 @@ Three couples. Three masterclasses.
 Bachata partnerwork masterclasses
 ↗
 TICKET OPTION 02
-Ladystyle
+1.5h LadyStyle
 Alba
 A dedicated Ladystyle masterclass with Alba.
 Bachata Sensual Lady Style masterclass
 ↗
 TICKET OPTION 03
-Dominican Bachata
+1.5h Dominican Bachata
 Aitor Gomez
 A Dominican Bachata masterclass with Aitor Gomez.
 Dominican Bachata masterclass
@@ -3995,7 +4579,7 @@ Good to know.
 Who teaches the 2027 masterclasses?
 The three masterclasses feature Gero y Migle, Klau y Ros and Pablo y Raquel. Alba teaches the Ladystyle masterclass; Aitor Gomez teaches the Dominican Bachata masterclass.
 Are the class times available?
-The congress takes place on 19–21 November 2027 at Devero Hotel. The Dominican bachata masterclass with Aitor Gomez lasts 90 minutes and has limited capacity. Class days and start times will be announced.
+The congress takes place on 19–21 November 2027 at Devero Hotel. The LadyStyle masterclass with Alba and the Dominican Bachata masterclass with Aitor Gomez each last 90 minutes. Places are limited for Dominican Bachata. Class days and start times will be announced.
 What are the prices, and is a Full Pass required?
 2027 prices, availability, pass requirements and booking details will be announced. The 2026 ticket terms do not automatically apply to 2027.
 
@@ -7141,7 +7725,7 @@ Requisiti dei pass
 ---
 
 ## Page: Masterclass di bachata dominicana con Aitor Gomez | Milano 2027 (https://milanosensualcongress.com/it/masterclass-bachata-dominicana)
-Description: Una masterclass di bachata dominicana di 90 minuti con Aitor Gomez al Milano Sensual Congress 2027. Movimento del corpo, appoggi e passi tradizionali a numero chiuso.
+Description: Studia i passi base e il rapporto con il suolo insieme ad Aitor Gomez. La sua masterclass di bachata dominicana di 90 minuti al Milano Sensual Congress 2027 è solo per ballerini di livello avanzato.
 
 Masterclass di bachata dominicana con Aitor Gomez | Milano 2027
 
@@ -7152,9 +7736,12 @@ Con Aitor Gomez
 Masterclass di
 Bachata dominicana
 
-Come cambia un passo quando lasci che il peso arrivi fino a terra? In questa masterclass di
+Solo per ballerini di livello avanzato.
+ Esplora le basi della bachata dominicana in questa masterclass di
 90 minuti
- a numero chiuso, Aitor Gomez parte dai passi della bachata dominicana e li rilegge in chiave moderna.
+ con Aitor Gomez.
+
+Scomporrai i passi base e studierai come si muovono insieme ginocchia, bacino e busto. A ogni trasferimento di peso imparerai a collegare questi movimenti al suolo attraverso i piedi. I posti sono limitati.
 
 Biglietti masterclass
 ↗
@@ -7164,6 +7751,10 @@ Biglietti masterclass
 Aitor Gomez
 
 Su cosa lavorerai
+
+Guarda la demo di Aitor (MP4)
+
+Demo solista di Aitor Gomez al Milano Sensual Congress 2026.
 
 Movimento del corpo
 Segui il movimento a partire dai piedi. Osserva come il cambio di peso mette in relazione ginocchia, bacino e busto.
@@ -7182,7 +7773,7 @@ Tutte le masterclass
 ---
 
 ## Page: Masterclass di bachata in coppia con Gero y Migle e ospiti | Milano 2027 (https://milanosensualcongress.com/it/masterclass-bachata-partnerwork)
-Description: Tre masterclass di bachata partnerwork al Milano Sensual Congress 2027. Gero y Migle, Klau y Ros e Pablo y Raquel terranno una lezione per coppia.
+Description: Tre masterclass di bachata in coppia solo per ballerini di livello avanzato al Milano Sensual Congress 2027. Gero y Migle, Klau y Ros e Pablo y Raquel terranno una lezione ciascuno.
 
 Masterclass di bachata in coppia con Gero y Migle e ospiti | Milano 2027
 
@@ -7193,7 +7784,8 @@ Con Gero y Migle, Klau y Ros e Pablo y Raquel
 Masterclass di
 Bachata in coppia
 
-Che cosa rende un cambio di direzione chiaro per entrambi i ballerini? Esplora questa domanda in tre masterclass di bachata partnerwork. Gero y Migle, Klau y Ros e Pablo y Raquel terranno una lezione ciascuno, con un’unica formula di biglietto.
+Solo per ballerini di livello avanzato.
+ Che cosa rende un cambio di direzione chiaro per entrambi i ballerini? Esplora questa domanda in tre masterclass di bachata partnerwork. Gero y Migle, Klau y Ros e Pablo y Raquel terranno una lezione ciascuno, con un’unica formula di biglietto.
 
 Biglietti masterclass
 ↗
@@ -7221,7 +7813,7 @@ Tutte le masterclass
 ---
 
 ## Page: Masterclass di Bachata Sensual Lady Style con Alba | Milano 2027 (https://milanosensualcongress.com/it/masterclass-bachata-sensual-lady-style)
-Description: Scopri la masterclass di Bachata Sensual Lady Style con Alba al Milano Sensual Congress 2027. Un lavoro in solo su stile personale, movimento e accenti musicali.
+Description: La masterclass di LadyStyle con Alba dura 90 minuti ed è riservata ai ballerini di livello avanzato. Esplora lo stile in solo e gli accenti musicali al Milano Sensual Congress 2027.
 
 Masterclass di Bachata Sensual Lady Style con Alba | Milano 2027
 
@@ -7232,7 +7824,10 @@ Con Alba
 Masterclass di
 Bachata Sensual Lady Style
 
-Lo stesso passo base può cambiare ogni volta che cambia la musica. In questa masterclass di Bachata Sensual Lady Style con Alba ballerai in solo, per esplorare il tuo modo di muoverti e di interpretare un brano.
+Solo per ballerini di livello avanzato.
+ Lo stesso passo base può cambiare ogni volta che cambia la musica. In questa masterclass di LadyStyle di
+90 minuti
+ con Alba ballerai in solo ed esplorerai il tuo modo di muoverti e di interpretare un brano.
 
 Biglietti masterclass
 ↗
@@ -7281,7 +7876,7 @@ Scegli la tua
 masterclass.
 Tre masterclass con tre coppie di artisti, una proposta Ladystyle con Alba e una di Bachata Dominicana con Aitor Gomez. Ogni proposta ha il proprio biglietto; i dettagli di prenotazione sono in arrivo.
 BIGLIETTO 01
-3 Masterclass
+3 masterclass in coppia
 Gero y Migle
 Klau y Ros
 Pablo y Raquel
@@ -7289,13 +7884,13 @@ Tre coppie. Tre masterclass.
 Masterclass di bachata in coppia
 ↗
 BIGLIETTO 02
-Ladystyle
+1,5 ore di LadyStyle
 Alba
 Una masterclass dedicata al Ladystyle con Alba.
 Masterclass di Bachata Sensual Lady Style
 ↗
 BIGLIETTO 03
-Bachata Dominicana
+1,5 ore di bachata dominicana
 Aitor Gomez
 Una masterclass di Bachata Dominicana con Aitor Gomez.
 Masterclass di bachata dominicana
@@ -7312,7 +7907,7 @@ Da sapere.
 Quali artisti tengono le masterclass 2027?
 Le tre masterclass riuniscono Gero y Migle, Klau y Ros e Pablo y Raquel. Alba tiene la masterclass Ladystyle; Aitor Gomez quella di Bachata Dominicana.
 Gli orari sono già disponibili?
-Il congresso si svolge dal 19 al 21 novembre 2027 al Devero Hotel. La masterclass di bachata dominicana con Aitor Gomez dura 90 minuti ed è a numero chiuso. Giorni e orari delle lezioni saranno annunciati.
+Il congresso si svolge dal 19 al 21 novembre 2027 al Devero Hotel. La masterclass di LadyStyle con Alba e quella di bachata dominicana con Aitor Gomez durano 90 minuti ciascuna. I posti per la bachata dominicana sono limitati. I giorni e gli orari delle lezioni saranno annunciati.
 Quanto costano e serve il Full Pass?
 Prezzi, disponibilità, requisiti del pass e modalità di prenotazione 2027 saranno annunciati. Le condizioni dei biglietti 2026 non si applicano automaticamente al 2027.
 

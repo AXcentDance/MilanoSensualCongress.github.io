@@ -168,31 +168,31 @@ Wähle den Kurs, der zu deinem Niveau passt.
 
 Partnerwork
 
-##### 3 Masterclasses
+##### 3 Partnerwork-Masterclasses
 
-[Mehr zur Masterclass](https://milanosensualcongress.com/bachata-partnerwork-masterclasses)
-
-[Ticket kaufen.](https://lasalsadelbaile.com/MSC2027)
-
-Masterclass
-
-##### Ladystyle
-
-[Mehr zur Masterclass](https://milanosensualcongress.com/bachata-sensual-lady-style-masterclass)
+[Mehr zur Masterclass](https://milanosensualcongress.com/de/bachata-partnerwork-masterclasses)
 
 [Ticket kaufen.](https://lasalsadelbaile.com/MSC2027)
 
 Masterclass
 
-##### Dominikanische Bachata
+##### 1,5 Std. LadyStyle
 
-[Mehr zur Masterclass](https://milanosensualcongress.com/dominican-bachata-masterclass)
+[Mehr zur Masterclass](https://milanosensualcongress.com/de/bachata-sensual-ladystyle-masterclass)
 
 [Ticket kaufen.](https://lasalsadelbaile.com/MSC2027)
 
-### Zwei Hotels. *Ein Kongress.*
+Masterclass
 
-Hotelbuchungen sind bald möglich.
+##### 1,5 Std. dominikanische Bachata
+
+[Mehr zur Masterclass](https://milanosensualcongress.com/de/dominikanische-bachata-masterclass)
+
+[Ticket kaufen.](https://lasalsadelbaile.com/MSC2027)
+
+### Unsere Hotels
+
+**Der Kongress findet im Devero Hotel statt.** Hotelbuchungen sind bald möglich.
 
 Hotel auswählen
 

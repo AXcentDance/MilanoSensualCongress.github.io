@@ -2,13 +2,13 @@
 
 # Masterclass di *Bachata Sensual Lady Style*
 
-Scopri la masterclass di Bachata Sensual Lady Style con Alba al Milano Sensual Congress 2027. Un lavoro in solo su stile personale, movimento e accenti musicali.
+La masterclass di LadyStyle con Alba dura 90 minuti ed è riservata ai ballerini di livello avanzato. Esplora lo stile in solo e gli accenti musicali al Milano Sensual Congress 2027.
 
 Canonical: https://milanosensualcongress.com/it/masterclass-bachata-sensual-lady-style
 
 Con Alba
 
-Lo stesso passo base può cambiare ogni volta che cambia la musica. In questa masterclass di Bachata Sensual Lady Style con Alba ballerai in solo, per esplorare il tuo modo di muoverti e di interpretare un brano.
+**Solo per ballerini di livello avanzato.** Lo stesso passo base può cambiare ogni volta che cambia la musica. In questa masterclass di LadyStyle di 90 minuti con Alba ballerai in solo ed esplorerai il tuo modo di muoverti e di interpretare un brano.
 
 [Biglietti masterclass](https://lasalsadelbaile.com/MSC2027)
 

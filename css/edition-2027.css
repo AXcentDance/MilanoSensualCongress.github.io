@@ -30,6 +30,7 @@ body.edition-2027 { background: var(--e27-ink); color: var(--e27-paper); font-fa
 .edition-2027 .e27-brand img { width: 100px; height: 60px; object-fit: contain; }
 .edition-2027 .e27-brand span { padding-left: 8px; font-size: 11px; letter-spacing: .16em; color: var(--e27-gold); }
 .edition-2027 .e27-desktop { display: flex; align-items: center; gap: clamp(16px,2.2vw,32px); }
+.edition-2027 .e27-desktop-multilingual { column-gap: clamp(12px,1.2vw,24px); }
 .edition-2027 .e27-desktop > a { padding: 12px 0; font-size: 12px; font-weight: 600; color: var(--e27-paper); }
 .edition-2027 .e27-desktop > a:is(:hover,[aria-current="page"]) { color: var(--e27-gold); }
 .edition-2027 .e27-desktop > a[aria-current="page"] { text-decoration: underline; text-underline-offset: 7px; text-decoration-thickness: 1px; }

@@ -13,18 +13,18 @@
 .home-languages :is(summary,a):focus-visible { outline:2px solid var(--e27-gold); outline-offset:1px; }
 /* Owner-selected Mint block: square corners, bold type and a crisp green edge. */
 .home-premiere a.premiere-ticket {
- position:relative; display:block; max-width:100%; min-height:84px;
+ position:relative; display:block; container-type:inline-size; max-width:100%; min-height:84px;
  color:#062b26; text-decoration:none; text-shadow:none; text-align:left;
 }
 .home-premiere .premiere-entry-surface {
- display:flex; align-items:center; justify-content:space-between; gap:14px;
- width:100%; min-height:inherit; padding:20px; background:#bcebd7;
+ display:flex; align-items:center; justify-content:space-between; gap:min(3cqi,14px);
+ width:100%; min-height:inherit; padding:20px min(5cqi,20px); background:#bcebd7;
  box-shadow:0 5px 0 #21c587; pointer-events:none;
 }
 .home-premiere .premiere-entry-copy { display:block; min-width:0; }
-.home-premiere .premiere-entry-label { display:block; max-width:6.5em; color:#062b26; font:850 24px/1.05 Inter,'Inter Fallback',sans-serif; letter-spacing:-.05em; }
-.home-premiere .premiere-entry-fin { display:grid; place-items:center; flex:0 0 40px; width:40px; height:40px; color:#062b26; }
-.home-premiere .premiere-entry-icon { display:block; width:40px; height:40px; overflow:visible; }
+.home-premiere .premiere-entry-label { display:block; white-space:nowrap; color:#062b26; font:850 clamp(1rem,7.3cqi,1.5rem)/1.05 Inter,'Inter Fallback',sans-serif; letter-spacing:-.05em; }
+.home-premiere .premiere-entry-fin { display:grid; place-items:center; flex:0 0 clamp(24px,12cqi,40px); height:40px; color:#062b26; }
+.home-premiere .premiere-entry-icon { display:block; width:100%; height:auto; overflow:visible; }
 .home-premiere a.premiere-ticket:is(:hover,:focus-visible) { color:#062b26; }
 .home-premiere .premiere-ticket:is(:hover,:focus-visible) .premiere-entry-surface { background:#ddfff0; }
 .home-premiere a.premiere-ticket:focus-visible { outline:3px solid var(--e27-gold); outline-offset:8px; }

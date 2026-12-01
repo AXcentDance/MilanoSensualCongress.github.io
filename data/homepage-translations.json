@@ -378,7 +378,7 @@
     "Take your ticket.": {
       "de": "Ticket kaufen.",
       "es": "Compra tu entrada.",
-      "it": "Prendi il tuo biglietto.",
+      "it": "Prendi il biglietto.",
       "fr": "Prends ton billet."
     },
     "Take your ticket: Ladystyle": {
@@ -878,6 +878,54 @@
       "es": "21",
       "it": "21",
       "fr": "21"
+    },
+    "3 Partnerwork Masterclasses": {
+      "de": "3 Partnerwork-Masterclasses",
+      "es": "3 masterclasses en pareja",
+      "it": "3 masterclass in coppia",
+      "fr": "3 masterclasses en couple"
+    },
+    "1.5h LadyStyle": {
+      "de": "1,5 Std. LadyStyle",
+      "es": "1,5 h de LadyStyle",
+      "it": "1,5 ore di LadyStyle",
+      "fr": "1 h 30 de LadyStyle"
+    },
+    "1.5h Dominican Bachata": {
+      "de": "1,5 Std. dominikanische Bachata",
+      "es": "1,5 h de bachata dominicana",
+      "it": "1,5 ore di bachata dominicana",
+      "fr": "1 h 30 de bachata dominicaine"
+    },
+    "Our Hotels": {
+      "de": "Unsere Hotels",
+      "es": "Nuestros hoteles",
+      "it": "I nostri hotel",
+      "fr": "Nos hôtels"
+    },
+    "The congress takes place at Devero Hotel.": {
+      "de": "Der Kongress findet im Devero Hotel statt.",
+      "es": "El congreso se celebra en el Devero Hotel.",
+      "it": "Il congresso si svolge al Devero Hotel.",
+      "fr": "Le congrès se déroule au Devero Hotel."
+    },
+    "Take your ticket: 3 Partnerwork Masterclasses": {
+      "de": "Ticket für 3 Partnerwork-Masterclasses kaufen",
+      "es": "Compra tu entrada para las 3 masterclasses en pareja",
+      "it": "Prendi il biglietto per le 3 masterclass in coppia",
+      "fr": "Prends ton billet pour les 3 masterclasses en couple"
+    },
+    "Take your ticket: 1.5-hour LadyStyle masterclass": {
+      "de": "Ticket für 90 Minuten LadyStyle kaufen",
+      "es": "Compra tu entrada para la masterclass de LadyStyle de 90 minutos",
+      "it": "Prendi il biglietto per la masterclass di LadyStyle di 90 minuti",
+      "fr": "Prends ton billet pour la masterclass de LadyStyle de 1 h 30"
+    },
+    "Take your ticket: 1.5-hour Dominican Bachata masterclass": {
+      "de": "Ticket für 90 Minuten dominikanische Bachata kaufen",
+      "es": "Compra tu entrada para la masterclass de bachata dominicana de 90 minutos",
+      "it": "Prendi il biglietto per la masterclass di bachata dominicana di 90 minuti",
+      "fr": "Prends ton billet pour la masterclass de bachata dominicaine de 1 h 30"
     }
   }
 }

@@ -41,9 +41,14 @@ for (const entry of sitePages()) {
       await expect(page.locator('nav.e27-nav .e27-brand')).toHaveAttribute('href', home);
       await expect(page.locator('nav.e27-nav a')).toHaveCount(isHome ? 6 : 1);
       await expect(page.locator('nav.e27-nav button')).toHaveCount(0);
-    } else for (const language of ['en', 'it']) {
-      await expect(page.locator(`.e27-desktop .e27-languages a[lang="${language}"]`)).toHaveText(language.toUpperCase());
-      await expect(page.locator(`.e27-mobile-menu .e27-languages a[lang="${language}"]`)).toHaveText(language.toUpperCase());
+    } else {
+      const names = /^\/(?:de\/|es\/|it\/|fr\/)?[^/]*masterclass[^/]*$/.test(entry.path)
+        ? { en: 'English', de: 'Deutsch', es: 'Español', it: 'Italiano', fr: 'Français' }
+        : { en: 'EN', it: 'IT' };
+      for (const [code, name] of Object.entries(names)) {
+        await expect(page.locator(`.e27-desktop .e27-languages a[lang="${code}"]`)).toHaveText(name);
+        await expect(page.locator(`.e27-mobile-menu .e27-languages a[lang="${code}"]`)).toHaveText(name);
+      }
     }
     await expect.poll(() => navLogo.evaluate(image => image.complete && image.naturalWidth > 0)).toBe(true);
     const logoGeometry = await navLogo.evaluate(async image => {

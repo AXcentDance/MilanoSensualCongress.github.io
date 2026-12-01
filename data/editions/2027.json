@@ -266,16 +266,20 @@
       "durationMinutes": 90,
       "limitedCapacity": true,
       "focus": [
-        "body movement",
-        "groundedness",
+        "foundations of Dominican bachata basic steps",
+        "body movements that make up the bachata step",
+        "connecting different parts of the body to the floor",
         "traditional steps with a modern approach"
-      ]
+      ],
+      "requiredLevel": "advanced"
     },
     {
       "id": "ladystyle",
       "artists": [
         "Alba"
-      ]
+      ],
+      "durationMinutes": 90,
+      "requiredLevel": "advanced"
     },
     {
       "id": "three-masterclasses",
@@ -283,7 +287,8 @@
         "Gero y Migle",
         "Klau y Ros",
         "Pablo y Raquel"
-      ]
+      ],
+      "requiredLevel": "advanced"
     }
   ]
 }

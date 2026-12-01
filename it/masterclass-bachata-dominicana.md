@@ -2,13 +2,15 @@
 
 # Masterclass di *Bachata dominicana*
 
-Una masterclass di bachata dominicana di 90 minuti con Aitor Gomez al Milano Sensual Congress 2027. Movimento del corpo, appoggi e passi tradizionali a numero chiuso.
+Studia i passi base e il rapporto con il suolo insieme ad Aitor Gomez. La sua masterclass di bachata dominicana di 90 minuti al Milano Sensual Congress 2027 è solo per ballerini di livello avanzato.
 
 Canonical: https://milanosensualcongress.com/it/masterclass-bachata-dominicana
 
 Con Aitor Gomez
 
-Come cambia un passo quando lasci che il peso arrivi fino a terra? In questa masterclass di 90 minuti a numero chiuso, Aitor Gomez parte dai passi della bachata dominicana e li rilegge in chiave moderna.
+**Solo per ballerini di livello avanzato.** Esplora le basi della bachata dominicana in questa masterclass di 90 minuti con Aitor Gomez.
+
+Scomporrai i passi base e studierai come si muovono insieme ginocchia, bacino e busto. A ogni trasferimento di peso imparerai a collegare questi movimenti al suolo attraverso i piedi. I posti sono limitati.
 
 [Biglietti masterclass](https://lasalsadelbaile.com/MSC2027)
 
@@ -17,6 +19,8 @@ Come cambia un passo quando lasci che il peso arrivi fino a terra? In questa mas
 Aitor Gomez
 
 ### Su cosa lavorerai
+
+Demo solista di Aitor Gomez al Milano Sensual Congress 2026.
 
 #### Movimento del corpo
 

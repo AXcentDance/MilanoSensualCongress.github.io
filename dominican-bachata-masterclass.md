@@ -2,13 +2,15 @@
 
 # Dominican Bachata *masterclass*
 
-Join Aitor Gomez for a 90-minute Dominican bachata masterclass at Milano Sensual Congress 2027. Explore grounded movement and traditional footwork in a small group.
+Study basic steps and grounded movement with Aitor Gomez. His 90-minute Dominican bachata masterclass at Milano Sensual Congress 2027 is for advanced dancers only.
 
 Canonical: https://milanosensualcongress.com/dominican-bachata-masterclass
 
 With Aitor Gomez
 
-How does a simple step change when you let your weight settle into the floor? In this 90-minute, limited-capacity class, Aitor Gomez takes traditional Dominican bachata steps as the starting point for a modern approach.
+**For advanced dancers only.** Explore the foundations of Dominican bachata in this 90-minute class with Aitor Gomez.
+
+You will break down the basic steps and study how your knees, hips and torso move together. With each weight shift, you will practise connecting those movements to the floor through your feet. Places are limited.
 
 [Masterclass tickets](https://lasalsadelbaile.com/MSC2027)
 
@@ -16,7 +18,9 @@ How does a simple step change when you let your weight settle into the floor? In
 
 Aitor Gomez
 
-### What you’ll practise
+### What you will practise
+
+Aitor Gomez’s solo demo at Milano Sensual Congress 2026.
 
 #### Body movement
 

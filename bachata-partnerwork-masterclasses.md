@@ -2,13 +2,13 @@
 
 # Bachata partnerwork *masterclasses*
 
-Dance partnerwork in three bachata masterclasses at Milano Sensual Congress 2027. Gero y Migle, Klau y Ros and Pablo y Raquel each teach one session.
+Three bachata partnerwork masterclasses for advanced dancers only at Milano Sensual Congress 2027. Gero y Migle, Klau y Ros and Pablo y Raquel each teach one.
 
 Canonical: https://milanosensualcongress.com/bachata-partnerwork-masterclasses
 
 With Gero y Migle, Klau y Ros and Pablo y Raquel
 
-What makes a change of direction feel clear to both dancers? Explore that question across three bachata partnerwork masterclasses. Gero y Migle, Klau y Ros and Pablo y Raquel each teach one session under the same ticket option.
+**For advanced dancers only.** What makes a change of direction feel clear to both dancers? Explore that question across three bachata partnerwork masterclasses. Gero y Migle, Klau y Ros and Pablo y Raquel each teach one session under the same ticket option.
 
 [Masterclass tickets](https://lasalsadelbaile.com/MSC2027)
 

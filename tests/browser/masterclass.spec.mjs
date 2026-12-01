@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
 
 const options = [
-  { id: 'three-masterclasses', en: 'bachata-partnerwork-masterclasses', it: 'masterclass-bachata-partnerwork', teachers: ['Gero y Migle', 'Klau y Ros', 'Pablo y Raquel'] },
-  { id: 'ladystyle', en: 'bachata-sensual-lady-style-masterclass', it: 'masterclass-bachata-sensual-lady-style', teachers: ['Alba'] },
-  { id: 'dominican-bachata', en: 'dominican-bachata-masterclass', it: 'masterclass-bachata-dominicana', teachers: ['Aitor Gomez'] },
+  { id: 'three-masterclasses', en: 'bachata-partnerwork-masterclasses', de: 'bachata-partnerwork-masterclasses', es: 'masterclasses-bachata-en-pareja', it: 'masterclass-bachata-partnerwork', fr: 'masterclasses-bachata-en-couple', teachers: ['Gero y Migle', 'Klau y Ros', 'Pablo y Raquel'] },
+  { id: 'ladystyle', en: 'bachata-sensual-lady-style-masterclass', de: 'bachata-sensual-ladystyle-masterclass', es: 'masterclass-bachata-sensual-ladystyle', it: 'masterclass-bachata-sensual-lady-style', fr: 'masterclass-bachata-sensual-ladystyle', teachers: ['Alba'] },
+  { id: 'dominican-bachata', en: 'dominican-bachata-masterclass', de: 'dominikanische-bachata-masterclass', es: 'masterclass-bachata-dominicana', it: 'masterclass-bachata-dominicana', fr: 'masterclass-bachata-dominicaine', teachers: ['Aitor Gomez'] },
 ];
 
 const partnerworkLabels = { en: 'Partnerwork', de: 'Partnerwork', es: 'Trabajo en pareja', it: 'In coppia', fr: 'Travail en couple' };
@@ -21,11 +21,24 @@ for (const [lang, label] of Object.entries(partnerworkLabels)) {
   });
 }
 
-for (const lang of ['en', 'it']) {
-  const base = lang === 'en' ? '/' : '/it/';
+const classCopy = {
+  en: { advanced: 'For advanced dancers only.', booking: 'will be announced' },
+  de: { advanced: 'Nur für Fortgeschrittene.', booking: 'werden noch bekannt gegeben' },
+  es: { advanced: 'Solo para bailarines de nivel avanzado.', booking: 'se anunciarán' },
+  it: { advanced: 'Solo per ballerini di livello avanzato.', booking: 'saranno annunciati' },
+  fr: { advanced: 'Réservé aux danseurs de niveau avancé.', booking: 'seront annoncés' },
+};
+
+for (const [lang, copy] of Object.entries(classCopy)) {
+  const base = lang === 'en' ? '/' : '/' + lang + '/';
   test(`${base}: each masterclass card opens its own translated 2027 page`, async ({ page }) => {
     await page.route('https://**/*', route => route.fulfill({ status: 200, body: '' }));
     await page.goto(base);
+    if (lang === 'en') {
+      await expect(page.locator('.learning-masterclass-option h4')).toHaveText([
+        '3 Partnerwork Masterclasses', '1.5h LadyStyle', '1.5h Dominican Bachata',
+      ]);
+    }
     const cards = page.locator('.learning-masterclass-details');
     await expect(cards).toHaveCount(options.length);
     for (const [index, option] of options.entries()) {
@@ -39,13 +52,46 @@ for (const lang of ['en', 'it']) {
       await expect(page.locator('h1')).toBeVisible();
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://milanosensualcongress.com' + base + option[lang]);
       for (const teacher of option.teachers) await expect(page.locator('main')).toContainText(teacher);
-      if (option.id === 'dominican-bachata') await expect(page.locator('.stage-lead')).toContainText(/90.minut/);
+      const intro = page.locator('.stage-studio-hero');
+      await expect(intro.locator('.stage-lead strong')).toHaveText(copy.advanced);
+      if (option.id !== 'three-masterclasses') {
+        await expect(intro.locator('time')).toHaveAttribute('datetime', 'PT90M');
+        await expect(intro.locator('time')).toContainText('90');
+      }
       const other = lang === 'en' ? 'it' : 'en';
       await expect(page.locator('.e27-desktop .e27-languages a[lang="' + other + '"]')).toHaveAttribute('href', (other === 'en' ? '/' : '/it/') + option[other]);
       await expect(page.locator('main .stage-button')).toHaveAttribute('href', 'https://lasalsadelbaile.com/MSC2027');
       await expect(page.locator('main')).not.toContainText('€59');
       await page.locator('main .experience-text-link').click();
     }
-    await expect(page.locator('#booking')).toContainText(lang === 'it' ? 'saranno annunciati' : 'will be announced');
+    await expect(page.locator('#booking')).toContainText(copy.booking);
+  });
+
+  test(base + ': Aitor’s 2026 demo plays only when the visitor starts it', async ({ page, browserName }) => {
+    const mediaRequests = [];
+    page.on('request', request => {
+      if (request.url().endsWith('msc-2026-aitor-gomez-dominican-bachata-demo.mp4')) mediaRequests.push(request.url());
+    });
+    await page.goto(base + options[2][lang]);
+    await expect(page.locator('.stage-studio-hero p.stage-lead')).toHaveCount(2);
+    const video = page.locator('#aitor-demo video');
+    await video.scrollIntoViewIfNeeded();
+    await expect(video).toBeVisible();
+    await expect(video).toHaveAccessibleName(await page.locator('#aitor-demo-caption').textContent());
+    await expect(video.locator('track[kind="captions"]')).toHaveAttribute('srclang', lang);
+    await expect(video).toHaveJSProperty('controls', true);
+    await expect(video).toHaveJSProperty('autoplay', false);
+    await expect(video).toHaveJSProperty('loop', false);
+    await expect(video).toHaveJSProperty('paused', true);
+    await expect(video).toHaveJSProperty('currentTime', 0);
+    expect(mediaRequests).toHaveLength(0);
+
+    if (browserName === 'chromium') {
+      await video.press('Space');
+    } else {
+      await video.click();
+    }
+    await expect.poll(() => video.evaluate(player => player.currentTime)).toBeGreaterThan(0.15);
+    expect(mediaRequests.length).toBeGreaterThan(0);
   });
 }

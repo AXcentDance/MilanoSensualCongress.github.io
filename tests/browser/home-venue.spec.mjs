@@ -5,8 +5,8 @@ test.beforeEach(async ({ context }) => {
 });
 
 for (const copy of [
-  { path: '/', title: /Two hotels\.\s*One congress\./, previousTitle: /Stay close\.\s*Feel at home\./, dates: /19–21\s+November\s+2027/, transfer: '/shuttle', transferLabel: 'MXP–Devero bus timetable', bookingLabel: 'Book via WhatsApp', roomCaption: '4-star Superior comfort', departureLabel: 'Departure time to be confirmed', mainTime: '5pm', secondaryTime: '4pm' },
-  { path: '/it/', title: /Due hotel\.\s*Un congresso\./, previousTitle: /Resta vicino\.\s*Sentiti a casa\./, dates: /19–21\s+novembre\s+2027/, transfer: '/it/navetta', transferLabel: 'Orari della navetta MXP–Devero', bookingLabel: 'Prenota su WhatsApp', roomCaption: 'Comfort 4 stelle Superior', departureLabel: 'Orario di partenza da confermare', mainTime: '17:00', secondaryTime: '16:00' },
+  { path: '/', title: 'Our Hotels', venue: 'The congress takes place at Devero Hotel.', previousTitle: /Stay close\.\s*Feel at home\./, dates: /19–21\s+November\s+2027/, transfer: '/shuttle', transferLabel: 'MXP–Devero bus timetable', bookingLabel: 'Book via WhatsApp', roomCaption: '4-star Superior comfort', departureLabel: 'Departure time to be confirmed', mainTime: '5pm', secondaryTime: '4pm' },
+  { path: '/it/', title: 'I nostri hotel', venue: 'Il congresso si svolge al Devero Hotel.', previousTitle: /Resta vicino\.\s*Sentiti a casa\./, dates: /19–21\s+novembre\s+2027/, transfer: '/it/navetta', transferLabel: 'Orari della navetta MXP–Devero', bookingLabel: 'Prenota su WhatsApp', roomCaption: 'Comfort 4 stelle Superior', departureLabel: 'Orario di partenza da confermare', mainTime: '17:00', secondaryTime: '16:00' },
 ]) {
   test(`${copy.path}: homepage venue preserves confirmed facts, readable photos and travel links`, async ({ page }, info) => {
     const errors = [];
@@ -20,6 +20,7 @@ for (const copy of [
     await expect(section).toHaveAttribute('aria-labelledby', 'stay-title');
     const title = section.locator('.venue-meta > h2#stay-title');
     await expect(title).toHaveText(copy.title);
+    await expect(section.locator('.venue-meta strong')).toHaveText(copy.venue);
     await expect(title).toBeVisible();
     const minimumTitleSize = page.viewportSize().width >= 1024 ? 40 : 30;
     expect(await title.evaluate(element => parseFloat(getComputedStyle(element).fontSize)), 'The venue heading reads as a large section title').toBeGreaterThanOrEqual(minimumTitleSize);

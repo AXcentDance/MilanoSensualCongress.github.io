@@ -16,6 +16,24 @@ async function center(control) {
   });
 }
 
+for (const path of ['/', '/de/', '/es/', '/it/', '/fr/']) {
+  test(`${path}: masterclass ticket labels fit on one line beside their arrows`, async ({ page }) => {
+    await openHome(page, path);
+    const tickets = page.locator('.learning-masterclass-ticket');
+    await expect(tickets).toHaveCount(3);
+    for (const ticket of await tickets.all()) {
+      const layout = await ticket.evaluate(link => {
+        const text = document.createRange();
+        text.selectNodeContents(link.querySelector('.premiere-entry-label'));
+        const arrow = link.querySelector('.premiere-entry-fin').getBoundingClientRect();
+        return { lines: text.getClientRects().length, gap: arrow.left - text.getBoundingClientRect().right };
+      });
+      expect(layout.lines).toBe(1);
+      expect(layout.gap).toBeGreaterThanOrEqual(4);
+    }
+  });
+}
+
 for (const path of ['/', '/it/']) {
   test(`${path}: Mint block buttons respond without moving the link target`, async ({ page }, info) => {
     await page.emulateMedia({ reducedMotion: 'no-preference' });

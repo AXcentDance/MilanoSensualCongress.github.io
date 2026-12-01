@@ -168,31 +168,31 @@ Scegli il livello giusto per te.
 
 In coppia
 
-##### 3 Masterclass
+##### 3 masterclass in coppia
 
 [Scopri la masterclass](https://milanosensualcongress.com/it/masterclass-bachata-partnerwork)
 
-[Prendi il tuo biglietto.](https://lasalsadelbaile.com/MSC2027)
+[Prendi il biglietto.](https://lasalsadelbaile.com/MSC2027)
 
 Masterclass
 
-##### Ladystyle
+##### 1,5 ore di LadyStyle
 
 [Scopri la masterclass](https://milanosensualcongress.com/it/masterclass-bachata-sensual-lady-style)
 
-[Prendi il tuo biglietto.](https://lasalsadelbaile.com/MSC2027)
+[Prendi il biglietto.](https://lasalsadelbaile.com/MSC2027)
 
 Masterclass
 
-##### Bachata Dominicana
+##### 1,5 ore di bachata dominicana
 
 [Scopri la masterclass](https://milanosensualcongress.com/it/masterclass-bachata-dominicana)
 
-[Prendi il tuo biglietto.](https://lasalsadelbaile.com/MSC2027)
+[Prendi il biglietto.](https://lasalsadelbaile.com/MSC2027)
 
-### Due hotel. *Un congresso.*
+### I nostri hotel
 
-Le prenotazioni degli hotel apriranno a breve.
+**Il congresso si svolge al Devero Hotel.** Le prenotazioni degli hotel apriranno a breve.
 
 Scegli un hotel
 
