@@ -17,27 +17,62 @@ async function expectIntegratedHeroBelowNavigation(page) {
   expect(panel.y + panel.height, 'The entire early-bird panel fits on the opening screen').toBeLessThanOrEqual(page.viewportSize().height);
 }
 
-async function expectSingleLineTitle(heading) {
+async function expectResponsiveTitle(heading) {
   const title = await heading.evaluate(element => {
     const range = document.createRange();
     range.selectNodeContents(element);
-    const { left, right, width } = range.getBoundingClientRect();
-    const viewport = document.documentElement.clientWidth;
-    const lines = new Set(Array.from(range.getClientRects(), rect => Math.round(rect.top)));
-    return { lines: lines.size, width, viewport, centerOffset: (left + right - viewport) / 2 };
+    // WebKit can return a separate text fragment for each word on the same line.
+    const lines = new Map();
+    for (const { top, left, right } of range.getClientRects()) {
+      const y = Math.round(top);
+      const line = lines.get(y) ?? { left, right };
+      line.left = Math.min(line.left, left);
+      line.right = Math.max(line.right, right);
+      lines.set(y, line);
+    }
+    return {
+      viewport: document.documentElement.clientWidth,
+      height: window.innerHeight,
+      fontSize: parseFloat(getComputedStyle(element).fontSize),
+      lines: [...lines.values()],
+    };
   });
-  expect(title.lines, 'The entire event name fits on one line').toBe(1);
-  expect(title.width).toBeGreaterThan(title.viewport * .88);
-  expect(title.width).toBeLessThan(title.viewport);
-  expect(Math.abs(title.centerOffset)).toBeLessThan(2);
+  if (title.viewport <= 740) {
+    expect(title.lines, 'Each word has its own line on phones').toHaveLength(3);
+    const minimumSize = title.height >= 700 ? Math.min(title.viewport * .14, 64) : 36;
+    expect(title.fontSize).toBeGreaterThanOrEqual(minimumSize);
+  } else {
+    expect(title.lines, 'The event name fits on one line on larger screens').toHaveLength(1);
+    expect(title.lines[0].right - title.lines[0].left).toBeGreaterThan(title.viewport * .88);
+  }
+  for (const line of title.lines) {
+    expect(line.right - line.left).toBeLessThan(title.viewport);
+    expect(Math.abs((line.left + line.right - title.viewport) / 2)).toBeLessThan(2);
+  }
 }
 
-test('The homepage title stays centered on one line when web fonts fail', async ({ page }) => {
-  await page.route('**/*.woff2*', route => route.abort());
-  await page.goto('/');
-  await page.evaluate(() => document.fonts.ready);
-  await expectSingleLineTitle(page.getByRole('heading', { level: 1 }));
-});
+for (const path of ['/', '/de/', '/es/', '/it/', '/fr/']) {
+  test(`${path}: the homepage title keeps its responsive layout when web fonts fail`, async ({ page }) => {
+    await page.route('**/*.woff2*', route => route.abort());
+    await page.goto(path);
+    await page.evaluate(() => document.fonts.ready);
+    await expectResponsiveTitle(page.getByRole('heading', { level: 1 }));
+  });
+
+  test(`${path}: the opening panel also fits short phones and desktops`, async ({ page }, testInfo) => {
+    const width = testInfo.project.use.viewport.width;
+    test.skip(width > 700 && width < 1000, 'The standard tablet is covered above');
+    const viewports = width <= 700 ? [{ width: 320, height: 568 }] : [{ width: 1023, height: 874 }, { width: 2048, height: 720 }];
+    for (const viewport of viewports) {
+      await page.setViewportSize(viewport);
+      await page.goto(path);
+      await page.evaluate(() => document.fonts.ready);
+      await expectResponsiveTitle(page.getByRole('heading', { level: 1 }));
+      await expectIntegratedHeroBelowNavigation(page);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1)).toBe(true);
+    }
+  });
+}
 
 for (const path of ['/', '/it/']) {
   test(`${path}: Static image homepage preserves confirmed facts and immediate artist discovery`, async ({ page }) => {
@@ -48,7 +83,7 @@ for (const path of ['/', '/it/']) {
     await expect(page.locator('h1')).toHaveCount(1);
     await expect(heading).toHaveText('Milano Sensual Congress');
     await page.evaluate(() => document.fonts.ready);
-    await expectSingleLineTitle(heading);
+    await expectResponsiveTitle(heading);
     await expect(page.locator('.premiere-subtitle')).toHaveText(path === '/it/' ? 'Il mondo della bachata si incontra a Milano' : 'The Bachata World Meets in Milan');
     await expect(page.locator('.premiere-lineup-action, #artist-showcase .e27-section-head')).toHaveCount(0);
     await expect(heading).toHaveCSS('opacity', '1');
@@ -237,18 +272,5 @@ for (const path of ['/', '/it/']) {
     const stylesheet = page.locator('head style[data-inline="css/home-premiere.css"]');
     await expect(stylesheet).toHaveCount(1);
     expect(await stylesheet.textContent()).toMatch(/\.home-premiere\b/);
-  });
-
-  test(`${path}: the opening panel also fits short phones and desktops`, async ({ page }, testInfo) => {
-    const width = testInfo.project.use.viewport.width;
-    test.skip(width > 700 && width < 1000, 'The standard tablet is covered above');
-    const viewports = width <= 700 ? [{ width: 320, height: 568 }] : [{ width: 1023, height: 874 }, { width: 2048, height: 720 }];
-    for (const viewport of viewports) {
-      await page.setViewportSize(viewport);
-      await page.goto(path);
-      await page.evaluate(() => document.fonts.ready);
-      await expectIntegratedHeroBelowNavigation(page);
-      expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1)).toBe(true);
-    }
   });
 }
