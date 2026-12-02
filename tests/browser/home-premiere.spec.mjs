@@ -235,20 +235,20 @@ for (const path of ['/', '/it/']) {
       const ticket = option.locator('.learning-masterclass-ticket');
       await expect(ticket).toHaveAttribute('href', 'https://lasalsadelbaile.com/MSC2027');
       expect((await ticket.boundingBox()).height).toBeGreaterThanOrEqual(44);
-      await expect(option.locator('.learning-masterclass-details')).toHaveAttribute('href', detailPaths[index]);
+      const details = option.locator('.learning-masterclass-details');
+      await expect(details).toHaveAttribute('href', detailPaths[index]);
+      expect((await details.boundingBox()).height).toBeGreaterThanOrEqual(44);
       optionBounds.push(await option.boundingBox());
     }
     if (page.viewportSize().width > 1100) {
       expect(Math.abs(optionBounds[0].y - optionBounds[2].y)).toBeLessThan(2);
       expect(optionBounds[1].x).toBeGreaterThanOrEqual(optionBounds[0].x + optionBounds[0].width - 1);
       expect(optionBounds[2].x).toBeGreaterThanOrEqual(optionBounds[1].x + optionBounds[1].width - 1);
-    } else if (page.viewportSize().width > 600) {
+    } else {
       expect(optionBounds[1].y).toBeGreaterThanOrEqual(optionBounds[0].y + optionBounds[0].height - 1);
       expect(Math.abs(optionBounds[1].y - optionBounds[2].y)).toBeLessThan(2);
       expect(optionBounds[2].x).toBeGreaterThanOrEqual(optionBounds[1].x + optionBounds[1].width - 1);
-    } else {
-      expect(optionBounds[1].y).toBeGreaterThanOrEqual(optionBounds[0].y + optionBounds[0].height - 1);
-      expect(optionBounds[2].y).toBeGreaterThanOrEqual(optionBounds[1].y + optionBounds[1].height - 1);
+      expect(optionBounds[1].width).toBeCloseTo(optionBounds[2].width, 0);
     }
     const masterclassTitle = masterclasses.getByRole('heading', { level: 3 });
     const headingBox = await masterclassTitle.boundingBox();

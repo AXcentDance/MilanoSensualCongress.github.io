@@ -16,20 +16,37 @@ async function center(control) {
   });
 }
 
+async function expectTicketLabelFits(ticket) {
+  const layout = await ticket.evaluate(link => {
+    const text = document.createRange();
+    text.selectNodeContents(link.querySelector('.premiere-entry-label'));
+    const arrow = link.querySelector('.premiere-entry-fin').getBoundingClientRect();
+    return { lines: text.getClientRects().length, gap: arrow.left - text.getBoundingClientRect().right };
+  });
+  expect(layout.lines).toBe(1);
+  expect(layout.gap).toBeGreaterThanOrEqual(4);
+}
+
 for (const path of ['/', '/de/', '/es/', '/it/', '/fr/']) {
   test(`${path}: masterclass ticket labels fit on one line beside their arrows`, async ({ page }) => {
     await openHome(page, path);
     const tickets = page.locator('.learning-masterclass-ticket');
     await expect(tickets).toHaveCount(3);
-    for (const ticket of await tickets.all()) {
-      const layout = await ticket.evaluate(link => {
-        const text = document.createRange();
-        text.selectNodeContents(link.querySelector('.premiere-entry-label'));
-        const arrow = link.querySelector('.premiere-entry-fin').getBoundingClientRect();
-        return { lines: text.getClientRects().length, gap: arrow.left - text.getBoundingClientRect().right };
-      });
-      expect(layout.lines).toBe(1);
-      expect(layout.gap).toBeGreaterThanOrEqual(4);
+    for (const ticket of await tickets.all()) await expectTicketLabelFits(ticket);
+  });
+
+  test(`${path}: solo masterclasses fit side by side on a 320px phone`, async ({ page }) => {
+    test.skip(page.viewportSize().width > 600, 'Phone layout');
+    await page.setViewportSize({ width: 320, height: 568 });
+    await openHome(page, path);
+    const cards = page.locator('.learning-masterclass-solo');
+    await expect(cards).toHaveCount(2);
+    const [alba, aitor] = await cards.locator('img').evaluateAll(images =>
+      images.map(image => image.getBoundingClientRect().toJSON()));
+    expect(alba.top).toBeCloseTo(aitor.top, 0);
+    expect(aitor.left).toBeGreaterThan(alba.right);
+    for (const card of await cards.all()) {
+      await expectTicketLabelFits(card.locator('.learning-masterclass-ticket'));
     }
   });
 }
