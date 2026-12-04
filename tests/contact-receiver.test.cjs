@@ -114,9 +114,9 @@ test('ambassador applications record the form locale and return its native confi
   for (const [locale, prefix] of Object.entries(success)) {
     const r = receiver();
     const request = {form:undefined, name:'Test', country:'Italy', city:'Milano', phone:'+39000',
-      language:locale === 'it' ? 'it' : 'en', applicationLanguage:locale, response:''};
+      language:locale, response:''};
     assert.ok(r.send(request).text.startsWith(prefix));
     assert.equal(r.applications.rows[1][8], "'" + locale);
-    assert.equal(r.send({...request, response:'json', applicationLanguage:'xx'}).ok, false);
+    assert.equal(r.send({...request, response:'json', language:'xx'}).ok, false);
   }
 });

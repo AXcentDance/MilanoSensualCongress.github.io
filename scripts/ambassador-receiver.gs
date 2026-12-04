@@ -64,9 +64,8 @@ function doPost(event) {
       ? CONTACT_RECEIPTS[p.language] : CONTACT_RECEIPTS.en;
     return ContentService.createTextOutput(ok ? copy.success : copy.error);
   }
-  const locale = p.applicationLanguage || p.language;
-  const copy = Object.prototype.hasOwnProperty.call(APPLICATION_RECEIPTS, locale)
-    ? APPLICATION_RECEIPTS[locale] : APPLICATION_RECEIPTS.en;
+  const copy = Object.prototype.hasOwnProperty.call(APPLICATION_RECEIPTS, p.language)
+    ? APPLICATION_RECEIPTS[p.language] : APPLICATION_RECEIPTS.en;
   return ContentService.createTextOutput(copy[ok ? 0 : 1]);
 }
 
@@ -79,9 +78,7 @@ function applicationValues_(p) {
     if (controls.test(value)) throw Error('Invalid text');
     return value;
   });
-  const locale = p.applicationLanguage || values[7];
-  if (!Object.prototype.hasOwnProperty.call(APPLICATION_RECEIPTS, locale)) throw Error('Invalid language');
-  values[7] = locale;
+  if (!Object.prototype.hasOwnProperty.call(APPLICATION_RECEIPTS, values[7])) throw Error('Invalid language');
   if (values[4]) {
     if (!Object.prototype.hasOwnProperty.call(APPLICATION_ROLES, values[4])) throw Error('Invalid role');
     values[4] = APPLICATION_ROLES[values[4]];

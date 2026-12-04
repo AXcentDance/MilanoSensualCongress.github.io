@@ -13,8 +13,6 @@ async function requiredFields(page) {
 
 const pages = {en:'/promoters', de:'/de/botschafter', es:'/es/embajadores', it:'/it/promoters', fr:'/fr/ambassadeurs'};
 for (const [language, path] of Object.entries(pages)) {
-  const receiptLanguage = language === 'it' ? 'it' : 'en';
-  const localeFields = language === receiptLanguage ? {} : {applicationLanguage: language};
   test(path + ': application includes all fields and confirms a matching receipt', async ({page}, testInfo) => {
     let request;
     await page.route(endpoint, route => {
@@ -49,7 +47,7 @@ for (const [language, path] of Object.entries(pages)) {
     await expect(page.getByRole('status')).toHaveText(await page.locator('form[data-application-form]').getAttribute('data-success'));
     await expect(submit).toBeDisabled();
     expect(request).toEqual({name:'Alex & Test',phone:'+00123',country:'Italy',city:'Milano',role:'teacher',
-      community:'Dance School',message:'Local classes.\nSchool events.',website:'',language:receiptLanguage,...localeFields,
+      community:'Dance School',message:'Local classes.\nSchool events.',website:'',language,
       response:'json',submissionId:expect.stringMatching(/^[0-9a-f-]{36}$/)});
   });
 
@@ -97,8 +95,7 @@ for (const [language, path] of Object.entries(pages)) {
       await page.locator('.promoters-application-submit').press('Enter');
       await expect(page.locator('body')).toContainText('Received');
       expect(request.get('phone')).toBe('+00123');
-      expect(request.get('language')).toBe(receiptLanguage);
-      if (language !== receiptLanguage) expect(request.get('applicationLanguage')).toBe(language);
+      expect(request.get('language')).toBe(language);
     } finally { await context.close(); }
   });
 }
