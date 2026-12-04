@@ -654,9 +654,9 @@
     font-size:min(17vw,clamp(2.25rem,25svh - 6.75rem,5rem)); line-height:.9; letter-spacing:-.04em;
     -webkit-text-stroke:.014em #61e3cf;
   }
-  .home-premiere .hero-facts { display:grid; gap:3px; }
-  .home-premiere .premiere-date-line { font-size:21px; }
-  .home-premiere .premiere-subtitle { padding:0; border:0; font-size:14px; }
+  .home-premiere .premiere-date-line { font-size:clamp(1.5rem,7.5vw,2.5rem); white-space:normal; text-wrap:balance; }
+  .home-premiere:lang(es) .premiere-date-line { font-size:clamp(1.35rem,6.7vw,2.5rem); }
+  .home-premiere .premiere-subtitle { display:none; }
   .home-premiere .premiere-early-bird { padding-inline:13px; }
   .home-premiere .premiere-media { padding-block:14px 44px; }
 }

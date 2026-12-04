@@ -9,7 +9,17 @@ async function expectIntegratedHeroBelowNavigation(page) {
   const media = await page.locator('.premiere-media').boundingBox();
   expect(media.y).toBeGreaterThanOrEqual(nav.y + nav.height - 1);
   await expect(page.locator('.premiere-hero video, .premiere-film-control')).toHaveCount(0);
-  const dates = await page.locator('#edition-facts').boundingBox();
+  const date = page.locator('#edition-facts');
+  const tagline = page.locator('.premiere-subtitle');
+  const { width } = page.viewportSize();
+  if (width <= 740) {
+    await expect(tagline).toBeHidden();
+    const fontSize = await date.evaluate(element => parseFloat(getComputedStyle(element).fontSize));
+    expect(fontSize).toBeGreaterThan(width >= 500 ? 32 : 21);
+  } else {
+    await expect(tagline).toBeVisible();
+  }
+  const dates = await date.boundingBox();
   const panel = await page.locator('#early-bird').boundingBox();
   const title = await page.locator('h1').boundingBox();
   expect(title.y + title.height).toBeLessThanOrEqual(dates.y + 1);
@@ -62,7 +72,9 @@ for (const path of ['/', '/de/', '/es/', '/it/', '/fr/']) {
   test(`${path}: the opening panel also fits short phones and desktops`, async ({ page }, testInfo) => {
     const width = testInfo.project.use.viewport.width;
     test.skip(width > 700 && width < 1000, 'The standard tablet is covered above');
-    const viewports = width <= 700 ? [{ width: 320, height: 568 }] : [{ width: 1023, height: 874 }, { width: 2048, height: 720 }];
+    const viewports = width <= 700
+      ? [{ width: 320, height: 568 }, { width: 520, height: 872 }]
+      : [{ width: 1023, height: 874 }, { width: 2048, height: 720 }];
     for (const viewport of viewports) {
       await page.setViewportSize(viewport);
       await page.goto(path);
