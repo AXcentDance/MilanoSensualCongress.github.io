@@ -1,6 +1,11 @@
 {
   "edition": 2027,
   "name": "Milano Sensual Congress 2027",
+  "organizingCollaborator": {
+    "name": "AXcent Dance",
+    "url": "https://axcentdance.com/",
+    "confirmedOn": "2026-12-04"
+  },
   "eventId": "https://milanosensualcongress.com/#event-2027",
   "startDate": "2027-11-19",
   "endDate": "2027-11-21",

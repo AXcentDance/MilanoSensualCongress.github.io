@@ -3,6 +3,7 @@ import { sitePages } from '../../scripts/site-pages.mjs';
 import { readFileSync } from 'node:fs';
 
 const { messages } = JSON.parse(readFileSync(new URL('../../data/homepage-translations.json', import.meta.url), 'utf8'));
+const { organizingCollaborator } = JSON.parse(readFileSync(new URL('../../data/editions/2027.json', import.meta.url), 'utf8'));
 
 // Functional tests isolate external services. Lighthouse separately loads them normally.
 test.beforeEach(async ({ context }) => {
@@ -35,6 +36,14 @@ for (const entry of sitePages()) {
     await expect(navLogo).toHaveCount(1);
     await expect(navLogo).toBeVisible();
     const language = await page.locator('html').getAttribute('lang');
+    const footerCredit = page.locator('footer.e27-footer .e27-footer-bottom > p');
+    if (!is2026Notice && await footerCredit.count()) {
+      const label = 'Organized in collaboration with';
+      const credit = language === 'en' ? label : messages[label][language];
+      expect(await footerCredit.innerText()).toBe(`2027 Milano Sensual Congress\n${credit} ${organizingCollaborator.name}`);
+      await expect(footerCredit.getByRole('link', { name: organizingCollaborator.name, exact: true }))
+        .toHaveAttribute('href', organizingCollaborator.url);
+    }
     const home = language === 'en' ? '/' : '/' + language + '/';
     const homeOnlyNav = isHome || ['shuttle.html', 'it/navetta.html'].includes(entry.file);
     if (homeOnlyNav) {

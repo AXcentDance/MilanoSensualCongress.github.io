@@ -42,7 +42,9 @@
     "Milano Sensual Congress · 2027",
     "Jack & Jill",
     "Instagram ↗",
-    "Full Pass"
+    "Full Pass",
+    "2027 Milano Sensual Congress",
+    "AXcent Dance"
   ],
   "messages": {
     "Skip to content": {
@@ -759,11 +761,11 @@
       "it": "Guida al congresso 2026",
       "fr": "Guide du congrès 2026"
     },
-    "© 2026 Milano Sensual Congress · 2027 edition preview": {
-      "de": "© 2026 Milano Sensual Congress · Vorschau auf 2027",
-      "es": "© 2026 Milano Sensual Congress · Avance de la edición 2027",
-      "it": "© 2026 Milano Sensual Congress · Anteprima edizione 2027",
-      "fr": "© 2026 Milano Sensual Congress · Aperçu de l’édition 2027"
+    "Organized in collaboration with": {
+      "de": "Organisiert in Zusammenarbeit mit",
+      "es": "Organizado en colaboración con",
+      "it": "Organizzato in collaborazione con",
+      "fr": "Organisé en collaboration avec"
     },
     "Terms & privacy": {
       "de": "Bedingungen und Datenschutz",
