@@ -928,6 +928,12 @@
       "es": "Compra tu entrada para la masterclass de bachata dominicana de 90 minutos",
       "it": "Prendi il biglietto per la masterclass di bachata dominicana di 90 minuti",
       "fr": "Prends ton billet pour la masterclass de bachata dominicaine de 1 h 30"
+    },
+    "Book your pass": {
+      "de": "Pass buchen",
+      "es": "Reserva tu pase",
+      "it": "Prenota il tuo pass",
+      "fr": "Réserve ton pass"
     }
   }
 }

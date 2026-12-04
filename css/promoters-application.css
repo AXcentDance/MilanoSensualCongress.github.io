@@ -114,8 +114,8 @@ body.edition-2027 .promoters-application :is(input, select, textarea, button, a)
   .promoters-application-heading p { max-width: 290px; }
 }
 @media (max-width: 600px) {
-  body.scene-ambassadors .promoters-hero { grid-template-columns: 1fr; gap: 26px; padding: 34px 6% 32px; }
-  body.scene-ambassadors .promoters-hero h1 { font-size: clamp(56px, 13.4vw, 78px); margin-bottom: 16px; }
+  body.scene-ambassadors .promoters-hero { grid-template-columns: minmax(0, 1fr); gap: 26px; padding: 34px 6% 32px; }
+  body.scene-ambassadors .promoters-hero h1 { font-size: clamp(40px, 13.4vw, 78px); margin-bottom: 16px; }
   body.scene-ambassadors .promoters-lead { font-size: 29px; }
   body.scene-ambassadors .promoters-deck { max-width: 100%; margin-bottom: 18px; }
   body.scene-ambassadors .promoters-note { font-size: 11px; }

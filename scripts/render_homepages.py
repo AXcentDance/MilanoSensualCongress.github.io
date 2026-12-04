@@ -30,7 +30,7 @@ def language_menu(lang, label):
         current = ' aria-current="page"' if code == lang else ''
         options.append(f'<li><a href="{page_url_path(file)}" lang="{code}" hreflang="{code}"{current}>{name(code)}</a></li>')
     return ('<!-- home-languages:start --><details class="home-languages"><summary>'
-            f'<span class="sr-only">{escape(label)} · </span>{name(lang)}</summary>\n'
+            f'<span class="sr-only">{escape(label)} · </span><span><span class="language-code">{lang.upper()} · </span>{NAMES[lang]}</span></summary>\n'
             '<ul>\n' + '\n'.join(options) + '\n</ul></details><!-- home-languages:end -->')
 
 

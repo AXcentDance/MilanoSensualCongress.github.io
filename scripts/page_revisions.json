@@ -36,13 +36,17 @@
       "fingerprint": "4bee91ab4423205f82268796d090889e8ee077e8373f10c757a1e7d267971d3c",
       "lastmod": "2026-12-04T13:34:03+00:00"
     },
+    "de/botschafter.html": {
+      "fingerprint": "40c3be0ae38f09676a1e44a1b91ee32059be27c06b56231871932eb4fb91a3ce",
+      "lastmod": "2026-12-04T19:25:48+00:00"
+    },
     "de/dominikanische-bachata-masterclass.html": {
       "fingerprint": "cadd499a72034c96953d695f0361ae05c512458d3bd251f9dcfd7b721dac4f5d",
       "lastmod": "2026-12-04T13:34:03+00:00"
     },
     "de/index.html": {
-      "fingerprint": "8e1dc503f2861275c63ad94a1aa9f55fadd7f95f374c692aaed1329f2ad91a9c",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "d329900acb27ec4a0c1f4e4f1f9fd0530f51cc3446645b9045ebd4256a80fa1f",
+      "lastmod": "2026-12-04T19:23:34+00:00"
     },
     "de/kontakt.html": {
       "fingerprint": "3195e0f0ec9080c18385951bc50ab85ccceabea0362f638a1cb41af42c32f21f",
@@ -60,9 +64,13 @@
       "fingerprint": "26a6163d1eb36e53d44312f7a689700c5c99b8e611ca567530eff04d4cb4a79f",
       "lastmod": "2026-12-04T13:34:03+00:00"
     },
+    "es/embajadores.html": {
+      "fingerprint": "25a427130404608ada837b88e976f1ef670bcb25394baa8678665ea0c85d9de4",
+      "lastmod": "2026-12-04T19:25:48+00:00"
+    },
     "es/index.html": {
-      "fingerprint": "6afc17090cab1132c8b68e0c00d040b0b1e7a45d5a479f319d9c80db0a72ef22",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "6cdc53911d313f0ac9ec11dd9367fc006e96a44862ff19aa7feac7c2080abdc2",
+      "lastmod": "2026-12-04T19:23:34+00:00"
     },
     "es/masterclass-bachata-dominicana.html": {
       "fingerprint": "f88ad4d41fb4be7b792c7937e2e6e1fa5124a56f56cc5ea1b37f015def3eeb72",
@@ -84,13 +92,17 @@
       "fingerprint": "ba0d8a407fa7e77edd2ea55641de2394616a5c816f18ac24ffafccbf3bccccef",
       "lastmod": "2026-12-04T11:25:08+00:00"
     },
+    "fr/ambassadeurs.html": {
+      "fingerprint": "50b8edbf48376e0355508321930186de35e91429dd9efd5c77d3327f31e3e7a0",
+      "lastmod": "2026-12-04T19:25:48+00:00"
+    },
     "fr/contact.html": {
       "fingerprint": "53152c09b1f6ca01bd555e126da091aad005d7e9667ea81368832ceb592dbcf6",
       "lastmod": "2026-12-04T13:34:03+00:00"
     },
     "fr/index.html": {
-      "fingerprint": "84d589ef8e5acf785419d7dbc6662b3f58763aebfe8c905f48657c8edb3d1cc4",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "bd407837f789a1163da42ec81536b9a09d3e4eb41b53f9949d9f9636fe559bf8",
+      "lastmod": "2026-12-04T19:23:34+00:00"
     },
     "fr/masterclass-bachata-dominicaine.html": {
       "fingerprint": "997f6efcefcc601ebef0e1514b3c0a26360c1139a0cf9366e738bfc478004f6d",
@@ -113,8 +125,8 @@
       "lastmod": "2026-12-04T11:25:08+00:00"
     },
     "index.html": {
-      "fingerprint": "20c2fdbf9805de369d0c85edb5d3c7a015b7188a46158271bfd28b3987c98166",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "895fd762a5e88e1d091b69b4ea1ab0053a54af8541de9e356936de62ce264240",
+      "lastmod": "2026-12-04T19:23:34+00:00"
     },
     "it/BookHotel.html": {
       "fingerprint": "fcb680cff4529120162049d0670c49aaa60c318723a1de55792bf43aeb43b21e",
@@ -145,8 +157,8 @@
       "lastmod": "2026-12-04T11:25:08+00:00"
     },
     "it/index.html": {
-      "fingerprint": "0ea2c99a4560fc16730fe1cf9cfc3d9b364225e7de0aed06cd0a5a0bf690bd65",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "7ad4a9840bd23165b9c793ec461362f521803ada37f6c7c9b3fa98f720779ec7",
+      "lastmod": "2026-12-04T19:23:34+00:00"
     },
     "it/jacknjill.html": {
       "fingerprint": "7370ba85bb4be6db4023e2bf2b977dfaa2fa4bba0111971427553713a3fd98d8",
@@ -273,8 +285,8 @@
       "lastmod": "2026-12-04T11:25:08+00:00"
     },
     "it/promoters.html": {
-      "fingerprint": "4c35f619c4c99c6ff04934863ad1eb10cb708ba615e65a1f208c2010fdeb2b09",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "947880dcfd753242566faabe4e70fcc1aff6d015490bdef996d3a0248e759ab7",
+      "lastmod": "2026-12-04T19:23:34+00:00"
     },
     "it/terms.html": {
       "fingerprint": "095a1e8ddcb6c80614e6a6c8537d14944d84d2cc21b0ddaf9b9f4d9f51d939ff",
@@ -389,8 +401,8 @@
       "lastmod": "2026-12-04T11:25:08+00:00"
     },
     "promoters.html": {
-      "fingerprint": "efbf5fad95d922c3a42f1c01b29f120cc58c259356063e2f133db829eab356cd",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "333616ca14ca3269c8ad72ab0d3afc1290c034f4e618acc77b9ac938819cbe7a",
+      "lastmod": "2026-12-04T19:23:34+00:00"
     },
     "schedule.html": {
       "fingerprint": "3e7851a421ace341e6e31e1ac26d421a61bfb836408015c8cf5c0f282e554dc5",

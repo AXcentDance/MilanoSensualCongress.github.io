@@ -11,8 +11,10 @@ async function requiredFields(page) {
     await page.locator('#promoter-' + name).fill(value);
 }
 
-for (const path of ['/promoters','/it/promoters']) {
-  const italian = path.startsWith('/it/');
+const pages = {en:'/promoters', de:'/de/botschafter', es:'/es/embajadores', it:'/it/promoters', fr:'/fr/ambassadeurs'};
+for (const [language, path] of Object.entries(pages)) {
+  const receiptLanguage = language === 'it' ? 'it' : 'en';
+  const localeFields = language === receiptLanguage ? {} : {applicationLanguage: language};
   test(path + ': application includes all fields and confirms a matching receipt', async ({page}, testInfo) => {
     let request;
     await page.route(endpoint, route => {
@@ -44,10 +46,10 @@ for (const path of ['/promoters','/it/promoters']) {
     await page.locator('#promoter-message').fill('Local classes.\nSchool events.');
     const submit = page.locator('.promoters-application-submit');
     await submit.click();
-    await expect(page.getByRole('status')).toContainText(italian ? 'Abbiamo ricevuto' : 'We received');
+    await expect(page.getByRole('status')).toHaveText(await page.locator('form[data-application-form]').getAttribute('data-success'));
     await expect(submit).toBeDisabled();
     expect(request).toEqual({name:'Alex & Test',phone:'+00123',country:'Italy',city:'Milano',role:'teacher',
-      community:'Dance School',message:'Local classes.\nSchool events.',website:'',language:italian ? 'it':'en',
+      community:'Dance School',message:'Local classes.\nSchool events.',website:'',language:receiptLanguage,...localeFields,
       response:'json',submissionId:expect.stringMatching(/^[0-9a-f-]{36}$/)});
   });
 
@@ -71,7 +73,7 @@ for (const path of ['/promoters','/it/promoters']) {
     expect(posts).toHaveLength(0);
     await phone.fill('+00123');
     await submit.click();
-    await expect(page.getByRole('status')).toContainText(italian ? 'Invio non confermato' : 'could not confirm');
+    await expect(page.getByRole('status')).toHaveText(await page.locator('form[data-application-form]').getAttribute('data-error'));
     await expect(phone).toHaveValue('+00123');
     await submit.click();
     await expect(submit).toBeDisabled();
@@ -80,8 +82,8 @@ for (const path of ['/promoters','/it/promoters']) {
     for (const name of ['role','community','message']) expect(posts[1].get(name)).toBe('');
   });
 
-  test(path + ': native form submits all details without JavaScript', async ({browser}) => {
-    const context = await browser.newContext({javaScriptEnabled:false,baseURL:'http://127.0.0.1:4173'});
+  test(path + ': native form submits all details without JavaScript', async ({browser, baseURL}) => {
+    const context = await browser.newContext({javaScriptEnabled:false,baseURL});
     try {
       await context.route('https://**/*', route => route.abort());
       const page = await context.newPage();
@@ -95,7 +97,8 @@ for (const path of ['/promoters','/it/promoters']) {
       await page.locator('.promoters-application-submit').press('Enter');
       await expect(page.locator('body')).toContainText('Received');
       expect(request.get('phone')).toBe('+00123');
-      expect(request.get('language')).toBe(italian ? 'it':'en');
+      expect(request.get('language')).toBe(receiptLanguage);
+      if (language !== receiptLanguage) expect(request.get('applicationLanguage')).toBe(language);
     } finally { await context.close(); }
   });
 }

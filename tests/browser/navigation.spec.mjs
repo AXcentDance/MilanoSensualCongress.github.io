@@ -1,12 +1,16 @@
 import { test, expect } from '@playwright/test';
 
 const languages = { en: 'English', de: 'Deutsch', es: 'Español', it: 'Italiano', fr: 'Français' };
-const paths = Object.keys(languages).map(lang => lang === 'en' ? '/' : '/' + lang + '/');
+const homepages = Object.fromEntries(Object.keys(languages).map(lang => [lang, lang === 'en' ? '/' : '/' + lang + '/']));
+const pages = Object.entries(homepages).map(([language, path]) => ({ language, path, destinations: homepages }));
+const ambassadors = { en: '/promoters', de: '/de/botschafter', es: '/es/embajadores', it: '/it/promoters', fr: '/fr/ambassadeurs' };
+for (const [language, path] of Object.entries(ambassadors)) pages.push({ language, path, destinations: ambassadors });
 
-for (const [index, path] of paths.entries()) {
-  const language = Object.keys(languages)[index];
+for (const { language, path, destinations } of pages) {
+  const isHome = path === homepages[language];
+  const codes = Object.keys(destinations);
   for (const javaScriptEnabled of [true, false]) {
-    test(path + ': homepage language navigation with JavaScript ' + (javaScriptEnabled ? 'enabled' : 'disabled'), async ({ browser, baseURL }, info) => {
+    test(path + (isHome ? ': homepage' : ': ambassador') + ' language navigation with JavaScript ' + (javaScriptEnabled ? 'enabled' : 'disabled'), async ({ browser, baseURL }, info) => {
       const context = await browser.newContext({
         javaScriptEnabled, viewport: info.project.use.viewport,
         locale: language === 'en' ? 'fr-FR' : 'en-US'
@@ -19,21 +23,28 @@ for (const [index, path] of paths.entries()) {
         await expect(page).toHaveURL(baseURL + path);
         await expect(page.locator('html')).toHaveAttribute('lang', language);
         const home = page.locator('nav .e27-brand');
-        await expect(home).toHaveAttribute('href', path);
+        await expect(home).toHaveAttribute('href', homepages[language]);
         await expect(home).toHaveAccessibleName(/Milano Sensual Congress.*2027/);
-        await home.focus();
-        await page.keyboard.press('Enter');
-        await expect(page.locator('h1')).toBeVisible();
+        if (isHome) {
+          await home.focus();
+          await page.keyboard.press('Enter');
+          await expect(page.locator('h1')).toBeVisible();
+        }
 
-        const menu = page.locator('.home-languages');
+        const nav = page.locator('nav.e27-nav');
+        const booking = nav.locator('.e27-nav-cta');
+        await expect(booking).toHaveAttribute('href', 'https://lasalsadelbaile.com/MSC2027');
+        await expect(nav.getByRole('link')).toHaveCount(2);
+        await expect(booking).toBeInViewport();
+        const menu = nav.locator('.home-languages');
         const toggle = menu.locator('summary');
         await expect(toggle).toContainText(languages[language]);
         await toggle.focus();
         await page.keyboard.press('Enter');
         await expect(menu).toHaveAttribute('open', '');
         const links = menu.locator('a');
-        await expect(links).toHaveText(Object.entries(languages).map(([code, name]) => code.toUpperCase() + ' · ' + name));
-        expect(await links.evaluateAll(items => items.map(a => a.getAttribute('href')))).toEqual(paths);
+        await expect(links).toHaveText(codes.map(code => code.toUpperCase() + ' · ' + languages[code]));
+        expect(await links.evaluateAll(items => items.map(a => a.getAttribute('href')))).toEqual(Object.values(destinations));
         await expect(menu.locator('[aria-current="page"]')).toHaveAttribute('lang', language);
         const bounds = await menu.locator('ul').boundingBox();
         expect(bounds.x).toBeGreaterThanOrEqual(0);
@@ -44,11 +55,11 @@ for (const [index, path] of paths.entries()) {
           await expect(toggle).toBeFocused();
           await toggle.click();
         }
-        const next = (index + 1) % paths.length;
+        const next = (codes.indexOf(language) + 1) % codes.length;
         await links.nth(next).focus();
         await page.keyboard.press('Enter');
-        await expect(page).toHaveURL(baseURL + paths[next]);
-        await expect(page.locator('html')).toHaveAttribute('lang', Object.keys(languages)[next]);
+        await expect(page).toHaveURL(baseURL + destinations[codes[next]]);
+        await expect(page.locator('html')).toHaveAttribute('lang', codes[next]);
       } finally {
         await context.close();
       }

@@ -1,6 +1,6 @@
 # Milano Sensual Congress 2027 - Full Site Documentation
 # Generated from the public website; do not edit directly.
-# Total Pages: 102
+# Total Pages: 105
 
 Confirmed 2027 edition: November 19-21, 2027 at Devero Hotel, Cavenago di Brianza (MB), Italy.
 Confirmed 2027 headliners: Gero y Migle, Nacho y Silvia, David y Ines, Agustin y Alba, Miguel y Sunsire, Cristian y Gabriella, Klau y Ros, Pablo y Raquel, Luis y Andrea, Aitor y Sara. Supporting artists and the complete programme remain unannounced.
@@ -3941,6 +3941,68 @@ Alle Masterclasses
 
 ---
 
+## Page: Werde Botschafter | Milano Sensual Congress 2027 (https://milanosensualcongress.com/de/botschafter)
+Description: Werde Botschafter für den Milano Sensual Congress 2027. Erhalte besondere Rabatte, einen personalisierten Flyer und weitere Vorteile.
+
+Werde Botschafter | Milano Sensual Congress 2027
+
+Zum Inhalt springen
+
+Werde
+Bot
+schaf
+ter
+
+Werde Botschafter für unseren internationalen Kongress. Du erhältst besondere Rabatte, einen personalisierten Flyer und weitere Vorteile.
+
+Mach mit
+↗
+
+Für Lehrkräfte, Veranstaltende und Content Creator.
+
+Mach mit.
+Erzähl uns von deiner Erfahrung und wie du mit uns zusammenarbeiten möchtest.
+
+Vor- und Nachname
+*
+
+Telefon / WhatsApp
+*
+
+Land
+*
+
+Stadt
+*
+
+Deine Rolle
+(optional)
+Bitte wählen
+Promoter
+Lehrkraft
+Tanzschule
+Veranstalter
+Content Creator
+Andere
+
+Schule, Community oder Organisation
+(optional)
+
+Mehr über dich
+(optional)
+
+Bewerbung senden
+↗
+Deine Bewerbung wird in einer privaten Google-Tabelle gespeichert und per E-Mail an das Kongressteam gesendet.
+
+Teile nur Angaben, die für die Zusammenarbeit wichtig sind.
+Datenschutzerklärung
+.
+
+Ⅱ Animationen
+
+---
+
 ## Page: Masterclass für dominikanische Bachata mit Aitor Gomez · Mailand 2027 (https://milanosensualcongress.com/de/dominikanische-bachata-masterclass)
 Description: Aitor Gomez zeigt Grundschritte und Bodenverbindung. Seine 90-minütige Masterclass für dominikanische Bachata beim Milano Sensual Congress 2027 ist nur für Fortgeschrittene.
 
@@ -4355,6 +4417,68 @@ Milán Malpensa (MXP)
 
 ---
 
+## Page: Hazte embajador | Milano Sensual Congress 2027 (https://milanosensualcongress.com/es/embajadores)
+Description: Hazte embajador del Milano Sensual Congress 2027. Recibe descuentos especiales, un cartel personalizado y otras ventajas.
+
+Hazte embajador | Milano Sensual Congress 2027
+
+Saltar al contenido
+
+Hazte
+Emba
+ja
+dor
+
+Colabora con nuestro congreso internacional como embajador. Recibirás descuentos especiales, un cartel personalizado y otras ventajas.
+
+Únete al equipo
+↗
+
+Para docentes, organizadores y creadores de contenido.
+
+Únete al equipo.
+Cuéntanos qué experiencia tienes y cómo te gustaría colaborar.
+
+Nombre completo
+*
+
+Teléfono / WhatsApp
+*
+
+País
+*
+
+Ciudad
+*
+
+Tu función
+(opcional)
+Selecciona una opción
+Promotor
+Docente
+Escuela de baile
+Organizador de eventos
+Creador de contenido
+Otra
+
+Escuela, comunidad u organización
+(opcional)
+
+Más sobre ti
+(opcional)
+
+Enviar solicitud
+↗
+Tu solicitud se guardará en una hoja de cálculo privada de Google y se enviará por correo electrónico al equipo del congreso.
+
+Comparte solo los datos pertinentes para la colaboración.
+Política de privacidad
+.
+
+Ⅱ Animaciones
+
+---
+
 ## Page: Masterclass de bachata dominicana con Aitor Gomez · Milán 2027 (https://milanosensualcongress.com/es/masterclass-bachata-dominicana)
 Description: Estudia los pasos básicos y la conexión con el suelo con Aitor Gomez. Su masterclass de bachata dominicana de 90 minutos en el Milano Sensual Congress 2027 es solo para nivel avanzado.
 
@@ -4612,6 +4736,68 @@ Which airport does the 2027 congress shuttle leave from?
 We offer a shuttle from Milan Malpensa Airport (MXP) to the hotel.
 
 Ⅱ Motion
+
+---
+
+## Page: Deviens ambassadeur | Milano Sensual Congress 2027 (https://milanosensualcongress.com/fr/ambassadeurs)
+Description: Deviens ambassadeur du Milano Sensual Congress 2027. Profite de réductions spéciales, d’une affiche personnalisée et d’autres avantages.
+
+Deviens ambassadeur | Milano Sensual Congress 2027
+
+Aller au contenu
+
+Deviens
+Amba
+ssa
+deur
+
+Représente notre congrès international. Tu bénéficieras de réductions spéciales, d’une affiche personnalisée et d’autres avantages.
+
+Rejoins l’équipe
+↗
+
+Pour les professeurs, les organisateurs et les créateurs de contenu.
+
+Rejoins l’équipe.
+Parle-nous de ton expérience et de la façon dont tu aimerais collaborer.
+
+Nom complet
+*
+
+Téléphone / WhatsApp
+*
+
+Pays
+*
+
+Ville
+*
+
+Ton rôle
+(facultatif)
+Choisis une option
+Promoteur
+Professeur
+École de danse
+Organisateur d’événements
+Créateur de contenu
+Autre
+
+École, communauté ou organisation
+(facultatif)
+
+Quelques mots sur toi
+(facultatif)
+
+Envoyer ma candidature
+↗
+Ta candidature sera enregistrée dans une feuille de calcul Google privée et envoyée par e-mail à l’équipe du congrès.
+
+Partage uniquement les informations utiles à la collaboration.
+Politique de confidentialité
+.
+
+Ⅱ Animations
 
 ---
 

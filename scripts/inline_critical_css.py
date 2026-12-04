@@ -641,10 +641,10 @@ INLINE_SUPPLEMENTS = {
     "it/change-name-ticket.html": ["css/edition-2026-notice.css"],
     "artists.html": ["css/artist-title.css", "css/artist-previews.css"],
     "it/artists.html": ["css/artist-title.css", "css/artist-previews.css"],
-    **{page: ["css/home-premiere.css", "css/home-nations.css", "css/home-learning.css", "css/home-venue.css"]
+    **{page: ["css/booking-header.css", "css/home-premiere.css", "css/home-nations.css", "css/home-learning.css", "css/home-venue.css"]
        for page in HOMEPAGES.values()},
-    "promoters.html": ["css/promoters-application.css"],
-    "it/promoters.html": ["css/promoters-application.css"],
+    **{page: ["css/booking-header.css", "css/promoters-application.css"]
+       for page in ("promoters.html", "de/botschafter.html", "es/embajadores.html", "it/promoters.html", "fr/ambassadeurs.html")},
     "news.html": ["css/edition-journal.css"],
     "it/news.html": ["css/edition-journal.css"],
     "news/bachata-workshop-levels-guide-congress.html": ["css/workshop-levels-guide.css"],

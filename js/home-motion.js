@@ -1,7 +1,5 @@
 /* Homepage interactions respect motion and visibility preferences. */
 (() => {
-  const body = document.body;
-  if (!body.classList.contains('home-premiere')) return;
   const languages = document.querySelector('.home-languages');
   if (languages) {
     document.addEventListener('click', event => {
@@ -14,6 +12,8 @@
       }
     });
   }
+  const body = document.body;
+  if (!body.classList.contains('home-premiere')) return;
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   let paused = false;
   try { paused = sessionStorage.getItem('msc-motion-paused') === 'true'; } catch (_) { /* Storage is optional. */ }

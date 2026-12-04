@@ -45,10 +45,11 @@ for (const entry of sitePages()) {
         .toHaveAttribute('href', organizingCollaborator.url);
     }
     const home = language === 'en' ? '/' : '/' + language + '/';
-    const homeOnlyNav = isHome || ['shuttle.html', 'it/navetta.html'].includes(entry.file);
-    if (homeOnlyNav) {
+    const hasBookingHeader = isHome || /^\/(?:promoters|it\/promoters|de\/botschafter|es\/embajadores|fr\/ambassadeurs)$/.test(entry.path);
+    const homeOnlyNav = ['shuttle.html', 'it/navetta.html'].includes(entry.file);
+    if (hasBookingHeader || homeOnlyNav) {
       await expect(page.locator('nav.e27-nav .e27-brand')).toHaveAttribute('href', home);
-      await expect(page.locator('nav.e27-nav a')).toHaveCount(isHome ? 6 : 1);
+      await expect(page.locator('nav.e27-nav a')).toHaveCount(hasBookingHeader ? 7 : 1);
       await expect(page.locator('nav.e27-nav button')).toHaveCount(0);
     } else {
       const names = /^\/(?:de\/|es\/|it\/|fr\/)?(?:[^/]*masterclass[^/]*|contact|kontakt|contacto)$/.test(entry.path)

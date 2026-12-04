@@ -276,4 +276,4 @@ Vertritt den Milano Sensual Congress weltweit
 
 Bring deine Community nach Mailand. Werde Teil unseres Botschafterteams.
 
-[Jetzt als Botschafter bewerben](https://milanosensualcongress.com/promoters)
+[Jetzt als Botschafter bewerben](https://milanosensualcongress.com/de/botschafter)

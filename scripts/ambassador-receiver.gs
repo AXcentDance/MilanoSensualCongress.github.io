@@ -17,9 +17,17 @@ const CONTACT_RECEIPTS = {
   fr: {success: 'Nous avons bien reçu ton message. Merci !', error: 'Nous n’avons pas pu confirmer la réception de ton message. Reviens au formulaire et réessaie.'}
 };
 
+const APPLICATION_RECEIPTS = {
+  en: ['Application received. Thank you!', 'Submission could not be confirmed. Go back to the form and try again.'],
+  de: ['Bewerbung erhalten. Vielen Dank!', 'Der Eingang konnte nicht bestätigt werden. Geh zurück zum Formular und versuche es erneut.'],
+  es: ['Hemos recibido tu solicitud. ¡Gracias!', 'No se pudo confirmar el envío. Vuelve al formulario e inténtalo de nuevo.'],
+  it: ['Candidatura ricevuta. Grazie!', 'Invio non confermato. Torna al modulo e riprova.'],
+  fr: ['Candidature reçue. Merci !', 'La réception n’a pas pu être confirmée. Reviens au formulaire et réessaie.']
+};
+
 function doGet(event) {
   if (event && event.parameter && event.parameter.form === 'contact') return json_({service:'msc-contact-2027', languages:Object.keys(CONTACT_RECEIPTS)});
-  return json_({service:'msc-ambassadors-2027'});
+  return json_({service:'msc-ambassadors-2027', languages:Object.keys(APPLICATION_RECEIPTS)});
 }
 
 function doPost(event) {
@@ -56,11 +64,10 @@ function doPost(event) {
       ? CONTACT_RECEIPTS[p.language] : CONTACT_RECEIPTS.en;
     return ContentService.createTextOutput(ok ? copy.success : copy.error);
   }
-  const italian = p.language === 'it';
-  const message = ok
-    ? (italian ? 'Candidatura ricevuta. Grazie!' : 'Application received. Thank you!')
-    : (italian ? 'Invio non confermato. Torna al modulo e riprova.' : 'Submission could not be confirmed. Go back to the form and try again.');
-  return ContentService.createTextOutput(message);
+  const locale = p.applicationLanguage || p.language;
+  const copy = Object.prototype.hasOwnProperty.call(APPLICATION_RECEIPTS, locale)
+    ? APPLICATION_RECEIPTS[locale] : APPLICATION_RECEIPTS.en;
+  return ContentService.createTextOutput(copy[ok ? 0 : 1]);
 }
 
 function applicationValues_(p) {
@@ -72,7 +79,9 @@ function applicationValues_(p) {
     if (controls.test(value)) throw Error('Invalid text');
     return value;
   });
-  if (!['en','it'].includes(values[7])) throw Error('Invalid language');
+  const locale = p.applicationLanguage || values[7];
+  if (!Object.prototype.hasOwnProperty.call(APPLICATION_RECEIPTS, locale)) throw Error('Invalid language');
+  values[7] = locale;
   if (values[4]) {
     if (!Object.prototype.hasOwnProperty.call(APPLICATION_ROLES, values[4])) throw Error('Invalid role');
     values[4] = APPLICATION_ROLES[values[4]];

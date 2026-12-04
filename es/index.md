@@ -276,4 +276,4 @@ Representa al Milano Sensual Congress en todo el mundo
 
 Trae a tu comunidad a Milán. Únete a nuestro equipo de embajadores.
 
-[Quiero ser embajador](https://milanosensualcongress.com/promoters)
+[Quiero ser embajador](https://milanosensualcongress.com/es/embajadores)
