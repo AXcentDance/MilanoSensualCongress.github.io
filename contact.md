@@ -6,19 +6,11 @@ Have questions about Milano Sensual Congress? Contact our team for support regar
 
 Canonical: https://milanosensualcongress.com/contact
 
-REAL PEOPLE. REAL CONVERSATIONS.
-
 A question? An idea? We’re here.
 
 02 / THE RIGHT CHANNEL
 
 ### Or find us here.
-
-#### WHATSAPP
-
-Questions about the congress, proposals and collaborations.
-
-[Open the chat](https://wa.me/41799668481)
 
 #### INSTAGRAM
 
@@ -36,9 +28,7 @@ For a room reservation, contact the dedicated booking team.
 
 ### Over to you.
 
-Write here. Continue on WhatsApp.
-
-[Italiano / Español Chat on WhatsApp](https://wa.me/393333935911)[English Chat on WhatsApp](https://wa.me/41799668481)
+We’ll reply by email.
 
 STAY CONNECTED
 
@@ -66,13 +56,13 @@ Plus Code: HCJ8+3J Cavenago di Brianza
 
 [Get directions →](https://maps.app.goo.gl/HfGs2SmXuRViiYDq5)
 
-**2026 reference details.** 2027 is confirmed for 19–21 November at Devero Hotel. Sales will be announced.
+**2026 reference details.** The 2027 congress takes place at Devero Hotel from 19 to 21 November.
 
 #### Frequently Asked Questions
 
 **How can I contact the organizers?**
 
-You can contact us directly via WhatsApp in Italian, Spanish, or English for any specific inquiries not covered on this website.
+Use the contact form to write to us in Italian, Spanish or English. We’ll reply by email.
 
 **Where exactly is the event located?**
 

@@ -60,7 +60,7 @@ BILLETS 2027
 
 Les trois formules sont confirmées. Les tarifs, horaires, places disponibles et conditions de pass seront annoncés ultérieurement. Pour toute question sur les masterclasses, contacte l’équipe du congrès.
 
-[Contacte-nous](https://milanosensualcongress.com/contact)[Découvre le programme](https://milanosensualcongress.com/program)
+[Contacte-nous](https://milanosensualcongress.com/fr/contact)[Découvre le programme](https://milanosensualcongress.com/program)
 
 TES QUESTIONS
 

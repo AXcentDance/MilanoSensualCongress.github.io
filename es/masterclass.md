@@ -60,7 +60,7 @@ ENTRADAS DE 2027
 
 Las tres opciones están confirmadas. Los precios, horarios, plazas y requisitos de pase se anunciarán más adelante. Si tienes preguntas sobre las masterclasses, ponte en contacto con el equipo del congreso.
 
-[Contacta con nosotros](https://milanosensualcongress.com/contact)[Explora el programa](https://milanosensualcongress.com/program)
+[Contacta con nosotros](https://milanosensualcongress.com/es/contacto)[Explora el programa](https://milanosensualcongress.com/program)
 
 TUS PREGUNTAS
 

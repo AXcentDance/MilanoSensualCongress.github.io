@@ -1,6 +1,6 @@
 # Milano Sensual Congress 2027 - Full Site Documentation
 # Generated from the public website; do not edit directly.
-# Total Pages: 99
+# Total Pages: 102
 
 Confirmed 2027 edition: November 19-21, 2027 at Devero Hotel, Cavenago di Brianza (MB), Italy.
 Confirmed 2027 headliners: Gero y Migle, Nacho y Silvia, David y Ines, Agustin y Alba, Miguel y Sunsire, Cristian y Gabriella, Klau y Ros, Pablo y Raquel, Luis y Andrea, Aitor y Sara. Supporting artists and the complete programme remain unannounced.
@@ -2927,7 +2927,6 @@ Contact Us | Milano Sensual Congress - International Bachata Support
 
 Skip to content
 
-REAL PEOPLE. REAL CONVERSATIONS.
 Say
 ciao.
 A question? An idea? We’re here.
@@ -2938,11 +2937,6 @@ hello!
 02 / THE RIGHT CHANNEL
 
 Or find us here.
-
-WHATSAPP
-Questions about the congress, proposals and collaborations.
-Open the chat
-↗
 
 INSTAGRAM
 Send us a message on our official profile.
@@ -2958,10 +2952,13 @@ info@oltreilviaggio.net
 
 Over to you.
 
-Write here. Continue on WhatsApp.
+We’ll reply by email.
 
 Your name
 (optional)
+
+Your email
+*
 
 What is it about?
 A question about the congress
@@ -2974,18 +2971,9 @@ Artists & show proposals
 Your message
 *
 
-Continue in WhatsApp
-↗
+Send message
 
-Your message will open in WhatsApp. Nothing is sent until you send it in the chat.
-
- Italiano / Español
-
-Chat on WhatsApp
-
- English
-
-Chat on WhatsApp
+Your message goes to the congress team by email and is saved in a private Google Sheet.
 
 STAY CONNECTED
 Keep the connection.
@@ -3019,14 +3007,13 @@ Get directions →
 
 2026
 2026 reference details.
- 2027 is confirmed for 19–21 November at Devero Hotel. Sales will be announced.
+ The 2027 congress takes place at Devero Hotel from 19 to 21 November.
 
 Frequently Asked Questions
 
  How can I contact the organizers?
 
-You can contact us directly via WhatsApp in Italian,
- Spanish, or English for any specific inquiries not covered on this website.
+Use the contact form to write to us in Italian, Spanish or English. We’ll reply by email.
 
  Where exactly is the event located?
 
@@ -3063,37 +3050,158 @@ Milan Malpensa (MXP)
 
 ---
 
-## Page: Contattaci | Milano Sensual Congress 2026 (https://milanosensualcongress.com/it/contact)
-Description: Contatta il team del Milano Sensual Congress. Hai domande su biglietti, hotel o programma? Siamo qui per aiutarti.
+## Page: Contact | Milano Sensual Congress – Congrès international de bachata (https://milanosensualcongress.com/fr/contact)
+Description: Tu as une question sur le Milano Sensual Congress ? Écris-nous pour obtenir des renseignements sur les billets, les réservations d’hôtel ou le congrès.
 
-Contattaci | Milano Sensual Congress 2026
+Contact | Milano Sensual Congress – Congrès international de bachata
+
+Aller au contenu
+
+Dis
+ciao.
+Une question ? Une idée ? On est là.
+ciao!
+salut !
+✳
+
+02 / AUTRES CONTACTS
+
+Tu peux aussi nous trouver ici.
+
+INSTAGRAM
+Écris-nous sur notre compte officiel.
+@milanosensualcongress
+↗
+
+RÉSERVATIONS D’HÔTEL
+Pour réserver une chambre, contacte l’équipe de réservation.
+info@oltreilviaggio.net
+↗
+
+01 / UN MESSAGE
+
+À toi la parole.
+
+Nous te répondrons par e-mail.
+
+Ton nom
+(facultatif)
+
+Ton adresse e-mail
+*
+
+De quoi s’agit-il ?
+Une question sur le congrès
+Billets et pass
+Hôtels et transport
+Écoles de danse et groupes
+Promotion et partenariats
+Artistes et propositions de spectacles
+
+Ton message
+*
+
+Envoyer le message
+
+L’équipe du congrès reçoit ton message par e-mail et le conserve dans une feuille de calcul Google privée.
+
+GARDONS LE CONTACT
+Restons en contact.
+La musique s’arrête. La communauté reste.
+
+01 / INSTAGRAM
+Instagram
+Artistes, temps forts et actualités du congrès.
+Suivre le congrès
+↗
+
+02 / WHATSAPP
+WhatsApp
+Actualités et annonces dans la communauté officielle.
+Rejoindre la communauté
+↗
+
+Tu cherches une réponse rapide ?
+Retrouve les infos pratiques pour organiser ton week-end.
+Questions fréquentes →
+Billets et pass →
+
+NOTRE LIEU DE RENDEZ-VOUS
+Devero Hotel
+Largo J. F. Kennedy 1
+20873 Cavenago di Brianza MB, Italie
+Plus Code: HCJ8+3J Cavenago di Brianza
+deverohotel.it ↗
++39 02 9533 5412 (réception)
+Itinéraire →
+
+2026
+Informations sur l’édition 2026.
+ Le congrès 2027 aura lieu du 19 au 21 novembre au Devero Hotel.
+
+Questions fréquentes
+
+ Comment contacter l’équipe du congrès ?
+
+Tu peux nous écrire en italien, en espagnol ou en anglais via le formulaire de contact. Nous te répondrons par e-mail.
+
+ Où se déroule exactement le congrès ?
+
+Le congrès se déroule entièrement au
+Devero
+ Hotel
+ à Cavenago di Brianza. Cet hôtel quatre étoiles accueille tous les ateliers, les après-midi dansants et les soirées.
+
+ Comment acheter mes billets ?
+
+Les billets sont disponibles auprès de notre partenaire officiel
+
+Lasalsadelbaile.com
+. Tu peux accéder à la billetterie depuis la page des billets.
+
+ Quel est l’aéroport le plus proche ?
+
+Trois aéroports desservent le site.
+•
+Milan-Linate (LIN)
+ est le plus proche (environ 20 minutes).
+•
+Milan-Bergame Orio al Serio (BGY)
+
+ se trouve à environ 25 minutes.
+•
+Milan-Malpensa (MXP)
+ se trouve à environ 45 à 50 minutes.
+
+Ⅱ Animations
+
+---
+
+## Page: Contatti | Milano Sensual Congress – Congresso internazionale di bachata (https://milanosensualcongress.com/it/contact)
+Description: Hai domande sul Milano Sensual Congress? Scrivici per informazioni sui biglietti, sulle prenotazioni alberghiere o sul congresso.
+
+Contatti | Milano Sensual Congress – Congresso internazionale di bachata
 
 Vai al contenuto
 
-PERSONE VERE. CONVERSAZIONI VERE.
-Dì
+Di’
 ciao.
 Una domanda? Un’idea? Ci siamo.
 ciao!
-hello!
+ciao!
 ✳
 
 02 / IL CANALE GIUSTO
 
 Oppure ci trovi qui.
 
-WHATSAPP
-Domande sul congresso, proposte e collaborazioni.
-Apri la chat
-↗
-
 INSTAGRAM
-Scrivici un messaggio sul profilo ufficiale.
+Scrivici sul nostro profilo ufficiale.
 @milanosensualcongress
 ↗
 
 ASSISTENZA HOTEL
-Per una prenotazione alberghiera, contatta il servizio dedicato.
+Per prenotare una camera, contatta il team dedicato alle prenotazioni.
 info@oltreilviaggio.net
 ↗
 
@@ -3101,34 +3209,28 @@ info@oltreilviaggio.net
 
 A te la parola.
 
-Scrivi qui. Continuiamo su WhatsApp.
+Ti risponderemo via email.
 
 Il tuo nome
 (facoltativo)
+
+La tua email
+*
 
 Di cosa vuoi parlare?
 Una domanda sul congresso
 Biglietti e pass
 Hotel e viaggio
-Scuole e gruppi
+Scuole di ballo e gruppi
 Promoter e collaborazioni
-Artisti e show
+Artisti e proposte di spettacolo
 
 Il tuo messaggio
 *
 
-Continua su WhatsApp
-↗
+Invia messaggio
 
-Il messaggio si aprirà in WhatsApp. Non sarà inviato finché non lo invierai tu dalla chat.
-
- Italiano / Español
-
-Chatta su WhatsApp
-
- English
-
-Chatta su WhatsApp
+Il team del congresso riceve il tuo messaggio via email e lo salva in un foglio Google privato.
 
 RESTIAMO IN CONTATTO
 Restiamo in contatto.
@@ -3162,46 +3264,41 @@ Indicazioni stradali →
 
 2026
 Dettagli di riferimento 2026.
- Il 2027 è confermato dal 19 al 21 novembre al Devero Hotel. Le vendite saranno annunciate.
+ Il congresso 2027 si terrà dal 19 al 21 novembre al Devero Hotel.
 
-Domande Frequenti
+Domande frequenti
 
  Come posso contattare gli organizzatori?
 
-Puoi contattarci direttamente tramite WhatsApp in italiano,
- spagnolo o inglese per qualsiasi richiesta specifica non coperta su questo sito web.
+Puoi scriverci in italiano, spagnolo o inglese tramite il modulo di contatto. Ti risponderemo via email.
 
- Dove si trova esattamente l'evento?
+ Dove si svolge esattamente l’evento?
 
-L'evento si svolge interamente presso il
+L’evento si svolge interamente al
 Devero
  Hotel
- a Cavenago di Brianza. Questa esclusiva location a 4 stelle ospita tutti i workshop, i
- social diurni e le feste serali.
+ di Cavenago di Brianza. Questo hotel a quattro stelle ospita tutti i workshop, i social diurni e le feste serali.
 
  Come posso acquistare i biglietti?
 
-I biglietti sono disponibili tramite il nostro partner
- ufficiale
+I biglietti sono disponibili tramite il nostro partner ufficiale
+
 Lasalsadelbaile.com
-. Puoi accedere direttamente alla pagina di acquisto tramite
- il link "Biglietti" nel nostro menu di navigazione.
+. Puoi accedere all’acquisto dalla pagina dei biglietti.
 
- Qual è l'aeroporto più vicino?
+ Qual è l’aeroporto più vicino?
 
-La sede è strategicamente posizionata.
+L’hotel è ben collegato con tre aeroporti.
 •
-Milano
- Linate (LIN)
+Milano Linate (LIN)
  è il più vicino (circa 20 minuti).
 •
-Milano Bergamo Orio al Serio
- (BGY)
- è molto comodo (circa 25 minuti).
+Milano Bergamo Orio al Serio (BGY)
+
+ dista circa 25 minuti.
 •
 Milano Malpensa (MXP)
- dista circa
- 45-50 minuti.
+ dista circa 45–50 minuti.
 
 Ⅱ Animazioni
 
@@ -3892,6 +3989,133 @@ Alle Masterclasses
 
 ---
 
+## Page: Kontakt | Milano Sensual Congress – Internationaler Bachata-Kongress (https://milanosensualcongress.com/de/kontakt)
+Description: Du hast Fragen zum Milano Sensual Congress? Schreib uns, wenn du Hilfe zu Tickets, Hotelbuchungen oder zum Kongress brauchst.
+
+Kontakt | Milano Sensual Congress – Internationaler Bachata-Kongress
+
+Zum Inhalt springen
+
+Sag
+ciao.
+Eine Frage? Eine Idee? Wir sind für dich da.
+ciao!
+hallo!
+✳
+
+02 / WEITERE KONTAKTE
+
+Hier erreichst du uns auch.
+
+INSTAGRAM
+Schreib uns über unser offizielles Profil.
+@milanosensualcongress
+↗
+
+HOTELBUCHUNG
+Für Zimmerreservierungen wende dich an das Buchungsteam.
+info@oltreilviaggio.net
+↗
+
+01 / EINE NACHRICHT
+
+Du bist dran.
+
+Wir antworten dir per E-Mail.
+
+Dein Name
+(optional)
+
+Deine E-Mail-Adresse
+*
+
+Worum geht es?
+Eine Frage zum Kongress
+Tickets und Pässe
+Hotels und Anreise
+Tanzschulen und Gruppen
+Promotion und Kooperationen
+Künstler und Showvorschläge
+
+Deine Nachricht
+*
+
+Nachricht senden
+
+Das Kongressteam erhält deine Nachricht per E-Mail und speichert sie in einer privaten Google-Tabelle.
+
+BLEIB IN KONTAKT
+Wir sehen uns online.
+Die Musik hört auf. Die Community bleibt.
+
+01 / INSTAGRAM
+Instagram
+Künstler, Eindrücke und Neuigkeiten vom Kongress.
+Folge dem Kongress
+↗
+
+02 / WHATSAPP
+WhatsApp
+Neuigkeiten und Updates in der offiziellen Community.
+Community beitreten
+↗
+
+Suchst du eine schnelle Antwort?
+Hier findest du praktische Infos für deine Wochenendplanung.
+Häufige Fragen →
+Tickets und Pässe →
+
+UNSER TREFFPUNKT
+Devero Hotel
+Largo J. F. Kennedy 1
+20873 Cavenago di Brianza MB, Italien
+Plus Code: HCJ8+3J Cavenago di Brianza
+deverohotel.it ↗
++39 02 9533 5412 (Rezeption)
+Route planen →
+
+2026
+Angaben zur Ausgabe 2026.
+ Der Kongress 2027 findet vom 19. bis 21. November im Devero Hotel statt.
+
+Häufige Fragen
+
+ Wie erreiche ich das Organisationsteam?
+
+Über das Kontaktformular kannst du uns auf Italienisch, Spanisch oder Englisch schreiben. Wir antworten per E-Mail.
+
+ Wo genau findet der Kongress statt?
+
+Der gesamte Kongress findet im
+Devero
+ Hotel
+ in Cavenago di Brianza statt. Im Vier-Sterne-Hotel finden alle Workshops, Socials am Tag und Partys am Abend statt.
+
+ Wie kaufe ich Tickets?
+
+Tickets erhältst du über unseren offiziellen Partner
+
+Lasalsadelbaile.com
+. Über die Ticketseite gelangst du direkt zur Buchung.
+
+ Welcher Flughafen liegt am nächsten?
+
+Vom Hotel aus sind drei Flughäfen gut erreichbar.
+•
+Mailand-Linate (LIN)
+ liegt am nächsten (ca. 20 Minuten).
+•
+Mailand-Bergamo Orio al Serio (BGY)
+
+ ist etwa 25 Minuten entfernt.
+•
+Mailand-Malpensa (MXP)
+ ist etwa 45 bis 50 Minuten entfernt.
+
+Ⅱ Animationen
+
+---
+
 ## Page: Bachata-Masterclasses 2027 · Milano Sensual Congress (https://milanosensualcongress.com/de/masterclass)
 Description: Drei Masterclasses mit Gero y Migle, Klau y Ros und Pablo y Raquel, LadyStyle mit Alba und dominikanische Bachata mit Aitor Gomez. Entdecke das Programm für 2027.
 
@@ -4001,6 +4225,133 @@ All masterclasses
 ↗
 
 Ⅱ Motion
+
+---
+
+## Page: Contacto | Milano Sensual Congress – Congreso internacional de bachata (https://milanosensualcongress.com/es/contacto)
+Description: ¿Tienes preguntas sobre Milano Sensual Congress? Escríbenos si necesitas ayuda con las entradas, la reserva de hotel o los detalles del congreso.
+
+Contacto | Milano Sensual Congress – Congreso internacional de bachata
+
+Saltar al contenido
+
+Di
+ciao.
+¿Tienes una pregunta o una idea? Aquí estamos.
+ciao!
+¡hola!
+✳
+
+02 / OTRAS VÍAS DE CONTACTO
+
+También nos encuentras aquí.
+
+INSTAGRAM
+Escríbenos en nuestro perfil oficial.
+@milanosensualcongress
+↗
+
+RESERVAS DE HOTEL
+Para reservar una habitación, contacta con el equipo de reservas.
+info@oltreilviaggio.net
+↗
+
+01 / UN MENSAJE
+
+Te escuchamos.
+
+Te responderemos por correo electrónico.
+
+Tu nombre
+(opcional)
+
+Tu correo electrónico
+*
+
+¿De qué se trata?
+Una pregunta sobre el congreso
+Entradas y pases
+Hoteles y transporte
+Escuelas de baile y grupos
+Promotores y colaboraciones
+Artistas y propuestas de espectáculos
+
+Tu mensaje
+*
+
+Enviar mensaje
+
+El equipo del congreso recibe tu mensaje por correo electrónico y lo guarda en una hoja de cálculo privada de Google.
+
+SIGAMOS EN CONTACTO
+Sigamos en contacto.
+La música se acaba. La comunidad sigue.
+
+01 / INSTAGRAM
+Instagram
+Artistas, momentos y noticias del congreso.
+Sigue al congreso
+↗
+
+02 / WHATSAPP
+WhatsApp
+Noticias y novedades en la comunidad oficial.
+Únete a la comunidad
+↗
+
+¿Buscas una respuesta rápida?
+Consulta la información práctica para organizar tu fin de semana.
+Preguntas frecuentes →
+Entradas y pases →
+
+NUESTRO PUNTO DE ENCUENTRO
+Devero Hotel
+Largo J. F. Kennedy 1
+20873 Cavenago di Brianza MB, Italia
+Plus Code: HCJ8+3J Cavenago di Brianza
+deverohotel.it ↗
++39 02 9533 5412 (recepción)
+Cómo llegar →
+
+2026
+Datos de la edición de 2026.
+ El congreso de 2027 se celebra del 19 al 21 de noviembre en el Devero Hotel.
+
+Preguntas frecuentes
+
+ ¿Cómo puedo contactar con la organización?
+
+Puedes escribirnos en italiano, español o inglés a través del formulario de contacto. Te responderemos por correo electrónico.
+
+ ¿Dónde se celebra exactamente el congreso?
+
+El congreso se celebra íntegramente en el
+Devero
+ Hotel
+ de Cavenago di Brianza. Este hotel de cuatro estrellas acoge todos los talleres, los sociales diurnos y las fiestas nocturnas.
+
+ ¿Cómo puedo comprar entradas?
+
+Las entradas se venden a través de nuestro colaborador oficial
+
+Lasalsadelbaile.com
+. Puedes acceder a la compra desde la página de entradas.
+
+ ¿Cuál es el aeropuerto más cercano?
+
+El hotel está bien comunicado con tres aeropuertos.
+•
+Milán Linate (LIN)
+ es el más cercano (unos 20 minutos).
+•
+Milán Bérgamo Orio al Serio (BGY)
+
+ está a unos 25 minutos.
+•
+Milán Malpensa (MXP)
+ está a unos 45–50 minutos.
+
+Ⅱ Animaciones
 
 ---
 

@@ -51,12 +51,3 @@ test('topic query selects only an existing supported topic', () => {
   assert.equal(setup('en', '?topic=promoters').topic.value, 'promoters');
   assert.equal(setup('en', '?topic=unrecognized').topic.value, 'general');
 });
-
-for (const file of ['contact.html', 'it/contact.html']) test(`${file}: native form and direct links remain useful without JavaScript`, () => {
-  const html = fs.readFileSync(file, 'utf8');
-  assert.match(html, /<form[^>]*id="contact-whatsapp-form"[^>]*action="https:\/\/wa\.me\/41799668481"[^>]*method="get"/);
-  assert.match(html, /<textarea[^>]*id="contact-message"[^>]*name="text"[^>]*required/);
-  assert.match(html, /form-action[^;]+https:\/\/wa\.me/);
-  assert.match(html, /<a[^>]*href="https:\/\/wa\.me\/41799668481"/);
-  assert.match(html, /<a[^>]*href="https:\/\/www\.instagram\.com\/milanosensualcongress\/"/);
-});

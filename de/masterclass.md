@@ -60,7 +60,7 @@ TICKETS FÜR 2027
 
 Die drei Optionen stehen fest. Preise, Uhrzeiten, Verfügbarkeit und nötige Pässe werden noch bekannt gegeben. Bei Fragen zu den Masterclasses kannst du dich an das Kongressteam wenden.
 
-[Kontaktiere uns](https://milanosensualcongress.com/contact)[Programm ansehen](https://milanosensualcongress.com/program)
+[Kontaktiere uns](https://milanosensualcongress.com/de/kontakt)[Programm ansehen](https://milanosensualcongress.com/program)
 
 DEINE FRAGEN
 

@@ -50,7 +50,10 @@ CONTEXT_RULES = [
     ('bachata-congress-2026.html', 'images/news/', '(max-width: 640px) 87vw, (max-width: 1024px) 93vw, 590px'),
     ('it/congresso-bachata-2026.html', 'images/news/', '(max-width: 640px) 87vw, (max-width: 1024px) 93vw, 590px'),
     ('contact.html', 'images/hotel/', '(max-width: 640px) 70vw, (max-width: 1024px) 85vw, 526px'),
+    ('de/kontakt.html', 'images/hotel/', '(max-width: 640px) 70vw, (max-width: 1024px) 85vw, 526px'),
+    ('es/contacto.html', 'images/hotel/', '(max-width: 640px) 70vw, (max-width: 1024px) 85vw, 526px'),
     ('it/contact.html', 'images/hotel/', '(max-width: 640px) 70vw, (max-width: 1024px) 85vw, 526px'),
+    ('fr/contact.html', 'images/hotel/', '(max-width: 640px) 70vw, (max-width: 1024px) 85vw, 526px'),
 ]
 
 # Full-bleed background/hero <img>s that are the LCP of their page: load eager.

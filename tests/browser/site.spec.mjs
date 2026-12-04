@@ -51,7 +51,7 @@ for (const entry of sitePages()) {
       await expect(page.locator('nav.e27-nav a')).toHaveCount(isHome ? 6 : 1);
       await expect(page.locator('nav.e27-nav button')).toHaveCount(0);
     } else {
-      const names = /^\/(?:de\/|es\/|it\/|fr\/)?[^/]*masterclass[^/]*$/.test(entry.path)
+      const names = /^\/(?:de\/|es\/|it\/|fr\/)?(?:[^/]*masterclass[^/]*|contact|kontakt|contacto)$/.test(entry.path)
         ? { en: 'English', de: 'Deutsch', es: 'Español', it: 'Italiano', fr: 'Français' }
         : { en: 'EN', it: 'IT' };
       for (const [code, name] of Object.entries(names)) {
