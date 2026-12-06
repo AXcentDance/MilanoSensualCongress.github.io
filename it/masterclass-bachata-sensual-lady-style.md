@@ -18,6 +18,8 @@ Alba
 
 ### Dentro la masterclass
 
+Alba balla un assolo di bachata Lady Style all’XLB Festival.
+
 #### Lo stile nasce dal passo
 
 Pensa alle braccia come al proseguimento di un movimento che parte dai piedi e attraversa il busto. Il gesto acquista così un inizio e una fine.

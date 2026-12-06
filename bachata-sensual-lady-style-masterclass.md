@@ -18,6 +18,8 @@ Alba
 
 ### Inside the class
 
+Alba’s solo bachata Lady Style demo at XLB Festival.
+
 #### Style from the step
 
 Think of the arms as a continuation of a movement that starts in your feet and travels through your torso. That connection gives a gesture a clear beginning and end.

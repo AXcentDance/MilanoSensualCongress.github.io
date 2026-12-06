@@ -54,6 +54,7 @@ for (const [lang, copy] of Object.entries(classCopy)) {
       for (const teacher of option.teachers) await expect(page.locator('main')).toContainText(teacher);
       const intro = page.locator('.stage-studio-hero');
       await expect(intro.locator('.stage-lead strong')).toHaveText(copy.advanced);
+      if (option.id === 'dominican-bachata') await expect(intro.locator('p.stage-lead')).toHaveCount(2);
       if (option.id !== 'three-masterclasses') {
         await expect(intro.locator('time')).toHaveAttribute('datetime', 'PT90M');
         await expect(intro.locator('time')).toContainText('90');
@@ -67,31 +68,36 @@ for (const [lang, copy] of Object.entries(classCopy)) {
     await expect(page.locator('#booking')).toContainText(copy.booking);
   });
 
-  test(base + ': Aitor’s 2026 demo plays only when the visitor starts it', async ({ page, browserName }) => {
-    const mediaRequests = [];
-    page.on('request', request => {
-      if (request.url().endsWith('msc-2026-aitor-gomez-dominican-bachata-demo.mp4')) mediaRequests.push(request.url());
-    });
-    await page.goto(base + options[2][lang]);
-    await expect(page.locator('.stage-studio-hero p.stage-lead')).toHaveCount(2);
-    const video = page.locator('#aitor-demo video');
-    await video.scrollIntoViewIfNeeded();
-    await expect(video).toBeVisible();
-    await expect(video).toHaveAccessibleName(await page.locator('#aitor-demo-caption').textContent());
-    await expect(video.locator('track[kind="captions"]')).toHaveAttribute('srclang', lang);
-    await expect(video).toHaveJSProperty('controls', true);
-    await expect(video).toHaveJSProperty('autoplay', false);
-    await expect(video).toHaveJSProperty('loop', false);
-    await expect(video).toHaveJSProperty('paused', true);
-    await expect(video).toHaveJSProperty('currentTime', 0);
-    expect(mediaRequests).toHaveLength(0);
+  for (const demo of [
+    { artist: 'Alba', id: 'alba-demo', page: options[1], file: 'alba-bachata-lady-style-demo.mp4' },
+    { artist: 'Aitor', id: 'aitor-demo', page: options[2], file: 'msc-2026-aitor-gomez-dominican-bachata-demo.mp4' },
+  ]) {
+    test(base + ': ' + demo.artist + '’s demo plays only when the visitor starts it', async ({ page, browserName }) => {
+      const mediaRequests = [];
+      page.on('request', request => {
+        if (request.url().endsWith('/' + demo.file)) mediaRequests.push(request.url());
+      });
+      await page.goto(base + demo.page[lang]);
+      const video = page.locator('#' + demo.id + ' video');
+      await video.scrollIntoViewIfNeeded();
+      await expect(video).toBeVisible();
+      await expect(video).toHaveAccessibleName(await page.locator('#' + demo.id + '-caption').textContent());
+      await expect(video.locator('track[kind="captions"]')).toHaveAttribute('srclang', lang);
+      await expect(video.locator('source')).toHaveAttribute('src', '/images/artists/' + demo.file);
+      await expect(video).toHaveJSProperty('controls', true);
+      await expect(video).toHaveJSProperty('autoplay', false);
+      await expect(video).toHaveJSProperty('loop', false);
+      await expect(video).toHaveJSProperty('paused', true);
+      await expect(video).toHaveJSProperty('currentTime', 0);
+      expect(mediaRequests).toHaveLength(0);
 
-    if (browserName === 'chromium') {
-      await video.press('Space');
-    } else {
-      await video.click();
-    }
-    await expect.poll(() => video.evaluate(player => player.currentTime)).toBeGreaterThan(0.15);
-    expect(mediaRequests.length).toBeGreaterThan(0);
-  });
+      if (browserName === 'chromium') {
+        await video.press('Space');
+      } else {
+        await video.click();
+      }
+      await expect.poll(() => video.evaluate(player => player.currentTime)).toBeGreaterThan(0.15);
+      expect(mediaRequests.length).toBeGreaterThan(0);
+    });
+  }
 }

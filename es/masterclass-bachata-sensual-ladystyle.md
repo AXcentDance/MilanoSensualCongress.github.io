@@ -18,6 +18,8 @@ Alba
 
 ### En la masterclass
 
+Demostración de bachata Lady Style de Alba como solista en el XLB Festival.
+
 #### El estilo nace del paso
 
 Piensa en los brazos como la continuación de un movimiento que nace en los pies y recorre el torso. Esa conexión da a cada gesto un comienzo y un final claros.

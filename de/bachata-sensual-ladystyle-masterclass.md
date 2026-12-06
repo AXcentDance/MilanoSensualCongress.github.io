@@ -18,6 +18,8 @@ Alba
 
 ### Einblick in den Kurs
 
+Alba tanzt Bachata Lady Style beim XLB Festival.
+
 #### Styling aus dem Schritt heraus
 
 Sieh die Arme als Fortsetzung einer Bewegung, die in den Füßen beginnt und durch den Oberkörper wandert. Diese Verbindung gibt einer Geste einen klaren Anfang und ein klares Ende.

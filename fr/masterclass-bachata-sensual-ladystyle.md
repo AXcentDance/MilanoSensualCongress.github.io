@@ -18,6 +18,8 @@ Alba
 
 ### Au programme
 
+Alba danse un solo de bachata Lady Style au XLB Festival.
+
 #### Le style part du pas
 
 Pense aux bras comme au prolongement d’un mouvement qui part des pieds et traverse le buste. Cette connexion donne à chaque geste un début et une fin précis.
