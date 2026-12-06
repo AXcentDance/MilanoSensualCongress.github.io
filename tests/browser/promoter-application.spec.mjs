@@ -17,6 +17,13 @@ const messages = {
   es:'Nos pondremos en contacto contigo por WhatsApp.', it:'Ti ricontatteremo su WhatsApp.',
   fr:'Nous te recontacterons sur WhatsApp.'
 };
+const commissionPerks = {
+  en: 'A commission for each sale made with your promo code',
+  de: 'Eine Provision für jeden Verkauf mit deinem Promo-Code',
+  es: 'Una comisión por cada venta realizada con tu código promocional',
+  it: 'Una commissione per ogni vendita effettuata con il tuo codice promo',
+  fr: 'Une commission pour chaque vente réalisée avec ton code promo',
+};
 for (const [language, path] of Object.entries(pages)) {
   test(path + ': application includes all fields and confirms a matching receipt', async ({page}, testInfo) => {
     let request;
@@ -32,8 +39,9 @@ for (const [language, path] of Object.entries(pages)) {
     await expect(page.locator('#promoter-phone')).toHaveJSProperty('required',true);
     await expect(page.locator('#promoter-role')).toHaveJSProperty('required',true);
     await expect(page.locator('#application-received')).toBeHidden();
-    await expect(page.locator('.promoters-perks li')).toHaveCount(6);
-    await expect(page.locator('.promoters-perks')).toContainText(/€10|10 €/);
+    const perks = page.locator('.promoters-perks li');
+    await expect(perks).toHaveCount(5);
+    await expect(perks.filter({hasText: commissionPerks[language]})).toHaveText(commissionPerks[language]);
     await expect(page.locator('#promoter-message')).toHaveJSProperty('required',false);
     await page.evaluate(() => document.fonts.ready);
     const bounds = await page.locator('.promoters-application-fields > div').evaluateAll(fields =>

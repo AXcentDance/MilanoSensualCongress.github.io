@@ -12,10 +12,9 @@ Bring deine Tanzcommunity nach Mailand. Du könntest Teil des Teams werden, das 
 
 - Full Pässe für dich und Mitglieder deiner Gruppe
 - Zugang zum VIP-Bereich
-- Ein besonderer Rabatt für dich
 - Ein personalisierter Botschafter-Flyer
 - Ein eigener Promo-Code für deine Tanzcommunity
-- 10 € Provision für jeden Verkauf mit deinem Promo-Code
+- Eine Provision für jeden Verkauf mit deinem Promo-Code
 
 [Mach mit](https://milanosensualcongress.com/de/botschafter#ambassador-application)
 

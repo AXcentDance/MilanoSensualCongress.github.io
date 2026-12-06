@@ -12,10 +12,9 @@ Trae a tu comunidad de baile a Milán. Podrías formar parte del equipo que reci
 
 - Full Passes para ti y para miembros de tu grupo
 - Acceso a la zona VIP
-- Un descuento especial para ti
 - Un cartel de embajador personalizado
 - Tu propio código promocional para compartir con otros bailarines
-- Una comisión de 10 € por cada venta realizada con tu código promocional
+- Una comisión por cada venta realizada con tu código promocional
 
 [Únete al equipo](https://milanosensualcongress.com/es/embajadores#ambassador-application)
 

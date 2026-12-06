@@ -3961,13 +3961,11 @@ Full Pässe für dich und Mitglieder deiner Gruppe
 
 Zugang zum VIP-Bereich
 
-Ein besonderer Rabatt für dich
-
 Ein personalisierter Botschafter-Flyer
 
 Ein eigener Promo-Code für deine Tanzcommunity
 
-10 € Provision für jeden Verkauf mit deinem Promo-Code
+Eine Provision für jeden Verkauf mit deinem Promo-Code
 
 Mach mit
 ↗
@@ -4451,13 +4449,11 @@ Full Passes para ti y para miembros de tu grupo
 
 Acceso a la zona VIP
 
-Un descuento especial para ti
-
 Un cartel de embajador personalizado
 
 Tu propio código promocional para compartir con otros bailarines
 
-Una comisión de 10 € por cada venta realizada con tu código promocional
+Una comisión por cada venta realizada con tu código promocional
 
 Únete al equipo
 ↗
@@ -4787,13 +4783,11 @@ Des Full Pass pour toi et les membres de ton groupe
 
 L’accès à l’espace VIP
 
-Une réduction spéciale pour toi
-
 Une affiche d’ambassadeur personnalisée
 
 Ton propre code promo à partager avec d’autres danseurs
 
-Une commission de 10 € pour chaque vente réalisée avec ton code promo
+Une commission pour chaque vente réalisée avec ton code promo
 
 Rejoins l’équipe
 ↗
@@ -7688,13 +7682,11 @@ Full Passes for you and members of your group
 
 Access to the VIP area
 
-A special ambassador discount
-
 A personalized ambassador flyer
 
 Your own promo code to share with other dancers
 
-A €10 commission for each sale made with your promo code
+A commission for each sale made with your promo code
 
 Join the team
 ↗
@@ -11256,13 +11248,11 @@ Full Pass per te e per chi viene con te
 
 Accesso all’area VIP
 
-Uno sconto dedicato
-
 Un volantino ambassador personalizzato
 
 Un tuo codice promo da condividere con altri ballerini
 
-Una commissione di 10 € per ogni vendita effettuata con il tuo codice promo
+Una commissione per ogni vendita effettuata con il tuo codice promo
 
 Entra nel team
 ↗

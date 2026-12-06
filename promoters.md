@@ -12,10 +12,9 @@ Bring your dance community to Milan. You could join the team that welcomes dance
 
 - Full Passes for you and members of your group
 - Access to the VIP area
-- A special ambassador discount
 - A personalized ambassador flyer
 - Your own promo code to share with other dancers
-- A €10 commission for each sale made with your promo code
+- A commission for each sale made with your promo code
 
 [Join the team](https://milanosensualcongress.com/promoters#ambassador-application)
 
