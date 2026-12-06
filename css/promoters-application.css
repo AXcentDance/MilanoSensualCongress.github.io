@@ -26,6 +26,33 @@ body.scene-ambassadors .promoters-deck {
   margin: 0 0 23px;
   max-width: 490px;
 }
+.promoters-perks {
+  width: fit-content;
+  max-width: 100%;
+  margin: .5em auto;
+  padding-inline-start: 1.25em;
+  list-style: disc;
+  text-align: start;
+}
+.promoters-receipt { display: none; }
+.promoters-receipt:target {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 1rem;
+  min-height: 100svh;
+  padding: 3rem 6%;
+  background: var(--e27-ink);
+  color: var(--e27-paper);
+  text-align: center;
+}
+.promoters-receipt:target ~ :is(.promoters-hero, .promoters-application) { display: none; }
+.promoters-receipt [role="heading"] {
+  font-size: clamp(2rem, 6vw, 4rem);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -.05em;
+}
 body.scene-ambassadors .promoters-join {
   min-height: 50px;
   padding: 13px 23px;

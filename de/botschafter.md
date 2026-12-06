@@ -2,11 +2,20 @@
 
 # Werde
 
-Werde Botschafter für den Milano Sensual Congress 2027. Erhalte besondere Rabatte, einen personalisierten Flyer und weitere Vorteile.
+Bring deine Tanzcommunity zum Milano Sensual Congress 2027. Mögliche Vorteile sind Full Pässe für deine Gruppe, Zugang zum VIP-Bereich und ein eigener Promo-Code.
 
 Canonical: https://milanosensualcongress.com/de/botschafter
 
-Werde Botschafter für unseren internationalen Kongress. Du erhältst besondere Rabatte, einen personalisierten Flyer und weitere Vorteile.
+Bring deine Tanzcommunity nach Mailand. Du könntest Teil des Teams werden, das Tänzerinnen und Tänzer aus aller Welt begrüßt und das Wochenende unvergesslich macht.
+
+### **Mögliche Vorteile für Botschafterinnen und Botschafter**
+
+- Full Pässe für dich und Mitglieder deiner Gruppe
+- Zugang zum VIP-Bereich
+- Ein besonderer Rabatt für dich
+- Ein personalisierter Botschafter-Flyer
+- Ein eigener Promo-Code für deine Tanzcommunity
+- 10 € Provision für jeden Verkauf mit deinem Promo-Code
 
 [Mach mit](https://milanosensualcongress.com/de/botschafter#ambassador-application)
 

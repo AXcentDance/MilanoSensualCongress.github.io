@@ -3942,7 +3942,7 @@ Alle Masterclasses
 ---
 
 ## Page: Werde Botschafter | Milano Sensual Congress 2027 (https://milanosensualcongress.com/de/botschafter)
-Description: Werde Botschafter für den Milano Sensual Congress 2027. Erhalte besondere Rabatte, einen personalisierten Flyer und weitere Vorteile.
+Description: Bring deine Tanzcommunity zum Milano Sensual Congress 2027. Mögliche Vorteile sind Full Pässe für deine Gruppe, Zugang zum VIP-Bereich und ein eigener Promo-Code.
 
 Werde Botschafter | Milano Sensual Congress 2027
 
@@ -3953,7 +3953,21 @@ Bot
 schaf
 ter
 
-Werde Botschafter für unseren internationalen Kongress. Du erhältst besondere Rabatte, einen personalisierten Flyer und weitere Vorteile.
+Bring deine Tanzcommunity nach Mailand. Du könntest Teil des Teams werden, das Tänzerinnen und Tänzer aus aller Welt begrüßt und das Wochenende unvergesslich macht.
+
+Mögliche Vorteile für Botschafterinnen und Botschafter
+
+Full Pässe für dich und Mitglieder deiner Gruppe
+
+Zugang zum VIP-Bereich
+
+Ein besonderer Rabatt für dich
+
+Ein personalisierter Botschafter-Flyer
+
+Ein eigener Promo-Code für deine Tanzcommunity
+
+10 € Provision für jeden Verkauf mit deinem Promo-Code
 
 Mach mit
 ↗
@@ -3976,7 +3990,7 @@ Stadt
 *
 
 Deine Rolle
-(optional)
+*
 Bitte wählen
 Promoter
 Lehrkraft
@@ -4418,7 +4432,7 @@ Milán Malpensa (MXP)
 ---
 
 ## Page: Hazte embajador | Milano Sensual Congress 2027 (https://milanosensualcongress.com/es/embajadores)
-Description: Hazte embajador del Milano Sensual Congress 2027. Recibe descuentos especiales, un cartel personalizado y otras ventajas.
+Description: Trae a tu comunidad de baile al Milano Sensual Congress 2027. Podrías recibir Full Passes para tu grupo, acceso a la zona VIP y un código promocional propio.
 
 Hazte embajador | Milano Sensual Congress 2027
 
@@ -4429,7 +4443,21 @@ Emba
 ja
 dor
 
-Colabora con nuestro congreso internacional como embajador. Recibirás descuentos especiales, un cartel personalizado y otras ventajas.
+Trae a tu comunidad de baile a Milán. Podrías formar parte del equipo que recibe a bailarines de todo el mundo y hace que el fin de semana sea inolvidable.
+
+Posibles ventajas para embajadores
+
+Full Passes para ti y para miembros de tu grupo
+
+Acceso a la zona VIP
+
+Un descuento especial para ti
+
+Un cartel de embajador personalizado
+
+Tu propio código promocional para compartir con otros bailarines
+
+Una comisión de 10 € por cada venta realizada con tu código promocional
 
 Únete al equipo
 ↗
@@ -4452,7 +4480,7 @@ Ciudad
 *
 
 Tu función
-(opcional)
+*
 Selecciona una opción
 Promotor
 Docente
@@ -4740,7 +4768,7 @@ We offer a shuttle from Milan Malpensa Airport (MXP) to the hotel.
 ---
 
 ## Page: Deviens ambassadeur | Milano Sensual Congress 2027 (https://milanosensualcongress.com/fr/ambassadeurs)
-Description: Deviens ambassadeur du Milano Sensual Congress 2027. Profite de réductions spéciales, d’une affiche personnalisée et d’autres avantages.
+Description: Viens au Milano Sensual Congress 2027 avec ta communauté de danse. Tu pourrais recevoir des Full Pass pour ton groupe, un accès à l’espace VIP ou ton propre code promo.
 
 Deviens ambassadeur | Milano Sensual Congress 2027
 
@@ -4751,7 +4779,21 @@ Amba
 ssa
 deur
 
-Représente notre congrès international. Tu bénéficieras de réductions spéciales, d’une affiche personnalisée et d’autres avantages.
+Viens à Milan avec ta communauté de danse. Tu pourrais rejoindre l’équipe qui accueille des danseurs du monde entier et leur fait vivre un week-end inoubliable.
+
+Avantages possibles pour les ambassadeurs
+
+Des Full Pass pour toi et les membres de ton groupe
+
+L’accès à l’espace VIP
+
+Une réduction spéciale pour toi
+
+Une affiche d’ambassadeur personnalisée
+
+Ton propre code promo à partager avec d’autres danseurs
+
+Une commission de 10 € pour chaque vente réalisée avec ton code promo
 
 Rejoins l’équipe
 ↗
@@ -4774,7 +4816,7 @@ Ville
 *
 
 Ton rôle
-(facultatif)
+*
 Choisis une option
 Promoteur
 Professeur
@@ -7627,7 +7669,7 @@ Masterclass, check-in and chill times are to be confirmed. Days and rooms for th
 ---
 
 ## Page: Become an Ambassador | Milano Sensual Congress 2027 (https://milanosensualcongress.com/promoters)
-Description: Become a Milano Sensual Congress 2027 ambassador. Collaborate with our international congress and receive special discounts, a personalized flyer and more benefits.
+Description: Bring your dance community to Milano Sensual Congress 2027. Ambassador perks may include Full Passes for your group, VIP access and a personal promo code.
 
 Become an Ambassador | Milano Sensual Congress 2027
 
@@ -7638,7 +7680,21 @@ Amba
 ssa
 dor
 
-Collaborate with our international congress and become an ambassador. Receive special discounts, a personalized flyer and additional benefits.
+Bring your dance community to Milan. You could join the team that welcomes dancers from around the world and makes the weekend memorable.
+
+Possible ambassador perks
+
+Full Passes for you and members of your group
+
+Access to the VIP area
+
+A special ambassador discount
+
+A personalized ambassador flyer
+
+Your own promo code to share with other dancers
+
+A €10 commission for each sale made with your promo code
 
 Join the team
 ↗
@@ -7661,7 +7717,7 @@ City
 *
 
 Your role
-(optional)
+*
 Select
 Promoter
 Teacher
@@ -11181,7 +11237,7 @@ Gli orari di masterclass, check-in e chill sono da confermare. Giorni e sale per
 ---
 
 ## Page: Diventa Ambassador | Milano Sensual Congress 2027 (https://milanosensualcongress.com/it/promoters)
-Description: Diventa ambassador del Milano Sensual Congress 2027. Collabora con il nostro congresso internazionale: sconti dedicati, volantino personalizzato e altri vantaggi.
+Description: Porta la tua community di ballo al Milano Sensual Congress 2027. Potresti ricevere Full Pass per il tuo gruppo, accesso all’area VIP e un codice promo personale.
 
 Diventa Ambassador | Milano Sensual Congress 2027
 
@@ -11192,7 +11248,21 @@ Amba
 ssa
 dor
 
-Collabora con il nostro congresso internazionale e diventa ambassador. Ricevi sconti dedicati, un volantino personalizzato e altri vantaggi.
+Porta la tua community di ballo a Milano. Potresti far parte del team che accoglie ballerini da tutto il mondo e rende il weekend indimenticabile.
+
+Possibili vantaggi per gli ambassador
+
+Full Pass per te e per chi viene con te
+
+Accesso all’area VIP
+
+Uno sconto dedicato
+
+Un volantino ambassador personalizzato
+
+Un tuo codice promo da condividere con altri ballerini
+
+Una commissione di 10 € per ogni vendita effettuata con il tuo codice promo
 
 Entra nel team
 ↗
@@ -11215,7 +11285,7 @@ Città
 *
 
 Il tuo ruolo
-(facoltativo)
+*
 Seleziona
 Promoter
 Insegnante

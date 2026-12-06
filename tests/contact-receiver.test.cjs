@@ -36,7 +36,8 @@ function receiver() {
   const context = { Date, console, MailApp: mail, AMBASSADOR_CONFIG: {sheetId: 'fixture', recipient: 'owner@example.test'},
     LockService: { getScriptLock: () => ({waitLock() {}, tryLock: () => true, hasLock: () => true, releaseLock() {}}) },
     SpreadsheetApp: { openById: () => ({getSheetByName: name => ({Applications: applications, 'Contact form': contacts})[name]}), flush() {} },
-    ContentService: { MimeType: {JSON:'json'}, createTextOutput: text => ({text, setMimeType: () => JSON.parse(text)}) }
+    ContentService: { MimeType: {JSON:'json'}, createTextOutput: text => ({text, setMimeType: () => JSON.parse(text)}) },
+    HtmlService: { createHtmlOutput: html => ({html, setTitle(title) { this.title = title; return this; }, addMetaTag() { return this; }}) }
   };
   vm.runInNewContext(code, context);
   const send = (changes = {}) => context.doPost({parameter: {...sample, ...changes}, postData: {length: 300}});
@@ -110,12 +111,15 @@ test('anonymous contact submissions store each supported language and return a l
 
 
 test('ambassador applications record the form locale and return its native confirmation', () => {
-  const success = {en:'Application received', de:'Bewerbung erhalten', es:'Hemos recibido', it:'Candidatura ricevuta', fr:'Candidature reçue'};
-  for (const [locale, prefix] of Object.entries(success)) {
+  const success = {en:'We will get back to you via WhatsApp.', de:'Wir melden uns per WhatsApp bei dir.', es:'Nos pondremos en contacto contigo por WhatsApp.', it:'Ti ricontatteremo su WhatsApp.', fr:'Nous te recontacterons sur WhatsApp.'};
+  for (const [locale, message] of Object.entries(success)) {
     const r = receiver();
     const request = {form:undefined, name:'Test', country:'Italy', city:'Milano', phone:'+39000',
-      language:locale, response:''};
-    assert.ok(r.send(request).text.startsWith(prefix));
+      role:'teacher', language:locale, response:''};
+    const receipt = r.send(request);
+    assert.ok(receipt.html.includes('<html lang="' + locale + '">'));
+    assert.ok(receipt.html.includes('<p>' + message + '</p>'));
+    assert.ok(receipt.html.includes('<h1>' + receipt.title + '</h1>'));
     assert.equal(r.applications.rows[1][8], "'" + locale);
     assert.equal(r.send({...request, response:'json', language:'xx'}).ok, false);
   }

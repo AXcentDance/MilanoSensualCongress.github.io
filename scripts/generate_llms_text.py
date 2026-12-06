@@ -51,8 +51,8 @@ def process_file(file_path, soup=None):
             soup = read_page(file_path)
         
         # Remove nav and footer to keep the content focused on page content
-        for timer in soup.select('[data-early-bird-countdown]'):
-            timer.extract()
+        for element in soup.select('[data-early-bird-countdown], [data-nosnippet]'):
+            element.extract()
         for element in soup(["nav", "footer", "script", "style", "noscript", "iframe", "svg"]):
             element.extract()
             

@@ -2,11 +2,20 @@
 
 # Deviens
 
-Deviens ambassadeur du Milano Sensual Congress 2027. Profite de réductions spéciales, d’une affiche personnalisée et d’autres avantages.
+Viens au Milano Sensual Congress 2027 avec ta communauté de danse. Tu pourrais recevoir des Full Pass pour ton groupe, un accès à l’espace VIP ou ton propre code promo.
 
 Canonical: https://milanosensualcongress.com/fr/ambassadeurs
 
-Représente notre congrès international. Tu bénéficieras de réductions spéciales, d’une affiche personnalisée et d’autres avantages.
+Viens à Milan avec ta communauté de danse. Tu pourrais rejoindre l’équipe qui accueille des danseurs du monde entier et leur fait vivre un week-end inoubliable.
+
+### **Avantages possibles pour les ambassadeurs**
+
+- Des Full Pass pour toi et les membres de ton groupe
+- L’accès à l’espace VIP
+- Une réduction spéciale pour toi
+- Une affiche d’ambassadeur personnalisée
+- Ton propre code promo à partager avec d’autres danseurs
+- Une commission de 10 € pour chaque vente réalisée avec ton code promo
 
 [Rejoins l’équipe](https://milanosensualcongress.com/fr/ambassadeurs#ambassador-application)
 

@@ -2,11 +2,20 @@
 
 # Diventa
 
-Diventa ambassador del Milano Sensual Congress 2027. Collabora con il nostro congresso internazionale: sconti dedicati, volantino personalizzato e altri vantaggi.
+Porta la tua community di ballo al Milano Sensual Congress 2027. Potresti ricevere Full Pass per il tuo gruppo, accesso all’area VIP e un codice promo personale.
 
 Canonical: https://milanosensualcongress.com/it/promoters
 
-Collabora con il nostro congresso internazionale e diventa ambassador. Ricevi sconti dedicati, un volantino personalizzato e altri vantaggi.
+Porta la tua community di ballo a Milano. Potresti far parte del team che accoglie ballerini da tutto il mondo e rende il weekend indimenticabile.
+
+### **Possibili vantaggi per gli ambassador**
+
+- Full Pass per te e per chi viene con te
+- Accesso all’area VIP
+- Uno sconto dedicato
+- Un volantino ambassador personalizzato
+- Un tuo codice promo da condividere con altri ballerini
+- Una commissione di 10 € per ogni vendita effettuata con il tuo codice promo
 
 [Entra nel team](https://milanosensualcongress.com/it/promoters#ambassador-application)
 

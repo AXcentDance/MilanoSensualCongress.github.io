@@ -18,11 +18,11 @@ const CONTACT_RECEIPTS = {
 };
 
 const APPLICATION_RECEIPTS = {
-  en: ['Application received. Thank you!', 'Submission could not be confirmed. Go back to the form and try again.'],
-  de: ['Bewerbung erhalten. Vielen Dank!', 'Der Eingang konnte nicht bestätigt werden. Geh zurück zum Formular und versuche es erneut.'],
-  es: ['Hemos recibido tu solicitud. ¡Gracias!', 'No se pudo confirmar el envío. Vuelve al formulario e inténtalo de nuevo.'],
-  it: ['Candidatura ricevuta. Grazie!', 'Invio non confermato. Torna al modulo e riprova.'],
-  fr: ['Candidature reçue. Merci !', 'La réception n’a pas pu être confirmée. Reviens au formulaire et réessaie.']
+  en: {title: 'Application received', message: 'We will get back to you via WhatsApp.', error: 'Submission could not be confirmed. Go back to the form and try again.'},
+  de: {title: 'Bewerbung erhalten', message: 'Wir melden uns per WhatsApp bei dir.', error: 'Der Eingang konnte nicht bestätigt werden. Geh zurück zum Formular und versuche es erneut.'},
+  es: {title: 'Solicitud recibida', message: 'Nos pondremos en contacto contigo por WhatsApp.', error: 'No se pudo confirmar el envío. Vuelve al formulario e inténtalo de nuevo.'},
+  it: {title: 'Candidatura ricevuta', message: 'Ti ricontatteremo su WhatsApp.', error: 'Invio non confermato. Torna al modulo e riprova.'},
+  fr: {title: 'Candidature reçue', message: 'Nous te recontacterons sur WhatsApp.', error: 'La réception n’a pas pu être confirmée. Reviens au formulaire et réessaie.'}
 };
 
 function doGet(event) {
@@ -64,9 +64,14 @@ function doPost(event) {
       ? CONTACT_RECEIPTS[p.language] : CONTACT_RECEIPTS.en;
     return ContentService.createTextOutput(ok ? copy.success : copy.error);
   }
-  const copy = Object.prototype.hasOwnProperty.call(APPLICATION_RECEIPTS, p.language)
-    ? APPLICATION_RECEIPTS[p.language] : APPLICATION_RECEIPTS.en;
-  return ContentService.createTextOutput(copy[ok ? 0 : 1]);
+  const language = Object.prototype.hasOwnProperty.call(APPLICATION_RECEIPTS, p.language) ? p.language : 'en';
+  const copy = APPLICATION_RECEIPTS[language];
+  if (!ok) return ContentService.createTextOutput(copy.error);
+  return HtmlService.createHtmlOutput(
+    '<!doctype html><html lang="' + language + '"><body style="font:1.1rem/1.6 system-ui;background:#0b1d1c;color:#fff8eb">' +
+    '<main style="max-width:38rem;margin:15vh auto;padding:1.5rem"><p>Milano Sensual Congress 2027</p>' +
+    '<h1>' + copy.title + '</h1><p>' + copy.message + '</p></main></body></html>'
+  ).setTitle(copy.title).addMetaTag('viewport', 'width=device-width, initial-scale=1');
 }
 
 function applicationValues_(p) {
@@ -79,10 +84,8 @@ function applicationValues_(p) {
     return value;
   });
   if (!Object.prototype.hasOwnProperty.call(APPLICATION_RECEIPTS, values[7])) throw Error('Invalid language');
-  if (values[4]) {
-    if (!Object.prototype.hasOwnProperty.call(APPLICATION_ROLES, values[4])) throw Error('Invalid role');
-    values[4] = APPLICATION_ROLES[values[4]];
-  }
+  if (!Object.prototype.hasOwnProperty.call(APPLICATION_ROLES, values[4])) throw Error('Invalid role');
+  values[4] = APPLICATION_ROLES[values[4]];
   return values;
 }
 

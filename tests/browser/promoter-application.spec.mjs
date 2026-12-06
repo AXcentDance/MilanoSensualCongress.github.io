@@ -12,6 +12,11 @@ async function requiredFields(page) {
 }
 
 const pages = {en:'/promoters', de:'/de/botschafter', es:'/es/embajadores', it:'/it/promoters', fr:'/fr/ambassadeurs'};
+const messages = {
+  en:'We will get back to you via WhatsApp.', de:'Wir melden uns per WhatsApp bei dir.',
+  es:'Nos pondremos en contacto contigo por WhatsApp.', it:'Ti ricontatteremo su WhatsApp.',
+  fr:'Nous te recontacterons sur WhatsApp.'
+};
 for (const [language, path] of Object.entries(pages)) {
   test(path + ': application includes all fields and confirms a matching receipt', async ({page}, testInfo) => {
     let request;
@@ -22,9 +27,13 @@ for (const [language, path] of Object.entries(pages)) {
     });
     await page.goto(path);
     await expect(page.locator('.promoters-hero-logo')).toBeVisible();
-    await expect(page.locator('.promoters-join')).toHaveAttribute('href','#ambassador-application');
+    await expect(page.locator('.promoters-hero .promoters-join')).toHaveAttribute('href','#ambassador-application');
     await expect(page.locator('#promoter-email, #promoter-social, option[value="dancer"]')).toHaveCount(0);
     await expect(page.locator('#promoter-phone')).toHaveJSProperty('required',true);
+    await expect(page.locator('#promoter-role')).toHaveJSProperty('required',true);
+    await expect(page.locator('#application-received')).toBeHidden();
+    await expect(page.locator('.promoters-perks li')).toHaveCount(6);
+    await expect(page.locator('.promoters-perks')).toContainText(/€10|10 €/);
     await expect(page.locator('#promoter-message')).toHaveJSProperty('required',false);
     await page.evaluate(() => document.fonts.ready);
     const bounds = await page.locator('.promoters-application-fields > div').evaluateAll(fields =>
@@ -44,14 +53,21 @@ for (const [language, path] of Object.entries(pages)) {
     await page.locator('#promoter-message').fill('Local classes.\nSchool events.');
     const submit = page.locator('.promoters-application-submit');
     await submit.click();
-    await expect(page.getByRole('status')).toHaveText(await page.locator('form[data-application-form]').getAttribute('data-success'));
-    await expect(submit).toBeDisabled();
+    await expect(page).toHaveURL(url => url.pathname === path && url.hash === '#application-received');
+    const receipt = page.locator('#application-received');
+    await expect(receipt).toBeFocused();
+    await expect(receipt).toContainText(messages[language]);
+    await expect(page.locator('[data-application-form]')).toBeHidden();
+    await expect(page.locator('.promoters-hero')).toBeHidden();
+    await page.reload();
+    await expect(receipt).toBeVisible();
+    await expect(receipt.getByRole('link')).toHaveAttribute('href', language === 'en' ? '/' : '/' + language + '/');
     expect(request).toEqual({name:'Alex & Test',phone:'+00123',country:'Italy',city:'Milano',role:'teacher',
       community:'Dance School',message:'Local classes.\nSchool events.',website:'',language,
       response:'json',submissionId:expect.stringMatching(/^[0-9a-f-]{36}$/)});
   });
 
-  test(path + ': empty phone blocks submission and an unconfirmed receipt can be retried', async ({page}) => {
+  test(path + ': phone and role are required and an unconfirmed receipt can be retried', async ({page}) => {
     const posts = [];
     await page.route(endpoint, route => {
       const data = new URLSearchParams(route.request().postData());
@@ -65,19 +81,27 @@ for (const [language, path] of Object.entries(pages)) {
     await phone.fill('');
     await submit.click();
     expect(await phone.evaluate(input => input.validity.valueMissing)).toBe(true);
+    const role = page.locator('#promoter-role');
+    await role.selectOption('other');
     await phone.fill('   ');
     await submit.click();
     expect(await phone.evaluate(input => input.validity.customError)).toBe(true);
     expect(posts).toHaveLength(0);
     await phone.fill('+00123');
+    await role.selectOption('');
+    await submit.click();
+    expect(await role.evaluate(select => select.validity.valueMissing)).toBe(true);
+    expect(posts).toHaveLength(0);
+    await role.selectOption('other');
     await submit.click();
     await expect(page.getByRole('status')).toHaveText(await page.locator('form[data-application-form]').getAttribute('data-error'));
     await expect(phone).toHaveValue('+00123');
     await submit.click();
-    await expect(submit).toBeDisabled();
+    await expect(page.locator('#application-received')).toBeVisible();
     expect(posts).toHaveLength(2);
     expect(posts[1].get('submissionId')).toBe(posts[0].get('submissionId'));
-    for (const name of ['role','community','message']) expect(posts[1].get(name)).toBe('');
+    expect(posts[1].get('role')).toBe('other');
+    for (const name of ['community','message']) expect(posts[1].get(name)).toBe('');
   });
 
   test(path + ': native form submits all details without JavaScript', async ({browser, baseURL}) => {
@@ -93,8 +117,13 @@ for (const [language, path] of Object.entries(pages)) {
       await page.goto(path);
       await requiredFields(page);
       await page.locator('.promoters-application-submit').press('Enter');
+      expect(request).toBeUndefined();
+      expect(await page.locator('#promoter-role').evaluate(select => select.validity.valueMissing)).toBe(true);
+      await page.locator('#promoter-role').selectOption('other');
+      await page.locator('.promoters-application-submit').press('Enter');
       await expect(page.locator('body')).toContainText('Received');
       expect(request.get('phone')).toBe('+00123');
+      expect(request.get('role')).toBe('other');
       expect(request.get('language')).toBe(language);
     } finally { await context.close(); }
   });

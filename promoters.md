@@ -2,11 +2,20 @@
 
 # Become an
 
-Become a Milano Sensual Congress 2027 ambassador. Collaborate with our international congress and receive special discounts, a personalized flyer and more benefits.
+Bring your dance community to Milano Sensual Congress 2027. Ambassador perks may include Full Passes for your group, VIP access and a personal promo code.
 
 Canonical: https://milanosensualcongress.com/promoters
 
-Collaborate with our international congress and become an ambassador. Receive special discounts, a personalized flyer and additional benefits.
+Bring your dance community to Milan. You could join the team that welcomes dancers from around the world and makes the weekend memorable.
+
+### **Possible ambassador perks**
+
+- Full Passes for you and members of your group
+- Access to the VIP area
+- A special ambassador discount
+- A personalized ambassador flyer
+- Your own promo code to share with other dancers
+- A €10 commission for each sale made with your promo code
 
 [Join the team](https://milanosensualcongress.com/promoters#ambassador-application)
 

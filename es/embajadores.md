@@ -2,11 +2,20 @@
 
 # Hazte
 
-Hazte embajador del Milano Sensual Congress 2027. Recibe descuentos especiales, un cartel personalizado y otras ventajas.
+Trae a tu comunidad de baile al Milano Sensual Congress 2027. Podrías recibir Full Passes para tu grupo, acceso a la zona VIP y un código promocional propio.
 
 Canonical: https://milanosensualcongress.com/es/embajadores
 
-Colabora con nuestro congreso internacional como embajador. Recibirás descuentos especiales, un cartel personalizado y otras ventajas.
+Trae a tu comunidad de baile a Milán. Podrías formar parte del equipo que recibe a bailarines de todo el mundo y hace que el fin de semana sea inolvidable.
+
+### **Posibles ventajas para embajadores**
+
+- Full Passes para ti y para miembros de tu grupo
+- Acceso a la zona VIP
+- Un descuento especial para ti
+- Un cartel de embajador personalizado
+- Tu propio código promocional para compartir con otros bailarines
+- Una comisión de 10 € por cada venta realizada con tu código promocional
 
 [Únete al equipo](https://milanosensualcongress.com/es/embajadores#ambassador-application)
 

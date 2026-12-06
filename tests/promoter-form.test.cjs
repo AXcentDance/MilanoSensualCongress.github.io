@@ -67,11 +67,11 @@ test('mail failures preserve the row and an hourly retry sends the missing notif
 
 test('invalid inputs never create a row or send mail, and optional fields can be blank', () => {
   const app = setup();
-  for (const invalid of [{phone:'  '},{name:''},{country:''},{city:''},{role:'dancer'},{language:'invalid'},
+  for (const invalid of [{phone:'  '},{name:''},{country:''},{city:''},{role:''},{role:'  '},{role:undefined},{role:'dancer'},{language:'invalid'},
     {submissionId:'invalid'},{message:'x'.repeat(1201)},{website:'bot'}])
     assert.equal(app.submit({...entry,...invalid}).ok, false);
   assert.equal(app.rows.length,1);
   assert.equal(app.emails.length,0);
-  assert.equal(app.submit({...entry,role:'',message:''}).ok,true);
+  assert.equal(app.submit({...entry,message:''}).ok,true);
   assert.equal(app.context.doGet().service,'msc-ambassadors-2027');
 });

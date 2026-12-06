@@ -7,7 +7,7 @@
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <meta content="#031e1c" name="theme-color"/>
 <title>Hazte embajador | Milano Sensual Congress 2027</title>
-<meta content="Hazte embajador del Milano Sensual Congress 2027. Recibe descuentos especiales, un cartel personalizado y otras ventajas." name="description"/>
+<meta content="Trae a tu comunidad de baile al Milano Sensual Congress 2027. Podrías recibir Full Passes para tu grupo, acceso a la zona VIP y un código promocional propio." name="description"/>
 
 <meta content="Milano Sensual Congress" name="author"/>
 <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
@@ -99,7 +99,7 @@
       "@id": "https://milanosensualcongress.com/es/embajadores#webpage",
       "url": "https://milanosensualcongress.com/es/embajadores",
       "name": "Hazte embajador | Milano Sensual Congress 2027",
-      "description": "Hazte embajador del Milano Sensual Congress 2027. Recibe descuentos especiales, un cartel personalizado y otras ventajas.",
+      "description": "Trae a tu comunidad de baile al Milano Sensual Congress 2027. Podrías recibir Full Passes para tu grupo, acceso a la zona VIP y un código promocional propio.",
       "inLanguage": "es",
       "isPartOf": {
         "@id": "https://milanosensualcongress.com/#website"
@@ -239,6 +239,33 @@ body.scene-ambassadors .promoters-deck {
   margin: 0 0 23px;
   max-width: 490px;
 }
+.promoters-perks {
+  width: fit-content;
+  max-width: 100%;
+  margin: .5em auto;
+  padding-inline-start: 1.25em;
+  list-style: disc;
+  text-align: start;
+}
+.promoters-receipt { display: none; }
+.promoters-receipt:target {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 1rem;
+  min-height: 100svh;
+  padding: 3rem 6%;
+  background: var(--e27-ink);
+  color: var(--e27-paper);
+  text-align: center;
+}
+.promoters-receipt:target ~ :is(.promoters-hero, .promoters-application) { display: none; }
+.promoters-receipt [role="heading"] {
+  font-size: clamp(2rem, 6vw, 4rem);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -.05em;
+}
 body.scene-ambassadors .promoters-join {
   min-height: 50px;
   padding: 13px 23px;
@@ -347,7 +374,7 @@ body.edition-2027 .promoters-application :is(input, select, textarea, button, a)
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://milanosensualcongress.com/es/embajadores">
   <meta property="og:title" content="Hazte embajador | Milano Sensual Congress 2027">
-  <meta property="og:description" content="Hazte embajador del Milano Sensual Congress 2027. Recibe descuentos especiales, un cartel personalizado y otras ventajas.">
+  <meta property="og:description" content="Trae a tu comunidad de baile al Milano Sensual Congress 2027. Podrías recibir Full Passes para tu grupo, acceso a la zona VIP y un código promocional propio.">
   <meta property="og:image" content="https://milanosensualcongress.com/images/og/milano-sensual-congress-official-social-card.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -360,7 +387,7 @@ body.edition-2027 .promoters-application :is(input, select, textarea, button, a)
   <meta property="og:locale:alternate" content="fr_FR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Hazte embajador | Milano Sensual Congress 2027">
-  <meta name="twitter:description" content="Hazte embajador del Milano Sensual Congress 2027. Recibe descuentos especiales, un cartel personalizado y otras ventajas.">
+  <meta name="twitter:description" content="Trae a tu comunidad de baile al Milano Sensual Congress 2027. Podrías recibir Full Passes para tu grupo, acceso a la zona VIP y un código promocional propio.">
   <meta name="twitter:image" content="https://milanosensualcongress.com/images/og/milano-sensual-congress-official-social-card.jpg">
   <meta name="twitter:image:alt" content="Hazte embajador | Milano Sensual Congress 2027">
 </head>
@@ -382,11 +409,27 @@ body.edition-2027 .promoters-application :is(input, select, textarea, button, a)
 </div></nav>
 <main class="promoters-page" id="main-content">
 <nav aria-label="Breadcrumb" hidden="" style="display:none!important"><a href="/es/">Inicio</a> <span aria-hidden="true">/</span> <span aria-current="page">Embajadores</span></nav>
+<section class="promoters-receipt" id="application-received" tabindex="-1" aria-labelledby="receipt-title" data-nosnippet data-md-skip>
+<p id="receipt-title" role="heading" aria-level="1">Solicitud recibida</p>
+<p>Nos pondremos en contacto contigo por WhatsApp.</p>
+<a class="promoters-join" href="/es/">Volver al congreso <span aria-hidden="true">↗</span></a>
+</section>
 <header class="promoters-hero"><div aria-hidden="true" class="culture-light-shards"><i></i><i></i><i></i></div>
 <div aria-hidden="true" class="promoters-stripes"><i></i><i></i><i></i></div>
 <div class="promoters-hero-copy">
 <h1 aria-label="Hazte embajador"><span class="promoters-lead">Hazte</span><span aria-hidden="true" class="promoters-flag"><span>Emba</span><span>ja</span><span>dor</span></span></h1>
-<p class="promoters-deck">Colabora con nuestro congreso internacional como embajador. Recibirás descuentos especiales, un cartel personalizado y otras ventajas.</p>
+<p class="promoters-deck">Trae a tu comunidad de baile a Milán. Podrías formar parte del equipo que recibe a bailarines de todo el mundo y hace que el fin de semana sea inolvidable.</p>
+<section class="promoters-deck" aria-labelledby="ambassador-perks">
+<h2 id="ambassador-perks"><strong>Posibles ventajas para embajadores</strong></h2>
+<ul class="promoters-perks">
+<li>Full Passes para ti y para miembros de tu grupo</li>
+<li>Acceso a la zona VIP</li>
+<li>Un descuento especial para ti</li>
+<li>Un cartel de embajador personalizado</li>
+<li>Tu propio código promocional para compartir con otros bailarines</li>
+<li>Una comisión de 10 € por cada venta realizada con tu código promocional</li>
+</ul>
+</section>
 <a class="promoters-join" href="#ambassador-application">Únete al equipo <span aria-hidden="true">↗</span></a>
 <p class="promoters-note">Para docentes, organizadores y creadores de contenido.</p>
 </div>
@@ -395,14 +438,14 @@ body.edition-2027 .promoters-application :is(input, select, textarea, button, a)
 <section aria-labelledby="application-title" class="promoters-application" id="ambassador-application">
 <div class="promoters-application-shell">
 <div class="promoters-application-heading"><h2 id="application-title">Únete al equipo.</h2><p>Cuéntanos qué experiencia tienes y cómo te gustaría colaborar.</p></div>
-<form action="https://script.google.com/macros/s/AKfycbyrj9e0D4uQ1oiTb1nFhqygRw0sTT7kdq8WJwYGm-2jbeuLwR0-Ve11Oi12peKqY6J4RA/exec" aria-describedby="application-handoff" class="promoters-application-form" data-application-form="" data-empty-message="Completa este campo." data-error="No hemos podido confirmar la recepción. Tus datos siguen en el formulario. Vuelve a intentarlo." data-pending="Enviando tu solicitud…" data-submitted="Solicitud recibida" data-success="Hemos recibido tu solicitud. ¡Gracias!" id="promoter-application-form" method="post">
+<form action="https://script.google.com/macros/s/AKfycbyrj9e0D4uQ1oiTb1nFhqygRw0sTT7kdq8WJwYGm-2jbeuLwR0-Ve11Oi12peKqY6J4RA/exec" aria-describedby="application-handoff" class="promoters-application-form" data-application-form="" data-empty-message="Completa este campo." data-error="No hemos podido confirmar la recepción. Tus datos siguen en el formulario. Vuelve a intentarlo." data-pending="Enviando tu solicitud…" id="promoter-application-form" method="post">
 <input name="language" type="hidden" value="es"/><input name="website" type="hidden" value=""/>
 <div class="promoters-application-fields">
 <div><label for="promoter-name">Nombre completo <span aria-hidden="true">*</span></label><input autocomplete="name" id="promoter-name" maxlength="100" name="name" required="" type="text"/></div>
 <div><label for="promoter-phone">Teléfono / WhatsApp <span aria-hidden="true">*</span></label><input autocomplete="tel" id="promoter-phone" maxlength="100" name="phone" placeholder="+34 …" required="" type="tel"/></div>
 <div><label for="promoter-country">País <span aria-hidden="true">*</span></label><input autocomplete="country-name" id="promoter-country" maxlength="100" name="country" required="" type="text"/></div>
 <div><label for="promoter-city">Ciudad <span aria-hidden="true">*</span></label><input autocomplete="address-level2" id="promoter-city" maxlength="100" name="city" required="" type="text"/></div>
-<div><label for="promoter-role">Tu función <span>(opcional)</span></label><select id="promoter-role" name="role"><option value="">Selecciona una opción</option><option value="promoter">Promotor</option><option value="teacher">Docente</option><option value="school">Escuela de baile</option><option value="organiser">Organizador de eventos</option><option value="creator">Creador de contenido</option><option value="other">Otra</option></select></div>
+<div><label for="promoter-role">Tu función <span aria-hidden="true">*</span></label><select id="promoter-role" name="role" required=""><option value="">Selecciona una opción</option><option value="promoter">Promotor</option><option value="teacher">Docente</option><option value="school">Escuela de baile</option><option value="organiser">Organizador de eventos</option><option value="creator">Creador de contenido</option><option value="other">Otra</option></select></div>
 <div><label for="promoter-community">Escuela, comunidad u organización <span>(opcional)</span></label><input autocomplete="organization" id="promoter-community" maxlength="100" name="community" type="text"/></div>
 </div>
 <div><label for="promoter-message">Más sobre ti <span>(opcional)</span></label><textarea id="promoter-message" maxlength="1200" name="message" placeholder="Tu experiencia con la bachata y cómo te gustaría colaborar." rows="4"></textarea></div>
@@ -417,7 +460,7 @@ body.edition-2027 .promoters-application :is(input, select, textarea, button, a)
 <footer class="e27-footer"><div class="e27-wrap"><div class="e27-footer-top"><div><p class="e27-footer-wordmark">Milán.<br/><em>A todo color.</em></p><p class="e27-kicker" style="margin-top:24px">Milano Sensual Congress · 2027</p></div><div><p class="e27-kicker">El congreso</p><ul><li><a href="/artists" hreflang="en">Artistas</a></li><li><a href="/program" hreflang="en">Programa</a></li><li><a href="/parties" hreflang="en">Fiestas</a></li><li><a href="/es/masterclass">Masterclass</a></li><li><a href="/jacknjill" hreflang="en">Jack &amp; Jill</a></li></ul></div><div><p class="e27-kicker">Planifica tu visita</p><ul><li><a href="/tickets" hreflang="en">Pase</a></li><li><a href="/hotel" hreflang="en">Hotel</a></li><li><a href="/shuttle" hreflang="en">Autobús</a></li><li><a href="/faq" hreflang="en">Preguntas frecuentes</a></li><li><a href="/es/contacto">Contacto</a></li></ul></div><div><p class="e27-kicker">Sigue en contacto</p><ul><li><a aria-current="page" href="/es/embajadores" hreflang="es">Promotores</a></li><li><a href="/news" hreflang="en">Revista</a></li><li><a href="https://www.instagram.com/milanosensualcongress/" rel="noopener noreferrer" target="_blank">Instagram ↗</a></li><li><a href="/bachata-congress-2026" hreflang="en">Guía del congreso de 2026</a></li></ul></div></div><div class="e27-footer-bottom"><p>2027 Milano Sensual Congress<br/>Organizado en colaboración con <a class="underline" href="https://axcentdance.com/">AXcent Dance</a></p><div><a href="/terms" hreflang="en">Condiciones y privacidad</a><span>Milán, Italia</span></div></div></div></footer>
 <button aria-label="Pausar las animaciones" aria-pressed="false" class="e27-motion-toggle" hidden="" type="button">Ⅱ Animaciones</button>
 <script src="/js/home-motion.js?v=14" defer></script>
-<script src="/js/promoter-form.js?v=20261124" defer></script>
+<script src="/js/promoter-form.js?v=20261206" defer></script>
 <script src="/js/edition-motion.js?v=3" defer></script>
 </body>
 </html>

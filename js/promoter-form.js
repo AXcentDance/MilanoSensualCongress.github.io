@@ -1,17 +1,31 @@
 (() => {
   const form = document.querySelector('[data-application-form]');
-  if (!form || !window.fetch || !window.crypto?.randomUUID) return;
+  const confirmation = document.getElementById('application-received');
+  if (!form || !confirmation) return;
+  const formTitle = document.title;
+  const confirmationTitle = document.getElementById('receipt-title').textContent;
+  function updateView() {
+    if (location.hash === '#' + confirmation.id) {
+      document.title = confirmationTitle + ' | Milano Sensual Congress 2027';
+      confirmation.focus({preventScroll: true});
+    } else {
+      document.title = formTitle;
+    }
+  }
+  window.addEventListener('hashchange', updateView);
+  updateView();
+  if (!window.fetch || !window.crypto?.randomUUID) return;
   const status = form.querySelector('[role="status"]');
+  const initialStatus = status.textContent;
   const button = form.querySelector('button[type="submit"]');
   let lastPayload = '';
   let submissionId = '';
   let busy = false;
-  let submitted = false;
 
   form.addEventListener('input', event => event.target.setCustomValidity?.(''));
   form.addEventListener('submit', async event => {
     event.preventDefault();
-    if (busy || submitted) return;
+    if (busy) return;
     for (const field of form.querySelectorAll('[required]')) {
       if (!field.value.trim()) {
         field.setCustomValidity(form.dataset.emptyMessage);
@@ -38,17 +52,16 @@
       });
       const receipt = await response.json();
       if (!response.ok || receipt.ok !== true || receipt.submissionId !== submissionId) throw Error('Missing receipt');
-      submitted = true;
       form.reset();
-      for (const field of form.querySelectorAll('input, select, textarea')) field.disabled = true;
-      button.textContent = form.dataset.submitted;
-      status.textContent = form.dataset.success;
+      lastPayload = '';
+      status.textContent = initialStatus;
+      location.hash = confirmation.id;
     } catch {
       status.textContent = form.dataset.error;
     } finally {
       clearTimeout(timeout);
       busy = false;
-      button.disabled = submitted;
+      button.disabled = false;
     }
   });
 })();
