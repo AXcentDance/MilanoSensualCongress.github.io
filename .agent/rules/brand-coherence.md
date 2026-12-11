@@ -51,7 +51,12 @@ updated direction on subsequent new pages.
 - **Navigation and footer:** Carry over the homepage's logo treatment, glass
   navigation, mobile menu, language switcher, and footer styling. Adapt link
   paths and active states to the page and language; follow the
-  [breadcrumb contract](breadcrumbs.md).
+  [breadcrumb contract](breadcrumbs.md). Every public page, including articles,
+  archived editions and the error page, must show direct links to Weekend
+  schedule, Hotel and Transfer in its sticky header with the menu closed.
+  Run `python3 scripts/check_page_contract.py --headers-only --language en`
+  during English edits. At release, omit the language filter. Use the browser
+  navigation tests to verify visibility on phone, tablet and desktop.
 - **Buttons and controls:** Reuse the rounded primary CTA with the homepage's
   pink-to-purple gradient (`135deg`, `#ec4899` to `#8b5cf6`) and hover gradient
   (`#db2777` to `#7c3aed`). Match existing secondary buttons, links, and dark

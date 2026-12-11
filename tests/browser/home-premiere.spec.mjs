@@ -224,7 +224,7 @@ for (const path of ['/', '/it/']) {
     expect(masterclassColors.background[0], 'The masterclass uses the red accent').toBeGreaterThan(Math.max(...masterclassColors.background.slice(1)));
     for (const contrast of masterclassColors.textContrast) expect(contrast, 'Masterclass text stays readable on its red background').toBeGreaterThanOrEqual(4.5);
     await expect(learning.locator('.learning-program')).toHaveText(italian ? 'Programma in arrivo' : 'Programme out soon');
-    await expect(page.locator('a[href="/program"], a[href="/it/programma"]')).toHaveCount(0);
+    await expect(page.locator('nav.e27-nav .e27-visit-links a').first()).toHaveAttribute('href', italian ? '/it/programma' : '/program');
     const ticketLinks = page.locator('a.premiere-ticket');
     expect(await ticketLinks.count(), 'Pass purchase retains the ticket graphic').toBeGreaterThan(0);
     expect(await ticketLinks.evaluateAll(links => links.map(link => link.getAttribute('href'))))

@@ -651,8 +651,11 @@ INLINE_SUPPLEMENTS = {
     "it/news/livelli-workshop-bachata-congresso.html": ["css/workshop-levels-guide.css"],
     "news/bachata-congress-alone-solo-dancer-guide.html": ["css/solo-congress-guide.css"],
     "it/news/congresso-bachata-da-soli-guida-ballerini.html": ["css/solo-congress-guide.css"],
-    "hotel.html": ["css/hotel.css"],
-    "it/hotel.html": ["css/hotel.css"],
+    "program.html": ["css/weekend-schedule.css"],
+    "it/programma.html": ["css/weekend-schedule.css"],
+    "de/wochenendprogramm.html": ["css/weekend-schedule.css"],
+    "es/programa.html": ["css/weekend-schedule.css"],
+    "fr/programme.html": ["css/weekend-schedule.css"],
 }
 
 

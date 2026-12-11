@@ -226,7 +226,7 @@ Abfahrtszeit noch zu bestätigen
 
 16:00
 
-[Busfahrplan MXP–Devero](https://milanosensualcongress.com/shuttle)
+[Busfahrplan MXP–Devero](https://milanosensualcongress.com/de/flughafentransfer)
 
 ZWEI KATEGORIEN
 

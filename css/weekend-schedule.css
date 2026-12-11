@@ -1,0 +1,43 @@
+.weekend-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 20px;
+  align-items: start;
+}
+.weekend-day {
+  min-width: 0;
+  overflow: hidden;
+  background: var(--e27-surface);
+  border: 1px solid var(--e27-line);
+  border-radius: var(--e27-radius);
+}
+.weekend-day header {
+  padding: 22px 24px;
+  background: var(--e27-surface-raised);
+  border-bottom: 1px solid var(--e27-line);
+}
+.weekend-day .stage-stop-date {
+  display: block;
+  margin: 0 0 8px;
+  color: var(--e27-gold);
+  text-transform: uppercase;
+}
+.weekend-day h3 {
+  margin: 0;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.1;
+  letter-spacing: -.045em;
+}
+.weekend-day ul { list-style: none; margin: 0; padding: 0 18px; }
+.weekend-day li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 2px 12px;
+  padding: 14px 0;
+  font-size: 14px;
+}
+.weekend-day li + li { border-top: 1px solid var(--e27-line); }
+.weekend-day li strong { font-weight: 600; }
+.weekend-day li span { white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--e27-sage); }

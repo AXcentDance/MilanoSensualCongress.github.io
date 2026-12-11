@@ -29,7 +29,7 @@ for (const entry of sitePages()) {
     }), 'The main heading is visible without an opacity reveal').toBe(true);
 
     const is2026Notice = ['change-name-ticket.html', 'it/change-name-ticket.html'].includes(entry.file);
-    const logoStem = is2026Notice
+    const logoStem = is2026Notice || await page.locator('nav.glass-nav').count()
       ? 'milano-sensual-congress-official-logo-nav'
       : 'milano-sensual-congress-official-logo-nav-2027-teal-v57';
     const navLogo = page.locator(`nav img[src*="${logoStem}"]`);
@@ -46,13 +46,22 @@ for (const entry of sitePages()) {
     }
     const home = language === 'en' ? '/' : '/' + language + '/';
     const hasBookingHeader = isHome || /^\/(?:promoters|it\/promoters|de\/botschafter|es\/embajadores|fr\/ambassadeurs)$/.test(entry.path);
-    const homeOnlyNav = ['shuttle.html', 'it/navetta.html'].includes(entry.file);
+    const header = page.locator('nav.e27-nav, nav.glass-nav');
+    const visitLinks = header.locator('.e27-visit-links a');
+    await expect(visitLinks).toHaveCount(3);
+    for (const link of await visitLinks.all()) {
+      await expect(link).toBeVisible();
+      await expect(link).toBeInViewport({ ratio: 1 });
+      if (await link.getAttribute('href') === entry.path) await expect(link).toHaveAttribute('aria-current', 'page');
+    }
+    const homeOnlyNav = await page.locator('body.scene-shuttle').count() > 0;
+    const legacyHeader = await page.locator('nav.glass-nav').count() > 0;
     if (hasBookingHeader || homeOnlyNav) {
       await expect(page.locator('nav.e27-nav .e27-brand')).toHaveAttribute('href', home);
-      await expect(page.locator('nav.e27-nav a')).toHaveCount(hasBookingHeader ? 7 : 1);
+      await expect(page.locator('nav.e27-nav a')).toHaveCount(hasBookingHeader ? 10 : 4);
       await expect(page.locator('nav.e27-nav button')).toHaveCount(0);
-    } else {
-      const names = /^\/(?:de\/|es\/|it\/|fr\/)?(?:[^/]*masterclass[^/]*|contact|kontakt|contacto)$/.test(entry.path)
+    } else if (!legacyHeader) {
+      const names = await page.locator('body.scene-program, body.scene-hotel').count() || /^\/(?:de\/|es\/|it\/|fr\/)?(?:[^/]*masterclass[^/]*|contact|kontakt|contacto)$/.test(entry.path)
         ? { en: 'English', de: 'Deutsch', es: 'Español', it: 'Italiano', fr: 'Français' }
         : { en: 'EN', it: 'IT' };
       for (const [code, name] of Object.entries(names)) {
@@ -75,7 +84,8 @@ for (const entry of sitePages()) {
         dpr: devicePixelRatio,
       };
     });
-    expect(logoGeometry.source, 'Navigation selects a bounded logo variant').toMatch(new RegExp(`/${logoStem}(?:_(?:100|175|300)w)?\\.webp$`));
+    const logoWidths = legacyHeader ? '100|200|300' : '100|175|300';
+    expect(logoGeometry.source, 'Navigation selects a bounded logo variant').toMatch(new RegExp(`/${logoStem}(?:_(?:${logoWidths})w)?\\.webp$`));
     expect(logoGeometry.pixels.width, 'The selected logo has enough pixels for its rendered size and device density').toBeGreaterThanOrEqual(Math.floor(logoGeometry.rendered.width * logoGeometry.dpr) - 2);
     expect(Math.abs(logoGeometry.rendered.width / logoGeometry.rendered.height - logoGeometry.pixels.width / logoGeometry.pixels.height), 'The navigation logo retains its image proportions').toBeLessThan(.03);
 

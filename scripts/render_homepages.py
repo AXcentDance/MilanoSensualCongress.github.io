@@ -1,6 +1,5 @@
 """Build the four static homepage translations from the English homepage."""
 import argparse
-from functools import lru_cache
 from html import escape
 import json
 import re
@@ -9,9 +8,9 @@ from urllib.parse import urljoin, urlsplit
 from bs4 import BeautifulSoup, Comment
 
 from event_facts import SITE
-from generation_support import GenerationError, read_page, run_generator, verify_outputs, write_outputs
+from generation_support import GenerationError, run_generator, verify_outputs, write_outputs
 import render_home_nations as nations
-from site_files import HOMEPAGES, ROOT, page_url_path
+from site_files import HOMEPAGES, ROOT, page_url_path, translated_destinations
 from sync_social_meta import CardBuild, process as social_metadata
 
 NAMES = {'en': 'English', 'de': 'Deutsch', 'es': 'Español', 'it': 'Italiano', 'fr': 'Français'}
@@ -49,16 +48,6 @@ def translate(text, lang, catalog, context=''):
     if key in catalog['shared'] or not any(c.isalpha() for c in key):
         return text
     raise GenerationError(f'{lang}: add a homepage translation for {key!r}')
-
-
-@lru_cache(maxsize=None)
-def translated_destinations(path):
-    """Get the published slugs from the destination's own language links."""
-    filename = path.lstrip('/')
-    page = ROOT / (filename + 'index.html' if path.endswith('/') else filename + '.html')
-    soup = read_page(page)
-    return {link['hreflang']: urlsplit(link['href']).path
-            for link in soup.select('head link[rel="alternate"][hreflang][href]')}
 
 
 def localize_graph(node, lang, tr):

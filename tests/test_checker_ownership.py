@@ -26,6 +26,14 @@ class CheckerOwnershipTests(unittest.TestCase):
     def test_current_homepage_passes_the_consolidated_contract(self):
         self.assertEqual(audit_page(self.html, 'index.html'), [])
 
+    def test_footer_links_do_not_satisfy_header_navigation(self):
+        for path, name in [('/program', 'Weekend schedule'), ('/hotel', 'Hotel'), ('/shuttle', 'Transfer')]:
+            with self.subTest(path=path):
+                soup = self.page()
+                link = soup.select_one(f'nav.e27-nav .e27-visit-links > a[href="{path}"]')
+                soup.footer.append(link.extract())
+                self.assertIn(f'header needs one labelled {name} link to {path}', audit_page(str(soup), 'index.html'))
+
     def test_required_page_elements_still_reject_missing_and_duplicate_tags(self):
         cases = [
             ('title', 'exactly one head title required'),

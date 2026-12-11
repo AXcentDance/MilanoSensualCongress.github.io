@@ -934,6 +934,18 @@
       "es": "Reserva tu pase",
       "it": "Prenota il tuo pass",
       "fr": "Réserve ton pass"
+    },
+    "Weekend schedule": {
+      "de": "Wochenendprogramm",
+      "es": "Programa del fin de semana",
+      "it": "Programma del weekend",
+      "fr": "Programme du week-end"
+    },
+    "Transfer": {
+      "de": "Transfer",
+      "es": "Traslado",
+      "it": "Transfer",
+      "fr": "Transfert"
     }
   }
 }

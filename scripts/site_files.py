@@ -5,6 +5,8 @@ An intentional utility page needs both an entry below and a head robots noindex;
 adding noindex to any other public page is an error, never a silent exclusion.
 This policy selects files; noindex is not access control for private content.
 """
+from functools import lru_cache
+from urllib.parse import urlsplit
 import os
 from pathlib import Path
 import re
@@ -102,6 +104,16 @@ def page_url_path(page):
     if page.endswith('/index.html'):
         return '/' + page[:-len('index.html')]
     return '/' + page.removesuffix('.html')
+
+
+@lru_cache(maxsize=None)
+def translated_destinations(path):
+    """Get the published slugs from the destination's own language links."""
+    filename = path.lstrip('/')
+    page = ROOT / (filename + 'index.html' if path.endswith('/') else filename + '.html')
+    soup = read_page(page)
+    return {link['hreflang']: urlsplit(link['href']).path
+            for link in soup.select('head link[rel="alternate"][hreflang][href]')}
 
 
 def page_manifest(root=ROOT):

@@ -20,3 +20,10 @@ main p a:not(.btn-primary):not(.btn-secondary):not(.levels-button) { text-decora
   html { scroll-behavior: auto !important; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+.glass-nav:has(.e27-visit-links) { top: 0; }
+.glass-nav .container > a img { height: 56px; width: auto; }
+.glass-nav .e27-visit-links { display: flex; justify-content: center; gap: clamp(16px, 5vw, 32px); border-top: 1px solid #ffffff26; }
+.glass-nav .e27-visit-links a { display: grid; place-items: center; min-height: 44px; color: white; font-size: 13px; font-weight: 600; }
+.glass-nav .e27-visit-links a:hover { text-decoration: underline; }
+body:has(> .glass-nav .e27-visit-links) > main { margin-top: 44px; }

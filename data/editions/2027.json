@@ -138,6 +138,12 @@
   },
   "provisionalProgramme": {
     "status": "provisional-not-confirmed",
+    "basis": "Provisional activity windows from the 2027 planning timetable. Friday workshops follow the assigned table rows, as confirmed by the organizer on 10 December 2026.",
+    "confirmation": {
+      "recordedOn": "2026-12-10",
+      "source": "Organizer supplied the MSC 2027 timetable and selected the Friday workshop table hours of 18:00–23:50.",
+      "scope": "Public activity windows only. The final class timetable and room assignments remain unannounced."
+    },
     "days": [
       {
         "date": "2027-11-19",
@@ -145,12 +151,17 @@
           {
             "activity": "workshops",
             "start": "18:00",
-            "end": "23:00"
+            "end": "23:50"
+          },
+          {
+            "activity": "jack-and-jill",
+            "start": "22:00",
+            "end": "23:50"
           },
           {
             "activity": "social",
             "start": "23:00",
-            "end": "05:00",
+            "end": "05:30",
             "endsNextDay": true
           }
         ]
@@ -161,17 +172,44 @@
           {
             "activity": "workshops",
             "start": "10:00",
-            "end": "20:00"
+            "end": "18:50"
+          },
+          {
+            "activity": "lunch",
+            "start": "13:00",
+            "end": "13:50"
+          },
+          {
+            "activity": "lunch",
+            "start": "14:00",
+            "end": "14:50"
           },
           {
             "activity": "afternoon-social",
             "start": "16:00",
-            "end": "20:00"
+            "end": "20:30"
+          },
+          {
+            "activity": "jack-and-jill",
+            "start": "19:00",
+            "end": "20:30"
+          },
+          {
+            "activity": "evening-meal-break",
+            "start": "20:30",
+            "end": "22:00"
+          },
+          {
+            "activity": "shows",
+            "start": "23:00",
+            "end": "00:30",
+            "endsNextDay": true
           },
           {
             "activity": "social",
-            "start": "23:00",
+            "start": "00:30",
             "end": "05:00",
+            "startsNextDay": true,
             "endsNextDay": true
           }
         ]
@@ -181,8 +219,8 @@
         "sessions": [
           {
             "activity": "workshops",
-            "start": "11:00",
-            "end": "16:00"
+            "start": "10:00",
+            "end": "15:50"
           },
           {
             "activity": "afternoon-social",
@@ -197,6 +235,7 @@
       "check-in",
       "chill"
     ],
+    "presentation": "Remove hero date/hotel repetition, the abstract 03 orbit and the day jump links. Keep provisional status next to the timetable.",
     "homepageNotice": {
       "en": "Programme out soon",
       "it": "Programma in arrivo"

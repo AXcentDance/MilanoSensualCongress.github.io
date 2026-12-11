@@ -1,12 +1,28 @@
 #!/usr/bin/env python3
 """Structural prerequisites for every present and future public page."""
+import argparse
 import json
 import re
 import sys
 from collections import defaultdict
 from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
-from site_files import HOMEPAGES, LOCALES, ROOT, indexing_issues, page_is_indexable, page_language, page_url_path, site_pages
+from site_files import HOMEPAGES, LOCALES, ROOT, indexing_issues, page_is_indexable, page_language, page_url_path, site_pages, translated_destinations
+
+
+def header_issues(soup, page):
+    headers = soup.select('nav.e27-nav, nav.glass-nav')
+    if len(headers) != 1:
+        return ['exactly one main navigation header required']
+    language = page_language(page)
+    errors = []
+    for path, name in [('/program', 'Weekend schedule'), ('/hotel', 'Hotel'), ('/shuttle', 'Transfer')]:
+        href = path if language == 'en' else translated_destinations(path).get(language, path)
+        links = headers[0].select(f'.e27-visit-links > a[href="{href}"]')
+        label = links[0].get_text(' ', strip=True) if len(links) == 1 else ''
+        if not label or (language == 'en' and label != name):
+            errors.append(f'header needs one labelled {name} link to {href}')
+    return errors
 
 
 def audit_page(html, page):
@@ -57,6 +73,7 @@ def audit_page(html, page):
         expected = page_url_path(page)
         require(canonicals[0].get('href') == 'https://milanosensualcongress.com' + expected, 'canonical must match the clean page URL')
     require(len(soup.find_all('main')) == 1, 'exactly one main landmark required')
+    errors.extend(header_issues(soup, page))
     require(len(soup.find_all('h1')) == 1, 'exactly one H1 required')
     require(len(soup.find_all('script', type='speculationrules')) == 1, 'one speculation-rules block required')
     for asset in ['site-analytics.js', 'prefetch-fallback.js']:
@@ -93,10 +110,18 @@ def audit_page(html, page):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--headers-only', action='store_true', help='Check the three required header links on each page')
+    parser.add_argument('--language', choices=LOCALES, help='Limit checks to this language')
+    args = parser.parse_args()
     errors = []
     versions = defaultdict(set)
-    for page in site_pages():
+    pages = [p for p in site_pages() if not args.language or page_language(p) == args.language]
+    for page in pages:
         html = (ROOT / page).read_text()
+        if args.headers_only:
+            errors.extend(f'{page}: {error}' for error in header_issues(BeautifulSoup(html, 'html.parser'), page))
+            continue
         errors.extend(f'{page}: {error}' for error in audit_page(html, page))
         for src, version in re.findall(r'(?:src|href)="(/(?:css|js|vendor)/[^"?]+)\?v=([^"&]+)', html):
             versions[src].add(version)
@@ -106,7 +131,7 @@ def main():
     if errors:
         print('\n'.join(errors))
         return 1
-    print(f'{len(site_pages())} page contracts passed')
+    print(f'{len(pages)} {"headers" if args.headers_only else "page contracts"} passed')
     return 0
 
 

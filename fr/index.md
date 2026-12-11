@@ -226,7 +226,7 @@ Horaire de départ à confirmer
 
 16 h
 
-[Horaires de la navette MXP–Devero](https://milanosensualcongress.com/shuttle)
+[Horaires de la navette MXP–Devero](https://milanosensualcongress.com/fr/transfert)
 
 DEUX CATÉGORIES
 

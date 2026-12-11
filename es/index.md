@@ -226,7 +226,7 @@ Hora de salida por confirmar
 
 16:00
 
-[Horario del autobús MXP–Devero](https://milanosensualcongress.com/shuttle)
+[Horario del autobús MXP–Devero](https://milanosensualcongress.com/es/traslado)
 
 DOS CATEGORÍAS
 

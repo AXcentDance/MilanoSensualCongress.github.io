@@ -1,424 +1,460 @@
 {
   "pages": {
     "BookHotel.html": {
-      "fingerprint": "8fef13c4352ef37d3c5cb64ace4b3b07498bc3eea84d1526bbd80b8867f5019b",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "e2da8e2febbc3a1a9c54f7fec15077acda9976787a7279b5fda284ad702ca211",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "artists.html": {
-      "fingerprint": "7fde739c8e9f6d7b8420a0c048f4165902f2d0e4149b3621de0eeb15972fd686",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "1f3747f2d91423b4b91dfc4851ec12f6de9d4e27948671925bd9cf787b8899cd",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "bachata-congress-2026.html": {
-      "fingerprint": "9177ffd923dae06989fc57ee3d5c0f6b21ea309b5c42a9a132330f5e47dae085",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "fcd3e69e5d70e8a7fb2f41126eb0468a3e007d6f5c3230261da772287f230216",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "bachata-partnerwork-masterclasses.html": {
-      "fingerprint": "c1ae0d2ea4a42258f550432b2d89acc49880caf8003acb35db8ed2c103dd76d5",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "770977a09291e7d3103ff2204e84281e25f73fbf037706668433e3bc6a809dea",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "bachata-sensual-lady-style-masterclass.html": {
-      "fingerprint": "2a104bb34f50b35f775ab5420f3d4422bb8247c8ce88873fbbdda0c141d82e81",
-      "lastmod": "2026-12-06T16:25:01+00:00"
+      "fingerprint": "df0377c5cd2b68a0c0b05c58a0a9be8214289bb3e722cd78382dec1464966a21",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "change-name-ticket.html": {
-      "fingerprint": "4f8396ef8260e711dc8fa64d74c47914ac6cdaf3e7dd8edc52f532d8c50d0b8d",
-      "lastmod": "2026-11-23T17:38:36+00:00"
+      "fingerprint": "0e74f43635b7cd2ea91a737ec7c2b1cf89361844a5e44c074505d322fd4b606d",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "contact.html": {
-      "fingerprint": "1dae01332edc2f9f9985cbecb5ba3f5a25f268a229b867ca02227063bded7b11",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "cf3c7516e3eeb5defb7f28cf62da11442c9daa8289b205f4e3735a12239958eb",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "de/bachata-partnerwork-masterclasses.html": {
-      "fingerprint": "74108c858f0bf927e4d4dd54cc0658fc8fa49850fe8e90d0f7461923c05fe24f",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "4d04d8a4d5b148a9ebf586b373b6cd6f0543fcff48eabd94ef44dbc6fe2b56e5",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "de/bachata-sensual-ladystyle-masterclass.html": {
-      "fingerprint": "b174486d9f06edfbc0bd73b61f4edb6f1ce95ae6a6fa4d109628a65677f15b55",
-      "lastmod": "2026-12-06T16:25:01+00:00"
+      "fingerprint": "283e263125a302b429e368bf794888baa09b575a78cb1d3de00c4bed9d6e5791",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "de/botschafter.html": {
-      "fingerprint": "db31783058e598c63cecd025ffa48cba38280d9203c57d94df4c3ca2c88db069",
-      "lastmod": "2026-12-06T16:14:11+00:00"
+      "fingerprint": "d318d781255cd1494413a86867a0ff6a716cd1b3697a32a120b1196ca3813279",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "de/dominikanische-bachata-masterclass.html": {
-      "fingerprint": "cadd499a72034c96953d695f0361ae05c512458d3bd251f9dcfd7b721dac4f5d",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "2956230ea9395006b94f14379ce9db1386955053c9c48116100489374607298f",
+      "lastmod": "2026-12-11T00:04:49+00:00"
+    },
+    "de/flughafentransfer.html": {
+      "fingerprint": "c88c3657a42ce1221304826d51fcdb487558585018a9b5ffb8e75960d1acc697",
+      "lastmod": "2026-12-11T00:04:49+00:00"
+    },
+    "de/hotel.html": {
+      "fingerprint": "3d51523d80784df601dedc97f5acd573e3b1a763397b9ae9e3f6203ba1eb1d18",
+      "lastmod": "2026-12-11T00:06:15+00:00"
     },
     "de/index.html": {
-      "fingerprint": "d329900acb27ec4a0c1f4e4f1f9fd0530f51cc3446645b9045ebd4256a80fa1f",
-      "lastmod": "2026-12-04T19:23:34+00:00"
+      "fingerprint": "2e6c6a835210713bcd977756179405a97a69704b005d2cb549e36e4195a23971",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "de/kontakt.html": {
-      "fingerprint": "3195e0f0ec9080c18385951bc50ab85ccceabea0362f638a1cb41af42c32f21f",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "aae62ac6ac628b771575ecb33b7bce78ecf455919b9ff723b33b4a347732b491",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "de/masterclass.html": {
-      "fingerprint": "f2d50e24474a5eb78a88541084765be699c6a1b5ad33c80e11a49cae051bc935",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "aec499c305642ae6b2746655edec17021c17697f3271dda7fd84e8b267907373",
+      "lastmod": "2026-12-11T00:04:49+00:00"
+    },
+    "de/wochenendprogramm.html": {
+      "fingerprint": "50aab29679025450707557cd64d7299be1b23a8ea50f1486e9db6e64fb323e65",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "dominican-bachata-masterclass.html": {
-      "fingerprint": "d8585a85ebfaec45e36379349a76b1980170400c696f5e9029e0729df98075d7",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "f8663c5a64d01afa1db9e2b42e5b36e5c4340f2b641a54cb2073a4325726ab52",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "es/contacto.html": {
-      "fingerprint": "26a6163d1eb36e53d44312f7a689700c5c99b8e611ca567530eff04d4cb4a79f",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "99e8ed2fbf2422c6f6622c126610103c9e5e1983bc0ed07ff588ee0b33d6fe86",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "es/embajadores.html": {
-      "fingerprint": "6e7317ed59e72a1700a70b3ba7b926dd675088a4a330f69728e68159b6f98c5a",
-      "lastmod": "2026-12-06T16:14:11+00:00"
+      "fingerprint": "d88b701b81437da52ac68ff4e7638f804af43653e0b0a629b648740fe92dea6c",
+      "lastmod": "2026-12-11T00:04:49+00:00"
+    },
+    "es/hotel.html": {
+      "fingerprint": "2637c68e071cf0a29a7242a23c270e8dd193269215a1b9a203dc97b2de546a72",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "es/index.html": {
-      "fingerprint": "6cdc53911d313f0ac9ec11dd9367fc006e96a44862ff19aa7feac7c2080abdc2",
-      "lastmod": "2026-12-04T19:23:34+00:00"
+      "fingerprint": "81b62cee2e1e1eab3fed36b4470a17a66ca4328f7cf575dfa818b1bf402f1af3",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "es/masterclass-bachata-dominicana.html": {
-      "fingerprint": "f88ad4d41fb4be7b792c7937e2e6e1fa5124a56f56cc5ea1b37f015def3eeb72",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "069a4d245c5f18bd347b65c10a22b8e26865394727e07ed22e9e09d4d92f0eff",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "es/masterclass-bachata-sensual-ladystyle.html": {
-      "fingerprint": "b06cf3740cb250573917b388a3527733ac404e3dc343d4d9bc925864e1eb89a9",
-      "lastmod": "2026-12-06T16:25:01+00:00"
+      "fingerprint": "fe88d9dd4092d86e5b7432cbf6d03c31d8171dcd768a992dfb5a4f42e78d809e",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "es/masterclass.html": {
-      "fingerprint": "8f934fb9055c34ca83697563e8af5034b0a333e682ce2a3f90dd8c515e3675ff",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "d05c8fe2b2f2beeb56d4249b643cca1bfb737fe0390813a09c4483199b5ad5ef",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "es/masterclasses-bachata-en-pareja.html": {
-      "fingerprint": "43170cc44c229c07df31987e4933e6608270d157e9ba88919616356ed422e2bb",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "4fa794475fc96052176cc950822e84c21e97cb5021438a33ae5941a3a048d7b4",
+      "lastmod": "2026-12-11T00:04:49+00:00"
+    },
+    "es/programa.html": {
+      "fingerprint": "2e9667074286186ad965b270ca79728f0a0cf35de6ef227d2382bdab3b68f402",
+      "lastmod": "2026-12-11T00:04:49+00:00"
+    },
+    "es/traslado.html": {
+      "fingerprint": "6adc76ce7cdfd9460edd3311607a657ef4ad2c8722c5a71e3941a1c1c87fb38c",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "faq.html": {
-      "fingerprint": "ba0d8a407fa7e77edd2ea55641de2394616a5c816f18ac24ffafccbf3bccccef",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "428a0d99e26ef69c1bf4a19b07ccbe0a789d73082777e45e4a7f7a493b77abaa",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "fr/ambassadeurs.html": {
-      "fingerprint": "0d18eb29e723bf41987793902f3d032885f4340c8b5b0a80f1bcfef9881ae5cb",
-      "lastmod": "2026-12-06T16:14:11+00:00"
+      "fingerprint": "910e23cfff596eccf5ef365d5cfc6e3e4a18aa68605779aa94976d9392f666be",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "fr/contact.html": {
-      "fingerprint": "53152c09b1f6ca01bd555e126da091aad005d7e9667ea81368832ceb592dbcf6",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "4922c316b3965aa130a1c3b6cce68e3f64b9c5586cd2c9d2602d106ed5bbf5e5",
+      "lastmod": "2026-12-11T00:04:49+00:00"
+    },
+    "fr/hotel.html": {
+      "fingerprint": "d6b7035ef66571f7676924b477c0b5e942798af60323307a292488b4309f3dab",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "fr/index.html": {
-      "fingerprint": "bd407837f789a1163da42ec81536b9a09d3e4eb41b53f9949d9f9636fe559bf8",
-      "lastmod": "2026-12-04T19:23:34+00:00"
+      "fingerprint": "93bd35c6f5dcb99092b11076a64822a6a304b5f48adeb3dbe24089ea1e4a2281",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "fr/masterclass-bachata-dominicaine.html": {
-      "fingerprint": "997f6efcefcc601ebef0e1514b3c0a26360c1139a0cf9366e738bfc478004f6d",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "2b026a33c02bfda9880bc7d88968d41e60655e9d090b804da267404827b547c7",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "fr/masterclass-bachata-sensual-ladystyle.html": {
-      "fingerprint": "8610084f1a71b6e29d52fd2a76c8701d3eebdf1df632604d99b89ff08175dc5d",
-      "lastmod": "2026-12-06T16:25:01+00:00"
+      "fingerprint": "777d2bad815ccd144cc29ed27f8a54b91849d255d0f611934acff81208b49412",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "fr/masterclass.html": {
-      "fingerprint": "a87807b9154151971cad3f1e7b05eea9645c67d180c03d42500ba00d1509c981",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "6420e8eb3f4c5a4b3ab40eab8646e01fdc9cb3b8c931c31b752bd8445ee309ce",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "fr/masterclasses-bachata-en-couple.html": {
-      "fingerprint": "8f0e57a208586dbdaaddb7407821dc857ce76491750fd2ed547fd3487d6a90ff",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "c65d52f7f6dd1944f94c66d4cdcca3bc9881ba018721c262159ba6fbd18865b4",
+      "lastmod": "2026-12-11T00:04:49+00:00"
+    },
+    "fr/programme.html": {
+      "fingerprint": "6e711d597a21e5f44599e44c67775ddfe9d67e96be02bc4d30260f861a377cf4",
+      "lastmod": "2026-12-11T00:04:49+00:00"
+    },
+    "fr/transfert.html": {
+      "fingerprint": "940a3ebead201fb417dc67577f2bf6c3c5533173e2c1c0df93f0581ed306fa9b",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "hotel.html": {
-      "fingerprint": "7ce82e362a88521515085f3ca64a30b584d84fee9860e1f0e08e34c714b1bae5",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "29f1d9bf5de94034cafddb1a2541a99bb7afba66b566341025d796b1ca43322e",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "index.html": {
-      "fingerprint": "895fd762a5e88e1d091b69b4ea1ab0053a54af8541de9e356936de62ce264240",
-      "lastmod": "2026-12-04T19:23:34+00:00"
+      "fingerprint": "10ff625f9d1d3b77266bf72a0f7a5e0ee778c564ef79fec92ad78958d0a4648e",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/BookHotel.html": {
-      "fingerprint": "fcb680cff4529120162049d0670c49aaa60c318723a1de55792bf43aeb43b21e",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "95a048d6ae6aacda5ce84a7f8ad17cedbe3d46133fb3c9a4d8e7629dc1b03cff",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/artists.html": {
-      "fingerprint": "43a2b270e739c182414e58a4c5ff0e976ad4d72a416224feb18226572a44e2c7",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "299f5a697735d41af095d78405f813b2c183a3e7c691364a2bce80035cd209ef",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/change-name-ticket.html": {
-      "fingerprint": "7df24d12c3a5e1ffc091fb919a88c6c449cdac268a72770a70989d7609ea817f",
-      "lastmod": "2026-11-23T17:38:36+00:00"
+      "fingerprint": "f64e255ac3dc9454921170809078dc419275726bf6340385598a9b675a0dabc6",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/congresso-bachata-2026.html": {
-      "fingerprint": "f00157ca5184fe2fec935d7c7fd327e2e5b38440e01c927236821b3a750f361a",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "502baffb6142ab5321a539ec5bd9e80c9cf1824cbf5b8c4289fd44d3aa0df340",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/contact.html": {
-      "fingerprint": "9dda10301a18c305218d49564346484410008ac3d6289938c7af60b50aa0a7d6",
-      "lastmod": "2026-12-04T13:34:03+00:00"
+      "fingerprint": "457c8c6840ff5fe859e567d7d0ec4d4b9826ca4173ca5fc7eb862a343040c564",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/faq.html": {
-      "fingerprint": "a5e4a85aa7c5463a41cd9efbb33088801895010025e6c9da927d10485efc4586",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "5ef3280b410f9f021528b8605182cafee53721a7895378f3e6b3a1ba4c661d76",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/hotel.html": {
-      "fingerprint": "0a6c6d7c9a6aef9fa79888f418d7a3c0236c10d2956111b56e5aa226d54fa448",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "85abc7694fdebab6be39d1446de887bfb94fa6f9c16607779e1c4e1715598816",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/index.html": {
-      "fingerprint": "7ad4a9840bd23165b9c793ec461362f521803ada37f6c7c9b3fa98f720779ec7",
-      "lastmod": "2026-12-04T19:23:34+00:00"
+      "fingerprint": "be7d8c483c61b2b2258fddcceb6a365ae00ae92380e2f6977115cfafddf81793",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/jacknjill.html": {
-      "fingerprint": "7370ba85bb4be6db4023e2bf2b977dfaa2fa4bba0111971427553713a3fd98d8",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "6480d0a68f63d16d872c2e444fa040d51306c64a979462ef61ba3e0ddcaaa6e2",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/masterclass-bachata-dominicana.html": {
-      "fingerprint": "d913701077a892c8c195248f66ba87aebc27704a884aa09667ffe4f624224209",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "4364754aa98430fc91fe37ae116585470a1a9d65ef6e4340fbf07b7625af4b14",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/masterclass-bachata-partnerwork.html": {
-      "fingerprint": "8647ca013c26ed28fb110d032487ad7003d0487b28a968f38efe12bdb2882c80",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "ba131030904306eefe65f9ea3770696d033c2541316087cbb0a67eb12cafed92",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/masterclass-bachata-sensual-lady-style.html": {
-      "fingerprint": "fbc6df5a0c7af66e8fa8464d10a20fbebf24e346bff1af4f3e79d4a7ef986a42",
-      "lastmod": "2026-12-06T16:25:01+00:00"
+      "fingerprint": "2542c84a3abeb24c36bd0e8dcb4674cb6b8653417ce9b43e2538a74b5288c0a6",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/masterclass.html": {
-      "fingerprint": "7e86c9c0cc174c0361b1e2acd290e5c714b282115ad094aeb3dfa7deebaa1055",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "c8142c86c675e81b9f9aa8ebca4c97cba18d64d0ee9d0f004d6fe66927713303",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/navetta.html": {
-      "fingerprint": "d91d56dd40df17e9ff2d2bba1cce1891a2135c17b597ef4b9b6d0a8867c402db",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "7859c710fab0995efc25213a1f4732fcbd9552159479984b570bfff8e0d90f46",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news.html": {
-      "fingerprint": "9f0b11ec7aa9ebaf73c77594b14cf24efb8aca9aa5a4cb5560a49fba4171807d",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "c576839c6837e70e4ad7e254d8b35016dc9ebad7644616ead739e22c8e7007a5",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/agustinyalba-stelle-nascenti-bachata-sensual.html": {
-      "fingerprint": "6360846c33dd1a3e9b2b0bf212d4dd4d7117449d4edd15d76de25818fce48ca8",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "a906719bb2c814d27373eb5fe98ecb73e40b082c6a0ac2d570cd16702de0a718",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/aitor-gomez-bachata-sensuale-radici-dominicane.html": {
-      "fingerprint": "491216a3ab078dd97883276f4dace537fcb40c08333a1a6fd76841ce772ad2b4",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "8379d141f7db526f8d098d659b45d5ab03feef76b2070efa797b1699d9842c57",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/aumento-prezzi-full-pass-masterclass-15-giugno-2026.html": {
-      "fingerprint": "0cf1fe07d7e8390dff4657e7f9f51a88f7aabbd938ef455a83c2845d1104f2e0",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "9d4ed6624a1601fd06b1837e147688932eab627d86c5aa052dbb0e9638205bcb",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/bachata-italia-2026-milano-meta-ballo.html": {
-      "fingerprint": "a6a646eddf1658e34e7116c9e1d8823e5bef14940b3f801291cad4ab0b011b90",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "312ce2bdafa3b111ab9c2f62551703f0b0c3543f917085e626356bb8cb9db1cf",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/calendario-festival-bachata-europa-2026-2027.html": {
-      "fingerprint": "0caa5d7a6bc855b4bda07d472cc3beac8e5e1ef6dfb77bac418e1f4e7efe3402",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "d30e58571e63034b98faddf1d28beeb6c86638cfe4c5e002744b17844cb26543",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/congresso-bachata-da-soli-guida-ballerini.html": {
-      "fingerprint": "33f371fe961d2e11ba6f5b888f5d351756d5539575640ae070525e72c9cf026b",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "3d5108d2f9c2ac243d95baee012745b50110809d0c2440ad64289be296f183a5",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/corsi-settimanali-vs-congressi-bachata.html": {
-      "fingerprint": "3c080439329cd8a7e828555c1b4e508daf74ea9c59f9b2384e68b2a5b5651e3c",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "fa6a14440a13496ecc1c7bca8cbe67e74f80404ef56f8511964913f48bd9e912",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/cosa-aspettarsi-da-un-congresso-di-bachata-2026.html": {
-      "fingerprint": "ba7690238881c3f8c50668ed926bd2081321a135f9a9183b4170dc7f98322388",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "245cbdb1e592c292ec096edf8e22ec463820b8080a5e2eb6647bb8a7817c79a9",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/cristian-y-gabriella-maestri-bachata-mondiali-2026.html": {
-      "fingerprint": "00f6ae6adf13fd6343d4b89f85924c9b9bcd30665d5ebfdcad2ab077f84db549",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "f68ff78da141876890905a8f9c08e3d8f6480d8b74a3e0da1539241425574426",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/david-y-ines-maestri-bachata-sensual-2026.html": {
-      "fingerprint": "785f37bf2c176c39725b4140267d46f1e0caef9f8d1065b521ad4f97263869b8",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "30c2d7dccb360855849df956c7dde33b63473557c99d9577ea984da01417d310",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/devero-hotel-esaurito-as-cambiago-2026.html": {
-      "fingerprint": "b5200a7c8650208f58a102680b387fb0014c21f75c0adf721c279f5fbcbe614f",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "cb2c72436f58d92129fd2ce14da3e8e22a3231e7f8ce64e6836e44fcf7f20afb",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/etichetta-congresso-bachata-social-workshop-party.html": {
-      "fingerprint": "367adc4b7b2519b1dc1af2f9dc74f04d9aab492ed50f926e67eda933c5038a99",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "863c5f40b71cbdd7d6472fe860cc9e46587a2019157a34165b232e10e0362844",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/festival-bachata-milano-2026-2027.html": {
-      "fingerprint": "e6188e5c9bf1a85e32ed5db181cb6203f85ab5b9110e6ecff197018a89dbe6de",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "c89b9e6aefce5158e1c684900eec753a479343b48c15441c40cc5c9d6390b23e",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/gero-y-migle-maestri-bachata-sensual-2026.html": {
-      "fingerprint": "360725f195c01044769497401b1dd82af60e75b6d8352f8c6efdb38d155ce7a7",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "359c0af568d82b5a2a05ac7a6f0e98b668a6aa5033984192241b3a8718d50681",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/guida-viaggio-bachata-milano-2026.html": {
-      "fingerprint": "47b8a8ecdd70161412b40cbfa8fbc62161e411511f3337b573b2b03c1da44bad",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "7d732014c07de601fe2d12b28b3654aecd18fb2c55f52dd7d43368f154c9208f",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/i-5-migliori-congressi-bachata-europa-2026.html": {
-      "fingerprint": "2dcf39dd64db9ee40627be9b4e8036ba8fecec34a70fb4c3955b1789a8a4c9f6",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "008e46b00d8fa49bb2f50df81f50e48dc0d9baf656d5541086b31436840c5bd1",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/irene-y-tomas-maestri-bachata-sensual.html": {
-      "fingerprint": "afb8b48420dde1fa0add1121db174bfb9c570f6895224e3d7aa6cfd84af99955",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "81eddfe2221c471b9448f3fc235e31c52663de91c90429354b2f85ead7fc0f67",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/klau-y-ros-maestri-endless-bachata-2026.html": {
-      "fingerprint": "92817050955796e5fd61c6e1ef188fe1168cb3349fa60186eac0bc42c8803688",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "2da82440598014e4ae2586f5778e227efc36deeff742c6f195372a86d2540bdb",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/livelli-workshop-bachata-congresso.html": {
-      "fingerprint": "b39cd58e33a2de38afbba634a64e4ed673a8fd2263fe817e688f49a267d3f441",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "d0154d3b376abc9287ea237a37ad4cc837a32600db2b1b553f8eb9bfefb05112",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/migliore-festa-bachata-italia-2026.html": {
-      "fingerprint": "207ea056e26a6752124cd9f088f87c0aebcb86bd925770fc3877a07cae81e428",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "4087c1748ca255756c4f1bca5a2a84937b86f3ebccd841d0b214e8613bb4706c",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/news/nacho-y-silvia-bachata-esencia-nuova-generazione.html": {
-      "fingerprint": "168115d313260e6f332103b417fa69938976dc0c2a068c27f1a9b38a5512575d",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "a034b296ffc42b34031d988986de4caa3608e61bba5220cc79872225c987053a",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/orari-2026.html": {
-      "fingerprint": "6cbb95ae00bc243f223b6f45e180b70ab88b778493caed3e233ced605d287dd3",
-      "lastmod": "2026-11-24T10:43:01+00:00"
+      "fingerprint": "a8307445d5c7120e24d515353c7c3d4d57a8fa5d0beb3177fafcdbd2c234f99d",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/party.html": {
-      "fingerprint": "fd6e3e153aa9ef48538263110d2e85f94083e0822138e43c345c2434ac87e253",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "2073507693c972988ca694073a5ce4254fa308d3159fb73ee020676df4e84154",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/programma.html": {
-      "fingerprint": "3586475c6c50551cbb456f242e6025760c6895409ef39cdaa31aba0aa976dcf9",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "170cc2f870fe74e16857bc6de0f50ded3994d0e972308a81453c3000179b3ac2",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/promoters.html": {
-      "fingerprint": "70290e9a1ff6756bb79e7d67277f63b445757073153f4168335bb5ca2abdf0dc",
-      "lastmod": "2026-12-06T16:14:11+00:00"
+      "fingerprint": "1f8f71bdd34c3a649c8f9eaef4e9e84ce1d32ec81bbeb46f6dd7c452d3a80768",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/terms.html": {
-      "fingerprint": "095a1e8ddcb6c80614e6a6c8537d14944d84d2cc21b0ddaf9b9f4d9f51d939ff",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "893c84eb831c5427d7ed0bdf4789df6ca3da7b66d269b006d038d6c3cbd11e4d",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/tickets.html": {
-      "fingerprint": "1a939715129acf108a7996d16966db67e41a217058112804d97575585ead2540",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "0dadcfa3f4eeb3d2017c256b09ed37f59bdc43ecdfe020da9ccbd32684540a54",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "jacknjill.html": {
-      "fingerprint": "af709bc660883fee7df6768dd98402250d70f495543dc3d34bec879017dc6860",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "54401f48a7f7ec37ec8c2929a451826fe38f934e969c601a2d236f983a8781eb",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "masterclass.html": {
-      "fingerprint": "687619e67f298f054690095bc17c09d7ea6e809958cd34bbd5ec840c6882c40f",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "f67cad85dcb4c4aff33129dc552172e8c801e7dd049d2bb2e72dd4411d040650",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news.html": {
-      "fingerprint": "e76d2432e9cb4b497c756c5adfb9dc6ffafa557cca805c52e555aa8503563e57",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "df330ed2a19a6837071253236291e22957307d541e6b62c39b6aa8ac6b2b81a0",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/agustinyalba-bachata-sensual-rising-stars.html": {
-      "fingerprint": "eae55dc839a84eb466cd4062b39c34c14cd764e138c05d5db43123b67c9b615e",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "570cd43128dc6bb65aa5dac681caac1162bf4b99167bb3fca40f15fd7bd4f160",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/aitor-gomez-bachata-sensual-dominican-roots.html": {
-      "fingerprint": "472ec8fa9c571c743e2906a51c4c24b067c4e900270d0f76e824a9361471759e",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "2f383aeedd42deef8a0171db8039ab2b8a7ddc928268b1ff8c023281484102ee",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/bachata-congress-alone-solo-dancer-guide.html": {
-      "fingerprint": "0ba8c18e97d1480aa91975f95375bccaaf9716def35e9f441cbdc6074ddcd7e7",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "efcbed6465dd4b5ab8029d54326133091885dbbf758353e976dd36b554b7f5cc",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/bachata-congress-etiquette-social-dancing-workshops-parties.html": {
-      "fingerprint": "a9df78fa7a0cecddcf48fa9c0adbc8febdc360bb5bca1104a810e9f04375e00b",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "c1ea508680d4a8ecf1dd27e290d631bcd1f3b8b578e81374732bc75bc6dc132e",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/bachata-festivals-europe-2026-2027-calendar.html": {
-      "fingerprint": "a91e0c28b4a14630e1422c2aa27e5e66608494e9c1daa2d49d05601253dd2c05",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "9a1738fc780258b356f87cc7534e8ce421fa826bfc4081edd940bd90685c14a5",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/bachata-festivals-milan-2026-2027.html": {
-      "fingerprint": "8091807697cc9fca4555357c64907b1679310f594eae164fc1ef0ee0b20f29a0",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "f0c69541c770accec3d854689f269cd63afb6150be966d74b3b4427c6eb528e5",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/bachata-italy-2026-milan-dance-destination.html": {
-      "fingerprint": "a9204bc1a49f11e127e9ef4c600fba1d29e2c0bb2a2028a99910c72c2f7325e2",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "fc0569c47160abbc23e7826cb94ffca1d5a820128ad4d363a7ce461c26eb2759",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/bachata-workshop-levels-guide-congress.html": {
-      "fingerprint": "9f8bda63e12369566b248e0aa817994663b91d28982149bd46f7c2ffea3b29b9",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "3e6202d3926a07a11e9f4a5edefd483d46b067fea23299401931ec81abc56bdf",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/best-bachata-party-italy-2026.html": {
-      "fingerprint": "d2f06c7b37b529cc330e131c3129980f559a97269c1d92eecfad914a9ff50ee9",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "39ad5f1d323f1409fb62f0403aab5b353a91a93c14225f5b134c4b0514c45547",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/cristian-y-gabriella-bachata-world-masters-2026.html": {
-      "fingerprint": "84d169fb9bf3a39a706941c7b0f58cbc26c1a2f76d1e2320d2b1a0b7a96e153f",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "f3645f53305b945e0e3f58918ee51963ee14377d6e4e5403dc36ead96f2f5efc",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/david-y-ines-bachata-sensual-masters-2026.html": {
-      "fingerprint": "bc01b2d13a29eb57c67192ff4ff3b0642b40f65aee70035288607f3b9d9f6c5d",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "f5b2c42cebd6326ee3165268adaf4d369febe28d845e163867b4e5b0328091c7",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/devero-hotel-sold-out-as-cambiago-2026.html": {
-      "fingerprint": "8b37ffc8cf45948647c3e572a0318b40894c7859b971b13c206338cb3041811d",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "94e2963524b9c2df2708b3907360850376e1433167d7b0e467c53d610de269e8",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/full-pass-masterclass-price-increase-june-15-2026.html": {
-      "fingerprint": "325fc7245bbe24c6856e3f1700cb812565be042ed2ec11ddd6a845af96d6a9b8",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "44aadaf8e77e39d4a2246280a61a3349dc889fb3e6d873e162c80028947087fd",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/gero-y-migle-bachata-masters-2026.html": {
-      "fingerprint": "d3a097156f6bd9b9210c63308b51503dffd7effdb60d32fbcd0898c650811d14",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "5dc3daf2616c80518c9e459277f4848496fb4972c147ff4a8c6a14b11e9bd1a5",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/irene-y-tomas-bachata-sensual-masters.html": {
-      "fingerprint": "f3b7020911c0615962762cb12b933ae1fed779c405ad46e9b9e0b14ccd24a49f",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "d36f6439099117119b2282e787211ac4eda5682027e83d1eb463e3b9253af049",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/klau-y-ros-endless-bachata-masters-2026.html": {
-      "fingerprint": "9045847074b70d53a1be27d7ebdf6bc91d5765afd01379411313764ad188cd16",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "383bf34428a9888c16218547cc711a205f41f1b6dcd80a6532b43ca05c65a5a3",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/milan-bachata-travel-guide-2026.html": {
-      "fingerprint": "b9bc3fee80113ce0a444520d1ef61f4248a8a40db254664667cf954ae80616ec",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "fd565bd1ea6ac68340817dce1230f9d4cd92946a4834094a0ef7606ad0f0bdf7",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/nacho-y-silvia-bachata-esencia-new-generation.html": {
-      "fingerprint": "36b894769067b67380cbb5244f18f6ef9f3785eeb15e6ded2c02a09ef5aa7839",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "f4c102917a21b09cf19a7e783d074e092036b4759df7adb7a08e9b4a8900748d",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/top-5-bachata-congresses-europe-2026.html": {
-      "fingerprint": "4e93b71ffd88d4e7ad8a62adf776a845b920aee985a9dcae881b92bfcd2c708d",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "9aa966ed2e315a8bbda0139891582058fb43c8e117cc6f7cd3248af7aa02da00",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/weekly-classes-vs-bachata-congresses.html": {
-      "fingerprint": "057eaa8b8da09006ee1280e09fcc09505269465dd29e008b7957c7e3405c2d76",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "5a9615e4bf115b60ee040258e62e024f3391887020560a75cc9baef79660a62b",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "news/what-to-expect-bachata-congress-2026.html": {
-      "fingerprint": "d7021a02733f4ec4d08e5acb76bd2b1a785361b7296cbf6088e0916ed4ef7268",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "c1a4af3f93431f9168d68d35f16fe5fa8598f07747df2fc149fe7db5e8b9e7c4",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "parties.html": {
-      "fingerprint": "118daaca6cd2ea4f78a0205da7ffd4c72794fae64d423bc84ab1feca4c95b2e3",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "7733371a2ec6596a2228c0db5485db441317788eb34a1c01bc1a45a700c512d4",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "program.html": {
-      "fingerprint": "11eb6e66ee6ed1fbb1056f1b149220386d9278f551ac657d9bf43d057043ba38",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "947a7b7cfadd285e3cfec98975b9fe72ab3a5767186fc8c02654121718260237",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "promoters.html": {
-      "fingerprint": "ef687e95b56278046ec2adf8ab38117b72969bba94932471311a6381841b4319",
-      "lastmod": "2026-12-06T16:14:11+00:00"
+      "fingerprint": "25fde7d6d81fb95a3c4f0c3cce3ba060a523d95009e3e4139c623a0a2049b497",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "schedule.html": {
-      "fingerprint": "3e7851a421ace341e6e31e1ac26d421a61bfb836408015c8cf5c0f282e554dc5",
-      "lastmod": "2026-11-24T10:43:01+00:00"
+      "fingerprint": "a55af2ad5eba7665a72bd10cdf6ced5fc07b89729ec520fe2bf98142412dca5e",
+      "lastmod": "2026-12-11T00:10:08+00:00"
     },
     "shuttle.html": {
-      "fingerprint": "e5650c852d48ce55408c4a0429bed9c6f03367de78113080025271ecaaedf334",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "737283683b14e8ac56025d4eff024c4af8d32f0894b43f279829843f61cc30de",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "terms.html": {
-      "fingerprint": "70dc03b7d438be55343863d6d703f8122143c81968256973cce6c4556529282b",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "20064acf2f38ffdee86fcde4a2e3ec3bd66802b36ecfa974ac89387b291e7603",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "tickets.html": {
-      "fingerprint": "9a33a2e083bc443005567d710ead191933137450d3a5a0c0b8324309fcee5cf5",
-      "lastmod": "2026-12-04T11:25:08+00:00"
+      "fingerprint": "f7d6556ee3e85e86668d16049ec89af8a7bbeaf446091aedf47eaa8864a51c6b",
+      "lastmod": "2026-12-11T00:04:49+00:00"
     }
   },
   "version": 1
