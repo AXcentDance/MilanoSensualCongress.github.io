@@ -42,7 +42,7 @@ La música se acaba. La comunidad sigue.
 
 Consulta la información práctica para organizar tu fin de semana.
 
-[Preguntas frecuentes →](https://milanosensualcongress.com/faq)[Entradas y pases →](https://milanosensualcongress.com/tickets)
+[Preguntas frecuentes →](https://milanosensualcongress.com/faq)[Entradas y pases →](https://milanosensualcongress.com/es/entradas)
 
 NUESTRO PUNTO DE ENCUENTRO
 

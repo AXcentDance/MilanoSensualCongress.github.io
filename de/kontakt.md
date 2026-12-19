@@ -42,7 +42,7 @@ Die Musik hört auf. Die Community bleibt.
 
 Hier findest du praktische Infos für deine Wochenendplanung.
 
-[Häufige Fragen →](https://milanosensualcongress.com/faq)[Tickets und Pässe →](https://milanosensualcongress.com/tickets)
+[Häufige Fragen →](https://milanosensualcongress.com/faq)[Tickets und Pässe →](https://milanosensualcongress.com/de/tickets)
 
 UNSER TREFFPUNKT
 

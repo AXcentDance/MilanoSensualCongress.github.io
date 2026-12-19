@@ -22,11 +22,11 @@ for (const [lang, label] of Object.entries(partnerworkLabels)) {
 }
 
 const classCopy = {
-  en: { advanced: 'For advanced dancers only.', booking: 'will be announced' },
-  de: { advanced: 'Nur für Fortgeschrittene.', booking: 'werden noch bekannt gegeben' },
-  es: { advanced: 'Solo para bailarines de nivel avanzado.', booking: 'se anunciarán' },
-  it: { advanced: 'Solo per ballerini di livello avanzato.', booking: 'saranno annunciati' },
-  fr: { advanced: 'Réservé aux danseurs de niveau avancé.', booking: 'seront annoncés' },
+  en: { advanced: 'For advanced dancers only.', schedule: 'will be announced' },
+  de: { advanced: 'Nur für Fortgeschrittene.', schedule: 'werden noch bekannt gegeben' },
+  es: { advanced: 'Solo para bailarines de nivel avanzado.', schedule: 'se anunciarán' },
+  it: { advanced: 'Solo per ballerini di livello avanzato.', schedule: 'saranno annunciati' },
+  fr: { advanced: 'Réservé aux danseurs de niveau avancé.', schedule: 'seront annoncés' },
 };
 
 for (const [lang, copy] of Object.entries(classCopy)) {
@@ -65,7 +65,10 @@ for (const [lang, copy] of Object.entries(classCopy)) {
       await expect(page.locator('main')).not.toContainText('€59');
       await page.locator('main .experience-text-link').click();
     }
-    await expect(page.locator('#booking')).toContainText(copy.booking);
+    const booking = page.locator('#booking');
+    await expect(booking).toContainText('Full Pass');
+    await expect(booking.locator('a.experience-action').first()).toHaveAttribute('href', 'https://lasalsadelbaile.com/MSC2027');
+    await expect(booking).toContainText(copy.schedule);
   });
 
   for (const demo of [

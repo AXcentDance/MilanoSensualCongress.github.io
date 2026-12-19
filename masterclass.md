@@ -22,7 +22,7 @@ THE 2027 MASTERCLASSES
 
 ### Choose your *masterclass.*
 
-Three masterclasses with three artist couples, a Ladystyle option with Alba, and Dominican Bachata with Aitor Gomez. Each option has its own ticket; booking details will follow.
+The three options are partnerwork with three dance couples, LadyStyle with Alba and Dominican bachata with Aitor Gomez. Each option has a separate ticket.
 
 TICKET OPTION 01
 
@@ -58,9 +58,9 @@ A Dominican Bachata masterclass with Aitor Gomez.
 
 ### Your next step.
 
-The three options are confirmed. Prices, times, availability and pass requirements will be announced. Contact the congress team with questions about the masterclasses.
+Masterclass tickets for 2027 are on sale now. You need a Full Pass to attend. Class times will be announced later.
 
-[Contact us](https://milanosensualcongress.com/contact)[Explore the programme](https://milanosensualcongress.com/program)
+[Buy masterclass tickets](https://lasalsadelbaile.com/MSC2027)[Explore the programme](https://milanosensualcongress.com/program)
 
 YOUR QUESTIONS
 
@@ -76,4 +76,4 @@ The congress takes place on 19–21 November 2027 at Devero Hotel. The LadyStyle
 
 #### What are the prices, and is a Full Pass required?
 
-2027 prices, availability, pass requirements and booking details will be announced. The 2026 ticket terms do not automatically apply to 2027.
+Yes. Each masterclass option requires a Full Pass and a separate ticket. LaSalsaDelBaile shows current prices, fees and availability before you pay.

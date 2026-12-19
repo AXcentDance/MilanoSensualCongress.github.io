@@ -57,12 +57,16 @@
       "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "de/kontakt.html": {
-      "fingerprint": "aae62ac6ac628b771575ecb33b7bce78ecf455919b9ff723b33b4a347732b491",
-      "lastmod": "2026-12-11T00:04:49+00:00"
+      "fingerprint": "1ee890b7ea2c481c8dfca95ea103924f0133e8ab185697ae499a20e22d5e63c7",
+      "lastmod": "2026-12-19T01:21:01+00:00"
     },
     "de/masterclass.html": {
-      "fingerprint": "aec499c305642ae6b2746655edec17021c17697f3271dda7fd84e8b267907373",
-      "lastmod": "2026-12-11T00:04:49+00:00"
+      "fingerprint": "7794a960d620b9d1ba5b950c2bf822f4ecd9610c69aea40f5bb4edff90b54fb2",
+      "lastmod": "2026-12-19T01:25:07+00:00"
+    },
+    "de/tickets.html": {
+      "fingerprint": "206f4db69dab2eff151b1436404dc016a3c4efc1af43ab329027d5b9d18489dc",
+      "lastmod": "2026-12-19T01:21:01+00:00"
     },
     "de/wochenendprogramm.html": {
       "fingerprint": "50aab29679025450707557cd64d7299be1b23a8ea50f1486e9db6e64fb323e65",
@@ -73,12 +77,16 @@
       "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "es/contacto.html": {
-      "fingerprint": "99e8ed2fbf2422c6f6622c126610103c9e5e1983bc0ed07ff588ee0b33d6fe86",
-      "lastmod": "2026-12-11T00:04:49+00:00"
+      "fingerprint": "152d8d18eee6f3f94d1fbad4e5386ff02f6d86b22072cf415b7b55e365780e7d",
+      "lastmod": "2026-12-19T01:21:01+00:00"
     },
     "es/embajadores.html": {
       "fingerprint": "d88b701b81437da52ac68ff4e7638f804af43653e0b0a629b648740fe92dea6c",
       "lastmod": "2026-12-11T00:04:49+00:00"
+    },
+    "es/entradas.html": {
+      "fingerprint": "f97b567a677117287ac178fa5407c3cb099712df397c6d1010b665b18b5e91e6",
+      "lastmod": "2026-12-19T01:21:01+00:00"
     },
     "es/hotel.html": {
       "fingerprint": "2637c68e071cf0a29a7242a23c270e8dd193269215a1b9a203dc97b2de546a72",
@@ -97,8 +105,8 @@
       "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "es/masterclass.html": {
-      "fingerprint": "d05c8fe2b2f2beeb56d4249b643cca1bfb737fe0390813a09c4483199b5ad5ef",
-      "lastmod": "2026-12-11T00:04:49+00:00"
+      "fingerprint": "174c0bb9391ec770ef18671a0efc207ba7176ed9d1b33ea49c44cbea83fae058",
+      "lastmod": "2026-12-19T01:25:07+00:00"
     },
     "es/masterclasses-bachata-en-pareja.html": {
       "fingerprint": "4fa794475fc96052176cc950822e84c21e97cb5021438a33ae5941a3a048d7b4",
@@ -120,9 +128,13 @@
       "fingerprint": "910e23cfff596eccf5ef365d5cfc6e3e4a18aa68605779aa94976d9392f666be",
       "lastmod": "2026-12-11T00:04:49+00:00"
     },
+    "fr/billets.html": {
+      "fingerprint": "d148cb03758f39b4263b1ee4a3cf7051a05aff76aa17e88ce4622bef47af6af8",
+      "lastmod": "2026-12-19T01:21:01+00:00"
+    },
     "fr/contact.html": {
-      "fingerprint": "4922c316b3965aa130a1c3b6cce68e3f64b9c5586cd2c9d2602d106ed5bbf5e5",
-      "lastmod": "2026-12-11T00:04:49+00:00"
+      "fingerprint": "b410ecb183a70d5bfd424e2f3d030e96c8a44933cacdf01f0a43619bf09e8594",
+      "lastmod": "2026-12-19T01:21:01+00:00"
     },
     "fr/hotel.html": {
       "fingerprint": "d6b7035ef66571f7676924b477c0b5e942798af60323307a292488b4309f3dab",
@@ -141,8 +153,8 @@
       "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "fr/masterclass.html": {
-      "fingerprint": "6420e8eb3f4c5a4b3ab40eab8646e01fdc9cb3b8c931c31b752bd8445ee309ce",
-      "lastmod": "2026-12-11T00:04:49+00:00"
+      "fingerprint": "648834fe65624e01e04c0ae7c7d4e15f183dd1969bf61570f88668aa1a6e3fbc",
+      "lastmod": "2026-12-19T01:25:07+00:00"
     },
     "fr/masterclasses-bachata-en-couple.html": {
       "fingerprint": "c65d52f7f6dd1944f94c66d4cdcca3bc9881ba018721c262159ba6fbd18865b4",
@@ -213,8 +225,8 @@
       "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/masterclass.html": {
-      "fingerprint": "c8142c86c675e81b9f9aa8ebca4c97cba18d64d0ee9d0f004d6fe66927713303",
-      "lastmod": "2026-12-11T00:04:49+00:00"
+      "fingerprint": "6a50f84267634ca0d0a2ceee84d8f0109d223b31db3f3a3e91d226da7abfc288",
+      "lastmod": "2026-12-19T01:25:07+00:00"
     },
     "it/navetta.html": {
       "fingerprint": "7859c710fab0995efc25213a1f4732fcbd9552159479984b570bfff8e0d90f46",
@@ -329,16 +341,16 @@
       "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "it/tickets.html": {
-      "fingerprint": "0dadcfa3f4eeb3d2017c256b09ed37f59bdc43ecdfe020da9ccbd32684540a54",
-      "lastmod": "2026-12-11T00:04:49+00:00"
+      "fingerprint": "97a562c7e5c7d1c66054b259c14b9b67ad276249e08b17a2944b0cdae1b19548",
+      "lastmod": "2026-12-19T01:21:01+00:00"
     },
     "jacknjill.html": {
       "fingerprint": "54401f48a7f7ec37ec8c2929a451826fe38f934e969c601a2d236f983a8781eb",
       "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "masterclass.html": {
-      "fingerprint": "f67cad85dcb4c4aff33129dc552172e8c801e7dd049d2bb2e72dd4411d040650",
-      "lastmod": "2026-12-11T00:04:49+00:00"
+      "fingerprint": "33c9ec526f86c99779b4c7a93d4cf1dc605dcf4981158ddddbb4ff3ff258f0ff",
+      "lastmod": "2026-12-19T01:25:07+00:00"
     },
     "news.html": {
       "fingerprint": "df330ed2a19a6837071253236291e22957307d541e6b62c39b6aa8ac6b2b81a0",
@@ -453,8 +465,8 @@
       "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "tickets.html": {
-      "fingerprint": "f7d6556ee3e85e86668d16049ec89af8a7bbeaf446091aedf47eaa8864a51c6b",
-      "lastmod": "2026-12-11T00:04:49+00:00"
+      "fingerprint": "b1067fa7d5c1199ee844c67dec50a2fb41a036d2cfb6ffdd232fd1bf51f9b143",
+      "lastmod": "2026-12-19T01:21:01+00:00"
     }
   },
   "version": 1

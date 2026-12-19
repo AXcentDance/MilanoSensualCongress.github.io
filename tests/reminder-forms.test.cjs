@@ -4,7 +4,7 @@ const { resolve } = require('node:path');
 const { test } = require('node:test');
 const vm = require('node:vm');
 
-const pages = ['index.html', 'de/index.html', 'es/index.html', 'it/index.html', 'fr/index.html', 'tickets.html', 'it/tickets.html'];
+const pages = ['index.html', 'de/index.html', 'es/index.html', 'it/index.html', 'fr/index.html'];
 const messages = require('../data/homepage-translations.json').messages;
 
 function mount(page, { reply = 'success', httpOK = true, networkError = false, analyticsError = false, sourceOverride, analyticsSourceOverride } = {}) {
@@ -99,9 +99,9 @@ for (const page of pages) {
     await pending;
     assert.ok(app.container.innerHTML.includes(text('Thank you!')));
     const artistsPath = language === 'it' ? '/it/artists' : '/artists';
-    assert.equal(app.container.innerHTML.includes('href="' + artistsPath + '"'), page.endsWith('index.html'));
+    assert.ok(app.container.innerHTML.includes('href="' + artistsPath + '"'));
     assert.equal(app.leads.length, 1);
-    const expectedAnalyticsSource = `${page.endsWith('index.html') ? 'Home' : 'Tickets'} - ${language.toUpperCase()}`;
+    const expectedAnalyticsSource = `Home - ${language.toUpperCase()}`;
     assert.equal(app.analyticsSource, expectedAnalyticsSource);
     assert.deepEqual(app.leads[0], { source: app.analyticsSource });
     assert.equal(app.timer(), null);
@@ -168,7 +168,7 @@ test('edition-specific signup labels are saved while established analytics sourc
 });
 
 test('forms without an analytics-source override retain their saved source for analytics', async () => {
-  const app = mount('tickets.html');
+  const app = mount('index.html', { analyticsSourceOverride: '' });
   const pending = app.submit();
   app.finish();
   await pending;

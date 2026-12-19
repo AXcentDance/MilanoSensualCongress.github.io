@@ -22,7 +22,7 @@ LE MASTERCLASS 2027
 
 ### Scegli la tua *masterclass.*
 
-Tre masterclass con tre coppie di artisti, una proposta Ladystyle con Alba e una di Bachata Dominicana con Aitor Gomez. Ogni proposta ha il proprio biglietto; i dettagli di prenotazione sono in arrivo.
+Tre masterclass con tre coppie di artisti, LadyStyle con Alba e bachata dominicana con Aitor Gomez. Ogni proposta ha il proprio biglietto.
 
 BIGLIETTO 01
 
@@ -58,9 +58,9 @@ BIGLIETTI 2027
 
 ### Il prossimo passo.
 
-Le tre proposte sono confermate. Prezzi, orari, disponibilità e requisiti del pass saranno annunciati. Per domande sulle masterclass, contatta il team del congresso.
+I biglietti per le masterclass 2027 sono già in vendita. Per partecipare serve il Full Pass. Gli orari saranno annunciati più avanti.
 
-[Contattaci](https://milanosensualcongress.com/it/contact)[Esplora il programma](https://milanosensualcongress.com/it/programma)
+[Acquista i biglietti](https://lasalsadelbaile.com/MSC2027)[Esplora il programma](https://milanosensualcongress.com/it/programma)
 
 LE TUE DOMANDE
 
@@ -76,4 +76,4 @@ Il congresso si svolge dal 19 al 21 novembre 2027 al Devero Hotel. La masterclas
 
 #### Quanto costano e serve il Full Pass?
 
-Prezzi, disponibilità, requisiti del pass e modalità di prenotazione 2027 saranno annunciati. Le condizioni dei biglietti 2026 non si applicano automaticamente al 2027.
+Sì. Per ogni proposta servono il Full Pass e un biglietto separato. Su LaSalsaDelBaile puoi verificare prezzi, commissioni e disponibilità prima di pagare.

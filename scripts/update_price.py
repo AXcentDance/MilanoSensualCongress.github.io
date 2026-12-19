@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Single switch for the canonical Full Pass offer facts.
+"""Check live Full Pass sales separately from the retained 2026 offers.
 
-Every page that embeds a DanceEvent Offer (root pages, it/, news/, it/news/)
-must agree on the current Full Pass price and its validThrough deadline.
-The canonical values live at the top of this script; the master gate runs
-``--check`` so any page that drifts fails the local quality gate.
+The live checkout, price and cutoff come from the confirmed edition record.
+The constants below and --set apply only to the legacy 2026 schema. Keep its
+historical prices consistent without treating its sale as the active one.
 
 Usage:
     python3 scripts/update_price.py --check
@@ -29,16 +28,19 @@ What counts as a Full Pass node:
 Named non-Full-Pass offers (Masterclass Upgrade, Jack & Jill, "Next Full
 Pass Tier") are left untouched.
 """
-from site_files import site_pages
+from edition_facts import load_announced_edition
+from generation_support import read_page
+from site_files import HOMEPAGES, site_pages, translated_destinations
 import json
 import os
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
 from bs4 import BeautifulSoup
 
-# ---- canonical Full Pass facts (the single switch) ----
+# Retained 2026 Full Pass facts
 FULL_PASS_PRICE = "135.00"
 FULL_PASS_VALID_THROUGH = "2026-10-15T23:59:59+02:00"
 FULL_PASS_VALID_FROM = "2026-09-16T00:00:00+02:00"
@@ -261,6 +263,39 @@ def check_social_pass(page):
     return problems
 
 
+def check_current_sales(edition):
+    """Use the same exclusive cutoff as the live countdown and check each booking route."""
+    offer = edition['earlyBird']
+    cutoff = datetime.fromisoformat(offer['countdownDeadline'])
+    problems = check_deadline((cutoff - timedelta(microseconds=1)).isoformat())
+    checkout = edition['websiteTicketDestination']['url']
+    if checkout != f"https://lasalsadelbaile.com/MSC{edition['edition']}":
+        problems.append('Full Pass checkout does not match the active edition')
+    routes = translated_destinations('/tickets')
+    for language, home in HOMEPAGES.items():
+        homepage = read_page(Path(REPO_ROOT) / home)
+        amount = homepage.select_one('.premiere-price-now')
+        text = amount.get_text() if amount else ''
+        if '€' not in text or re.findall(r'\d+(?:[.,]\d+)?', text) != [str(offer['priceEUR'])]:
+            problems.append(f'{home}: visible Full Pass price disagrees with the edition record')
+        if language not in routes:
+            problems.append(f'{language}: missing ticket page')
+            continue
+        page = routes[language].lstrip('/') + '.html'
+        ticket = read_page(Path(REPO_ROOT) / page)
+        for source, soup, selector in [(home, homepage, '.premiere-hero-ticket'),
+                                       (page, ticket, 'main header a'),
+                                       (page, ticket, '#full-pass a'),
+                                       (page, ticket, '.e27-nav-cta')]:
+            links = soup.select(selector)
+            if not links or any(link.get('href') != checkout for link in links):
+                problems.append(f'{source}: {selector} must link to {checkout}')
+        if (ticket.select_one('#full-social-pass, [data-full-social-pass-price], a[href*="MSC2026"]')
+                or FULL_SOCIAL_PASS_ID in str(ticket.head) or 'MSC2026' in str(ticket.head)):
+            problems.append(f'{page}: stale 2026 ticket offer')
+    return problems
+
+
 def main(argv):
     if argv[:1] == ['--set']:
         if len(argv) not in (3, 4):
@@ -291,20 +326,27 @@ def main(argv):
     if argv and argv != ['--check']:
         sys.exit('usage: update_price.py [--check | --set PRICE VALID_THROUGH [VALID_FROM]]')
 
-    problems = check_deadline(FULL_PASS_VALID_THROUGH)
-    for page in pages():
+    all_pages = pages()
+    edition = load_announced_edition(REPO_ROOT)
+    if edition and edition['status']['tickets'] == 'full-pass-confirmed':
+        problems = check_current_sales(edition)
+        offer = edition['earlyBird']
+        summary = f"{edition['edition']} Full Pass {offer['priceEUR']} EUR through {offer['endsOn']}"
+    else:
+        problems = check_deadline(FULL_PASS_VALID_THROUGH)
+        summary = f'{FULL_PASS_PRICE} EUR until {FULL_PASS_VALID_THROUGH}'
+        for page in all_pages:
+            problems.extend(check_social_pass(page))
+    for page in all_pages:
         process_page(page, FULL_PASS_PRICE, FULL_PASS_VALID_THROUGH, problems,
                      apply_changes=False, valid_from=FULL_PASS_VALID_FROM)
         problems.extend(check_next_tier(str(page)))
-        problems.extend(check_social_pass(str(page)))
     if problems:
-        print(f'FAILED: {len(problems)} price fact divergence(s) '
-              f'(canonical: {FULL_PASS_PRICE} EUR until {FULL_PASS_VALID_THROUGH})')
+        print(f'FAILED: {len(problems)} price fact divergence(s) ({summary})')
         for p in problems:
             print(' -', p)
         return 1
-    print(f'price facts consistent ({FULL_PASS_PRICE} EUR, valid through '
-          f'{FULL_PASS_VALID_THROUGH})')
+    print(f'price facts consistent ({summary})')
     return 0
 
 

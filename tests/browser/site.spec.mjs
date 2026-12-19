@@ -61,7 +61,7 @@ for (const entry of sitePages()) {
       await expect(page.locator('nav.e27-nav a')).toHaveCount(hasBookingHeader ? 10 : 4);
       await expect(page.locator('nav.e27-nav button')).toHaveCount(0);
     } else if (!legacyHeader) {
-      const names = await page.locator('body.scene-program, body.scene-hotel').count() || /^\/(?:de\/|es\/|it\/|fr\/)?(?:[^/]*masterclass[^/]*|contact|kontakt|contacto)$/.test(entry.path)
+      const names = await page.locator('body.scene-program, body.scene-hotel, body.scene-tickets').count() || /^\/(?:de\/|es\/|it\/|fr\/)?(?:[^/]*masterclass[^/]*|contact|kontakt|contacto)$/.test(entry.path)
         ? { en: 'English', de: 'Deutsch', es: 'Español', it: 'Italiano', fr: 'Français' }
         : { en: 'EN', it: 'IT' };
       for (const [code, name] of Object.entries(names)) {
@@ -169,7 +169,7 @@ for (const entry of sitePages()) {
   });
 }
 
-for (const path of ['/', '/de/', '/es/', '/it/', '/fr/', '/tickets', '/it/tickets']) {
+for (const path of ['/', '/de/', '/es/', '/it/', '/fr/']) {
   const language = /^\/(de|es|it|fr)\//.exec(path)?.[1] || 'en';
   const text = key => language === 'en' ? key : messages[key][language];
   for (const outcome of ['success', 'failure']) test(`${path}: reminder ${outcome} with a stubbed response`, async ({ page }, testInfo) => {
@@ -198,7 +198,7 @@ for (const path of ['/', '/de/', '/es/', '/it/', '/fr/', '/tickets', '/it/ticket
     else await submit.click();
     if (outcome === 'success') {
       await expect(page.locator('#reminder-container')).toContainText(text('Thank you!'));
-      if (!path.includes('tickets')) await expect(page.locator('#reminder-container')).toContainText(text('Your reminder request is saved.'));
+      await expect(page.locator('#reminder-container')).toContainText(text('Your reminder request is saved.'));
     }
     else {
       await expect(page.getByRole('alert')).toBeVisible();
@@ -206,18 +206,16 @@ for (const path of ['/', '/de/', '/es/', '/it/', '/fr/', '/tickets', '/it/ticket
       await expect(form.locator('input[type="email"]')).toHaveValue('audit@example.invalid');
     }
     expect(requests.length).toBe(1);
-    const analyticsSource = `${path.includes('tickets') ? 'Tickets' : 'Home'} - ${language.toUpperCase()}`;
+    const analyticsSource = `Home - ${language.toUpperCase()}`;
     const submitted = new URL(requests[0]);
     expect(submitted.searchParams.get('email')).toBe('audit@example.invalid');
-    expect(submitted.searchParams.get('source')).toBe(path.includes('tickets') ? analyticsSource : `${analyticsSource} | 2027 early bird`);
+    expect(submitted.searchParams.get('source')).toBe(`${analyticsSource} | 2027 early bird`);
     expect(await page.evaluate(() => window.reminderSourcesForTest)).toEqual(outcome === 'success' ? [analyticsSource] : []);
-    if (!path.includes('tickets')) {
-      const feedback = outcome === 'success' ? page.locator('#reminder-container') : page.getByRole('alert');
-      expect(await feedback.evaluate(el => {
-        const bounds = el.getBoundingClientRect();
-        return bounds.width > 0 && bounds.left >= 0 && bounds.right <= document.documentElement.clientWidth + 1 && el.scrollWidth <= el.clientWidth + 1;
-      }), 'The homepage confirmation or retry message remains readable without horizontal overflow').toBe(true);
-    }
+    const feedback = outcome === 'success' ? page.locator('#reminder-container') : page.getByRole('alert');
+    expect(await feedback.evaluate(el => {
+      const bounds = el.getBoundingClientRect();
+      return bounds.width > 0 && bounds.left >= 0 && bounds.right <= document.documentElement.clientWidth + 1 && el.scrollWidth <= el.clientWidth + 1;
+    }), 'The homepage confirmation or retry message remains readable without horizontal overflow').toBe(true);
   });
 }
 

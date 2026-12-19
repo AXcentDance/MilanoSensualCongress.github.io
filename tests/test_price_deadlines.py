@@ -16,6 +16,33 @@ class PriceDeadlineTests(unittest.TestCase):
         with patch('builtins.open', mock_open(read_data=html)):
             return checker('tickets.html')
 
+    def test_live_sales_require_current_checkout_and_unexpired_price_in_every_language(self):
+        from copy import deepcopy
+
+        edition = update_price.load_announced_edition(update_price.REPO_ROOT)
+        # Test the live routes independently of the date the suite is run.
+        edition['earlyBird']['countdownDeadline'] = '2099-02-01T00:00:00+01:00'
+
+        self.assertEqual(update_price.check_current_sales(edition), [])
+        expired = deepcopy(edition)
+        expired['earlyBird']['countdownDeadline'] = '2001-02-01T00:00:00+01:00'
+        self.assertIn('expired', update_price.check_current_sales(expired)[0])
+        wrong_price = deepcopy(edition)
+        wrong_price['earlyBird']['priceEUR'] += 1
+        self.assertEqual(len(update_price.check_current_sales(wrong_price)), 5)
+
+        original_reader = update_price.read_page
+
+        def broken_link(page):
+            soup = original_reader(page)
+            if page == Path(update_price.REPO_ROOT) / 'it/tickets.html':
+                soup.select_one('main header a')['href'] = 'https://lasalsadelbaile.com/MSC2026'
+            return soup
+
+        with patch.object(update_price, 'read_page', side_effect=broken_link):
+            self.assertTrue(any('it/tickets.html' in issue
+                                for issue in update_price.check_current_sales(edition)))
+
     def test_deadline_is_inclusive_and_compares_actual_instants(self):
         deadline = '2030-09-15T23:59:59+02:00'
         self.assertEqual(check_deadline(deadline, datetime.fromisoformat('2030-09-15T21:59:59+00:00')), [])
