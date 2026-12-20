@@ -27,8 +27,7 @@ for (const [language, path, sendLabel, receivedLabel] of pages) {
     await expect(page.locator('.visit-quick-help a[href*="instagram.com"]')).toBeVisible();
     await expect(page.locator('.visit-social-whatsapp')).toHaveAttribute('href', /chat\.whatsapp\.com/);
     for (const [code, localizedPath] of pages) {
-      await expect(page.locator(`.e27-desktop .e27-languages a[lang="${code}"]`)).toHaveAttribute('href', localizedPath);
-      await expect(page.locator(`.e27-mobile-menu .e27-languages a[lang="${code}"]`)).toHaveAttribute('href', localizedPath);
+      await expect(page.locator(`nav .home-languages a[lang="${code}"]`)).toHaveAttribute('href', localizedPath);
     }
     const form = page.locator('#contact-form');
     const email = form.locator('[name=email]');

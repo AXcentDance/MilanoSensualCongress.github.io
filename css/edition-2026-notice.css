@@ -1,5 +1,6 @@
 /* 2026 communications palette. Reuse the shared editorial layout and tokens. */
-.edition-2026 {
+body.edition-2026 { background: #1b121e; color: #fff1e5; }
+.edition-2026 > :not(.e27-nav) {
   --e27-ink: #1b121e;
   --e27-night: #140d17;
   --e27-paper: #fff1e5;

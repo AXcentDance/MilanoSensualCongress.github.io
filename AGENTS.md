@@ -36,7 +36,7 @@ language versions, then push all five together. Follow the
   and publication permissions.
 - [Performance](.agent/rules/performance.md): targets, measurement procedure,
   asset builds/loading, accessibility, and browser behavior.
-- [Brand](.agent/rules/brand-coherence.md): homepage design and visual comparison.
+- [Brand](.agent/rules/brand-coherence.md): shared site header, homepage design and visual comparison.
 - [Article metadata](.agent/rules/article-metadata-only.md): authorship and
   editorial-date policy.
 - [Breadcrumbs](.agent/rules/breadcrumbs.md): HTML trail and schema contract.

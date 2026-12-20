@@ -34,6 +34,19 @@ class CheckerOwnershipTests(unittest.TestCase):
                 soup.footer.append(link.extract())
                 self.assertIn(f'header needs one labelled {name} link to {path}', audit_page(str(soup), 'index.html'))
 
+    def test_subpage_header_must_match_the_homepage(self):
+        html = (Path(__file__).resolve().parents[1] / 'program.html').read_text()
+        self.assertEqual(audit_page(html, 'program.html'), [])
+        for selector in ['.home-languages', '.e27-nav-cta', '.visit-menu button',
+                         '.e27-visit-links [aria-current]', '.home-languages [lang="it"]']:
+            with self.subTest(selector=selector):
+                soup = BeautifulSoup(html, 'html.parser')
+                soup.select_one('nav.e27-nav ' + selector).decompose()
+                self.assertIn('site header differs from the homepage', audit_page(str(soup), 'program.html'))
+        soup = BeautifulSoup(html, 'html.parser')
+        soup.select_one('.booking-header').append(soup.new_tag('button'))
+        self.assertIn('site header differs from the homepage', audit_page(str(soup), 'program.html'))
+
     def test_required_page_elements_still_reject_missing_and_duplicate_tags(self):
         cases = [
             ('title', 'exactly one head title required'),

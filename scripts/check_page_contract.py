@@ -7,6 +7,7 @@ import sys
 from collections import defaultdict
 from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
+from render_headers import page_header
 from site_files import HOMEPAGES, LOCALES, ROOT, indexing_issues, page_is_indexable, page_language, page_url_path, site_pages, translated_destinations
 
 
@@ -16,6 +17,16 @@ def header_issues(soup, page):
         return ['exactly one main navigation header required']
     language = page_language(page)
     errors = []
+    header = headers[0]
+    if not header.select_one('.booking-header .visit-menu button[popovertarget="mobile-menu"]') or not (
+        header.select_one('#mobile-menu.e27-visit-links[popover="auto"]') and
+        header.select_one('.home-languages summary') and header.select_one('a.e27-nav-cta[href]')
+    ):
+        errors.append('homepage menu, language selector and booking button required')
+    if header != page_header(page, soup) or soup.select_one('body > .e27-preview'):
+        errors.append('site header differs from the homepage')
+    if not soup.select_one('style[data-inline="css/booking-header.css"]') or not soup.select_one('script[src^="/js/home-motion.js?"]'):
+        errors.append('shared header styles and language controls required')
     for path, name in [('/program', 'Weekend schedule'), ('/hotel', 'Hotel'), ('/shuttle', 'Transfer')]:
         href = path if language == 'en' else translated_destinations(path).get(language, path)
         links = headers[0].select(f'.e27-visit-links > a[href="{href}"]')
@@ -111,7 +122,7 @@ def audit_page(html, page):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--headers-only', action='store_true', help='Check the three required header links on each page')
+    parser.add_argument('--headers-only', action='store_true', help='Check every site header against its homepage')
     parser.add_argument('--language', choices=LOCALES, help='Limit checks to this language')
     args = parser.parse_args()
     errors = []

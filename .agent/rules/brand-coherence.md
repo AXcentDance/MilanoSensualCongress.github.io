@@ -48,15 +48,26 @@ updated direction on subsequent new pages.
 - **Typography:** Use self-hosted Inter for body copy, navigation, and controls,
   and Playfair Display for display headings, following the homepage's weights,
   scale, and use of italics. Do not introduce a different font pairing.
-- **Navigation and footer:** Carry over the homepage's logo treatment, glass
-  navigation, mobile menu, language switcher, and footer styling. Adapt link
-  paths and active states to the page and language; follow the
-  [breadcrumb contract](breadcrumbs.md). Every public page, including articles,
-  archived editions and the error page, must show direct links to Weekend
-  schedule, Hotel and Transfer in its sticky header with the menu closed.
-  Run `python3 scripts/check_page_contract.py --headers-only --language en`
-  during English edits. At release, omit the language filter. Use the browser
-  navigation tests to verify visibility on phone, tablet and desktop.
+- **One site header on every page.** The homepage is the single source for the
+  sticky header on all pages and in every language. This includes news, archives,
+  forms, utility pages and the error page. Keep the same logo and home link,
+  Weekend schedule, Hotel, Transfer, language selector and Book your pass action
+  in the same layout. Use the same booking destination. Only translate labels,
+  adapt links to existing page translations and mark the current page and language.
+  Do not add page-specific menus or banners above the header.
+- **Phone navigation.** Keep one row. Put a three-bar menu button at the top
+  left, then the logo, language selector and booking button. Open the three visit
+  links in a dropdown without moving the page. Keep the links in the main row
+  where they fit on larger screens. Never add a second navigation bar.
+- **Header verification.** Edit the English homepage first. Run
+  `python3 scripts/render_headers.py --language en`, rebuild the affected
+  [critical CSS](performance.md#render-and-load) with
+  `python3 scripts/inline_critical_css.py --language en`, then run
+  `python3 scripts/check_page_contract.py --headers-only --language en`.
+  At release, build the translated homepages first and omit the language filter.
+  Check the closed header and open menus with touch and keyboard on phones,
+  tablets and desktops. Keep the homepage footer styling and follow the
+  [breadcrumb contract](breadcrumbs.md).
 - **Buttons and controls:** Reuse the rounded primary CTA with the homepage's
   pink-to-purple gradient (`135deg`, `#ec4899` to `#8b5cf6`) and hover gradient
   (`#db2777` to `#7c3aed`). Match existing secondary buttons, links, and dark

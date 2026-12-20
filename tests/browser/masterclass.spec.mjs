@@ -60,7 +60,7 @@ for (const [lang, copy] of Object.entries(classCopy)) {
         await expect(intro.locator('time')).toContainText('90');
       }
       const other = lang === 'en' ? 'it' : 'en';
-      await expect(page.locator('.e27-desktop .e27-languages a[lang="' + other + '"]')).toHaveAttribute('href', (other === 'en' ? '/' : '/it/') + option[other]);
+      await expect(page.locator('nav .home-languages a[lang="' + other + '"]')).toHaveAttribute('href', (other === 'en' ? '/' : '/it/') + option[other]);
       await expect(page.locator('main .stage-button')).toHaveAttribute('href', 'https://lasalsadelbaile.com/MSC2027');
       await expect(page.locator('main')).not.toContainText('€59');
       await page.locator('main .experience-text-link').click();

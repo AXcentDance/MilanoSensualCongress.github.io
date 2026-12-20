@@ -34,7 +34,7 @@ for (const { language, path, destinations } of pages) {
         const nav = page.locator('nav.e27-nav');
         const booking = nav.locator('.e27-nav-cta');
         await expect(booking).toHaveAttribute('href', 'https://lasalsadelbaile.com/MSC2027');
-        await expect(nav.getByRole('link')).toHaveCount(2);
+        await expect(nav.getByRole('link')).toHaveCount(page.viewportSize().width <= 700 ? 2 : 5);
         await expect(booking).toBeInViewport();
         const menu = nav.locator('.home-languages');
         const toggle = menu.locator('summary');
@@ -65,4 +65,84 @@ for (const { language, path, destinations } of pages) {
       }
     });
   }
+}
+
+const visitPages = {
+  en: ['Navigation menu', ['Weekend schedule', 'Hotel', 'Transfer'], ['/program', '/hotel', '/shuttle']],
+  de: ['Navigationsmenü', ['Wochenendprogramm', 'Hotel', 'Transfer'], ['/de/wochenendprogramm', '/de/hotel', '/de/flughafentransfer']],
+  es: ['Menú de navegación', ['Programa del fin de semana', 'Hotel', 'Traslado'], ['/es/programa', '/es/hotel', '/es/traslado']],
+  it: ['Menu di navigazione', ['Programma del weekend', 'Hotel', 'Transfer'], ['/it/programma', '/it/hotel', '/it/navetta']],
+  fr: ['Menu de navigation', ['Programme du week-end', 'Hôtel', 'Transfert'], ['/fr/programme', '/fr/hotel', '/fr/transfert']],
+};
+
+for (const [language, [menu, labels, destinations]] of Object.entries(visitPages)) {
+  for (const javaScriptEnabled of [true, false]) {
+    test.describe(languages[language] + ' site header ' + (javaScriptEnabled ? 'with' : 'without') + ' JavaScript', () => {
+      test.use({ javaScriptEnabled, reducedMotion: 'reduce' });
+      test('one row and keyboard navigation through the three visit pages', async ({ page, baseURL }) => {
+        await page.route('https://**/*', route => route.fulfill({ status: 200, body: '' }));
+        const nav = page.locator('nav.e27-nav');
+        const toggle = nav.getByRole('button', { name: menu });
+        const links = nav.locator('.e27-visit-links a');
+        const phone = page.viewportSize().width <= 700;
+        await page.goto(homepages[language]);
+        for (const [i, target] of destinations.entries()) {
+          if (phone) {
+            await toggle.focus();
+            await page.keyboard.press('Enter');
+            await expect(links.first()).toBeVisible();
+            await page.keyboard.press('Escape');
+            await expect(links.first()).toBeHidden();
+            await expect(toggle).toBeFocused();
+            await page.keyboard.press('Space');
+            await expect(links.first()).toBeVisible();
+          }
+          await expect(links).toHaveText(labels);
+          await links.nth(i).focus();
+          await page.keyboard.press('Enter');
+          await expect(page).toHaveURL(baseURL + target);
+          await expect(links.nth(i)).toHaveAttribute('aria-current', 'page');
+          await expect(nav.locator('.home-languages [aria-current]')).toHaveAttribute('href', target);
+          if (phone) await expect(links.first()).toBeHidden();
+        }
+        const summary = nav.locator('.home-languages summary');
+        await summary.click();
+        await expect(nav.locator('.home-languages ul')).toBeVisible();
+        if (javaScriptEnabled) {
+          await page.keyboard.press('Escape');
+          await expect(summary).toBeFocused();
+        } else await summary.click();
+        await expect(nav.locator('.home-languages ul')).toBeHidden();
+      });
+    });
+  }
+
+  test(languages[language] + ' site header fits narrow phones and stays usable when rotated', async ({ page }) => {
+    await page.goto(destinations[0]);
+    const nav = page.locator('nav.e27-nav');
+    const button = nav.locator('button');
+    const links = nav.locator('.e27-visit-links');
+    for (const width of [320, 368, 369, 375, 384, 385, 401, 700, 701, 768, 897]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.evaluate(() => document.fonts.ready);
+      const bounds = await nav.boundingBox();
+      expect(bounds.height).toBeLessThan(90);
+      await expect(nav.locator('.e27-nav-cta')).toBeInViewport({ ratio: 1 });
+      await expect(nav.locator('.home-languages summary')).toBeInViewport({ ratio: 1 });
+      if (width <= 700) {
+        await button.click();
+        await expect(links).toBeInViewport({ ratio: 1 });
+        await page.mouse.click(width - 5, 250);
+        await expect(links).toBeHidden();
+      } else await expect(links).toBeInViewport({ ratio: 1 });
+    }
+    await page.setViewportSize({ width: 375, height: 812 });
+    await button.click();
+    await page.setViewportSize({ width: 812, height: 375 });
+    await expect(links).toBeInViewport({ ratio: 1 });
+    expect((await links.boundingBox()).y).toBeGreaterThan((await button.boundingBox()).height);
+    await page.keyboard.press('Escape');
+    await expect(button).toBeHidden();
+    await expect(links).toBeInViewport({ ratio: 1 });
+  });
 }

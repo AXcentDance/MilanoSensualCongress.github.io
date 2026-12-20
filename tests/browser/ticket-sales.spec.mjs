@@ -28,15 +28,12 @@ for (const [language, contact, tickets, status] of routes) {
         await expect(page.locator('main')).not.toContainText('2026');
         await expect(page.locator('#reminder-form, #countdown, a[href*="MSC2026"]')).toHaveCount(0);
         for (const [code, , destination] of routes) {
-          await expect(page.locator('.e27-desktop .e27-languages a[lang="' + code + '"]')).toHaveAttribute('href', destination);
-          await expect(page.locator('.e27-mobile-menu .e27-languages a[lang="' + code + '"]')).toHaveAttribute('href', destination);
+          await expect(page.locator('nav .home-languages a[lang="' + code + '"]')).toHaveAttribute('href', destination);
         }
         await expect(page.locator('#full-pass a')).toHaveAttribute('href', checkout);
         const buy = page.locator('main header a');
         await expect(buy).toHaveAttribute('href', checkout);
-        // The no-script layout expands the mobile menu above the hero.
-        const menuBuy = page.locator('#mobile-menu .e27-nav-cta');
-        const firstBooking = !javaScriptEnabled && await menuBuy.isVisible() ? menuBuy : buy;
+        const firstBooking = page.locator('nav.e27-nav .e27-nav-cta');
         await expect(firstBooking).toBeInViewport({ ratio: 1 });
         await expect(firstBooking).toHaveAttribute('href', checkout);
         await firstBooking.click();

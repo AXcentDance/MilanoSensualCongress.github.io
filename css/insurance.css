@@ -1,6 +1,5 @@
 /* 2026 form: the published navy, pink and purple identity. */
-.glass-nav { background:rgba(15,23,42,.92); backdrop-filter:blur(12px); border-bottom:1px solid #ffffff1a; }
-.insurance-page { width:min(920px,calc(100% - 40px)); margin:0 auto; padding:140px 0 80px; flex:1; }
+.insurance-page { width:min(920px,calc(100% - 40px)); margin:0 auto; padding:44px 0 80px; flex:1; }
 .insurance-heading { text-align:center; margin-bottom:38px; }
 .insurance-kicker { color:#f9a8d4; font-size:11px; font-weight:700; letter-spacing:.18em; margin-bottom:20px; }
 .insurance-heading h1 { font:700 clamp(36px,6vw,62px)/1.13 'Playfair Display','Playfair Display Fallback',serif; margin-bottom:20px; }
@@ -32,5 +31,5 @@
 #insurance-status[data-state=error] { color:#fda4af; }
 #insurance-status[data-state=success] { color:#86efac; }
 .insurance-trap { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
-@media(max-width:600px) { .insurance-page { padding-top:112px; width:calc(100% - 28px); } .insurance-fields { grid-template-columns:1fr; gap:22px; } .insurance-card-heading,.insurance-actions { flex-direction:column; align-items:stretch; gap:14px; } .insurance-heading { padding:0 8px; } }
+@media(max-width:600px) { .insurance-page { width:calc(100% - 28px); } .insurance-fields { grid-template-columns:1fr; gap:22px; } .insurance-card-heading,.insurance-actions { flex-direction:column; align-items:stretch; gap:14px; } .insurance-heading { padding:0 8px; } }
 @media(prefers-reduced-motion:reduce) { .insurance-submit { transition:none; } }

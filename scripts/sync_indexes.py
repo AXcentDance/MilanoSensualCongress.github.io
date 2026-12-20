@@ -7,6 +7,8 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 STEPS = (
     'render_homepages.py',
+    'render_headers.py',
+    'inline_critical_css.py',
     'check_event_facts.py',
     'sync_social_meta.py',
     'generate_md_twins.py',

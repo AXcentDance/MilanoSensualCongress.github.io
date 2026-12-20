@@ -63,7 +63,7 @@ import os
 import re
 import statistics
 import sys
-from site_files import HOMEPAGES, site_pages
+from site_files import HOMEPAGES, LOCALES, page_language, site_pages
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -561,7 +561,10 @@ def process_page(page, sources, css_universe, check):
     start, end, indent, hrefs = region
 
     names = [os.path.basename(h.split("?")[0]) for h in hrefs]
-    registry = BASE_CRITICAL_SOURCES if page in LEGACY_STYLE_PAGES else CRITICAL_SOURCES
+    registry = CRITICAL_SOURCES
+    if page in LEGACY_STYLE_PAGES:
+        # The archived timetable and insurance form only need the shared site shell.
+        registry = BASE_CRITICAL_SOURCES + [("css/edition-2027.css", "purge")]
     if names != [os.path.basename(path) for path, _ in registry]:
         print("ERROR: %s links unexpected stylesheets: %s" % (page, names))
         return False, None, False
@@ -641,9 +644,9 @@ INLINE_SUPPLEMENTS = {
     "it/change-name-ticket.html": ["css/edition-2026-notice.css"],
     "artists.html": ["css/artist-title.css", "css/artist-previews.css"],
     "it/artists.html": ["css/artist-title.css", "css/artist-previews.css"],
-    **{page: ["css/booking-header.css", "css/home-premiere.css", "css/home-nations.css", "css/home-learning.css", "css/home-venue.css"]
+    **{page: ["css/home-premiere.css", "css/home-nations.css", "css/home-learning.css", "css/home-venue.css"]
        for page in HOMEPAGES.values()},
-    **{page: ["css/booking-header.css", "css/promoters-application.css"]
+    **{page: ["css/promoters-application.css"]
        for page in ("promoters.html", "de/botschafter.html", "es/embajadores.html", "it/promoters.html", "fr/ambassadeurs.html")},
     "news.html": ["css/edition-journal.css"],
     "it/news.html": ["css/edition-journal.css"],
@@ -670,6 +673,7 @@ def main():
         action="store_true",
         help="verify freshness without writing; exit non-zero when stale",
     )
+    parser.add_argument("--language", choices=LOCALES, help="Limit generation or checks to one language")
     args = parser.parse_args()
 
     sources = {}
@@ -681,14 +685,19 @@ def main():
     ok = True
     sizes = []
     for page in iter_pages():
+        if args.language and page_language(page) != args.language:
+            continue
         page_ok, size, _changed = process_page(
             page, sources, css_universe, check=args.check
         )
         ok = page_ok and ok
         if size is not None:
             sizes.append(size)
-    for page, css_files in {**PAGES, **INLINE_SUPPLEMENTS}.items():
-        ok = sync_data_inline_page(page, css_files, check=args.check) and ok
+        supplements = ["css/booking-header.css", *INLINE_SUPPLEMENTS.get(page, [])]
+        ok = sync_data_inline_page(page, supplements, check=args.check) and ok
+    for page, css_files in PAGES.items():
+        if not args.language or page_language(page) == args.language:
+            ok = sync_data_inline_page(page, css_files, check=args.check) and ok
 
     if sizes:
         print(

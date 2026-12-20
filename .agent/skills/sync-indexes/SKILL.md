@@ -16,7 +16,8 @@ npm run sync:indexes
 ```
 
 [`scripts/sync_indexes.py`](../../../scripts/sync_indexes.py) owns the order:
-render the homepage translations, validate shared facts, synchronize social metadata, then produce Markdown twins,
+render the homepage translations and shared headers, refresh critical CSS,
+validate shared facts, synchronize social metadata, then produce Markdown twins,
 feeds, sitemap and LLM exports. It stops at the first failure. Earlier completed
 steps may already have updated files; resolve the error, rerun the workflow and
 review the complete diff before publication. Preserved older outputs do not

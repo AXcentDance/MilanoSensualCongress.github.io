@@ -3,7 +3,7 @@ import { sitePages } from '../../scripts/site-pages.mjs';
 import { readFileSync } from 'node:fs';
 
 const { messages } = JSON.parse(readFileSync(new URL('../../data/homepage-translations.json', import.meta.url), 'utf8'));
-const { organizingCollaborator } = JSON.parse(readFileSync(new URL('../../data/editions/2027.json', import.meta.url), 'utf8'));
+const { organizingCollaborator, websiteTicketDestination } = JSON.parse(readFileSync(new URL('../../data/editions/2027.json', import.meta.url), 'utf8'));
 
 // Functional tests isolate external services. Lighthouse separately loads them normally.
 test.beforeEach(async ({ context }) => {
@@ -29,9 +29,7 @@ for (const entry of sitePages()) {
     }), 'The main heading is visible without an opacity reveal').toBe(true);
 
     const is2026Notice = ['change-name-ticket.html', 'it/change-name-ticket.html'].includes(entry.file);
-    const logoStem = is2026Notice || await page.locator('nav.glass-nav').count()
-      ? 'milano-sensual-congress-official-logo-nav'
-      : 'milano-sensual-congress-official-logo-nav-2027-teal-v57';
+    const logoStem = 'milano-sensual-congress-official-logo-nav-2027-teal-v57';
     const navLogo = page.locator(`nav img[src*="${logoStem}"]`);
     await expect(navLogo).toHaveCount(1);
     await expect(navLogo).toBeVisible();
@@ -45,29 +43,54 @@ for (const entry of sitePages()) {
         .toHaveAttribute('href', organizingCollaborator.url);
     }
     const home = language === 'en' ? '/' : '/' + language + '/';
-    const hasBookingHeader = isHome || /^\/(?:promoters|it\/promoters|de\/botschafter|es\/embajadores|fr\/ambassadeurs)$/.test(entry.path);
-    const header = page.locator('nav.e27-nav, nav.glass-nav');
+    const header = page.locator('nav.e27-nav');
+    const booking = header.locator('.e27-nav-cta');
+    const languages = header.locator('.home-languages');
+    await expect(header).toHaveCSS('position', 'sticky');
+    await expect(header.locator('.e27-brand')).toHaveAttribute('href', home);
+    await expect(booking).toHaveAttribute('href', websiteTicketDestination.url);
+    await expect(booking).toBeInViewport({ ratio: 1 });
+    await expect(languages.locator('summary')).toBeInViewport({ ratio: 1 });
+    await expect(languages.locator('[aria-current="page"]')).toHaveAttribute('lang', language);
+    const phone = page.viewportSize().width <= 700;
+    const button = header.locator('button[popovertarget="mobile-menu"]');
     const visitLinks = header.locator('.e27-visit-links a');
     await expect(visitLinks).toHaveCount(3);
+    await expect(header.getByRole('link')).toHaveCount(phone ? 2 : 5);
+    await page.evaluate(() => document.fonts.ready);
+    const row = await header.evaluate(nav => Array.from(nav.querySelectorAll('.e27-brand, button, summary, .e27-nav-cta, .e27-visit-links a'))
+      .map(node => {
+        const rect = node.getBoundingClientRect();
+        return { tag: node.tagName, left: rect.left, right: rect.right, y: rect.y + rect.height / 2 };
+      }).filter(rect => rect.right > rect.left).sort((a, b) => a.left - b.left));
+    expect(row.length).toBe(phone ? 4 : 6);
+    for (const [i, control] of row.entries()) {
+      expect(Math.abs(control.y - row[0].y)).toBeLessThan(2);
+      if (i) expect(control.left).toBeGreaterThanOrEqual(row[i - 1].right);
+    }
+    const top = (await page.locator('main').boundingBox()).y;
+    if (phone) {
+      await expect(button).toBeVisible();
+      expect(row[0].tag).toBe('BUTTON');
+      await expect(visitLinks.first()).toBeHidden();
+      await button.tap();
+      expect((await page.locator('main').boundingBox()).y).toBe(top);
+    } else {
+      await expect(button).toBeHidden();
+    }
     for (const link of await visitLinks.all()) {
       await expect(link).toBeVisible();
       await expect(link).toBeInViewport({ ratio: 1 });
       if (await link.getAttribute('href') === entry.path) await expect(link).toHaveAttribute('aria-current', 'page');
     }
-    const homeOnlyNav = await page.locator('body.scene-shuttle').count() > 0;
-    const legacyHeader = await page.locator('nav.glass-nav').count() > 0;
-    if (hasBookingHeader || homeOnlyNav) {
-      await expect(page.locator('nav.e27-nav .e27-brand')).toHaveAttribute('href', home);
-      await expect(page.locator('nav.e27-nav a')).toHaveCount(hasBookingHeader ? 10 : 4);
-      await expect(page.locator('nav.e27-nav button')).toHaveCount(0);
-    } else if (!legacyHeader) {
-      const names = await page.locator('body.scene-program, body.scene-hotel, body.scene-tickets').count() || /^\/(?:de\/|es\/|it\/|fr\/)?(?:[^/]*masterclass[^/]*|contact|kontakt|contacto)$/.test(entry.path)
-        ? { en: 'English', de: 'Deutsch', es: 'Español', it: 'Italiano', fr: 'Français' }
-        : { en: 'EN', it: 'IT' };
-      for (const [code, name] of Object.entries(names)) {
-        await expect(page.locator(`.e27-desktop .e27-languages a[lang="${code}"]`)).toHaveText(name);
-        await expect(page.locator(`.e27-mobile-menu .e27-languages a[lang="${code}"]`)).toHaveText(name);
+    if (language === 'en') {
+      for (const [name, path] of [['Weekend schedule', '/program'], ['Hotel', '/hotel'], ['Transfer', '/shuttle']]) {
+        await expect(header.getByRole('link', { name, exact: true })).toHaveAttribute('href', path);
       }
+    }
+    if (phone) {
+      await button.tap();
+      await expect(visitLinks.first()).toBeHidden();
     }
     await expect.poll(() => navLogo.evaluate(image => image.complete && image.naturalWidth > 0)).toBe(true);
     const logoGeometry = await navLogo.evaluate(async image => {
@@ -84,7 +107,7 @@ for (const entry of sitePages()) {
         dpr: devicePixelRatio,
       };
     });
-    const logoWidths = legacyHeader ? '100|200|300' : '100|175|300';
+    const logoWidths = '100|175|300';
     expect(logoGeometry.source, 'Navigation selects a bounded logo variant').toMatch(new RegExp(`/${logoStem}(?:_(?:${logoWidths})w)?\\.webp$`));
     expect(logoGeometry.pixels.width, 'The selected logo has enough pixels for its rendered size and device density').toBeGreaterThanOrEqual(Math.floor(logoGeometry.rendered.width * logoGeometry.dpr) - 2);
     expect(Math.abs(logoGeometry.rendered.width / logoGeometry.rendered.height - logoGeometry.pixels.width / logoGeometry.pixels.height), 'The navigation logo retains its image proportions').toBeLessThan(.03);
@@ -95,18 +118,6 @@ for (const entry of sitePages()) {
       await expect(breadcrumb).toHaveAttribute('hidden', '');
     }
 
-    const menuButton = page.locator('button[aria-controls="mobile-menu"]');
-    if (await menuButton.isVisible()) {
-      await menuButton.focus();
-      await page.keyboard.press('Enter');
-      await expect(menuButton).toHaveAttribute('aria-expanded', 'true');
-      await expect(page.locator('#mobile-menu')).toBeVisible();
-      const links = page.locator('#mobile-menu a');
-      expect(await links.count()).toBeGreaterThan(2);
-      await page.keyboard.press('Enter');
-      await expect(menuButton).toHaveAttribute('aria-expanded', 'false');
-      await expect(page.locator('#mobile-menu')).toBeHidden();
-    }
     const nativeMenu = page.locator('details.mobile-nav, details.levels-mobile-menu');
     if (await nativeMenu.isVisible()) {
       await nativeMenu.locator('summary').click();
@@ -163,7 +174,7 @@ for (const entry of sitePages()) {
     if (entry.indexable && entry.path !== home) {
       const alternate = await page.locator(`head link[hreflang="${entry.file.startsWith('it/') ? 'en' : 'it'}"]`).getAttribute('href');
       const href = new URL(alternate).pathname;
-      const matching = await page.locator(homeOnlyNav ? 'footer a[hreflang]' : 'nav a').evaluateAll((links, wanted) => links.some(a => new URL(a.href).pathname === wanted), href);
+      const matching = await languages.locator('a').evaluateAll((links, wanted) => links.some(a => new URL(a.href).pathname === wanted), href);
       expect(matching, 'Navigation offers the translated counterpart').toBe(true);
     }
   });
