@@ -6,8 +6,6 @@ Planifica tu fin de semana del 19 al 21 de noviembre de 2027 con los horarios pr
 
 Canonical: https://milanosensualcongress.com/es/programa
 
-MILANO SENSUAL CONGRESS 2027
-
 ### Horario *provisional.*
 
 19 de noviembre de 2027
@@ -47,6 +45,6 @@ MILANO SENSUAL CONGRESS 2027
 - **Social de tarde**
   16:00 – 22:00
 
-**Pausas para comer el sábado** · 13:00 – 13:50 y 14:00 – 14:50
+**Pausa para comer el sábado** · 13:00 – 15:00
 
 Los horarios de las masterclasses, la acreditación y las sesiones de relax se anunciarán con el programa definitivo.

@@ -5,8 +5,8 @@
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
     "artists.html": {
-      "fingerprint": "23e246e218bdf1bf18ec259aaa0ecfc6213239b9145f49b7dc992c5cbb752f15",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "b51a21912e080010a856c1161eeb5db41568ca2cef1e2724ea6b5fd7a1bd61dd",
+      "lastmod": "2026-12-20T23:52:26+00:00"
     },
     "bachata-congress-2026.html": {
       "fingerprint": "f26813592bf5f193b5ce4561d3977f275642ee4e9cb26db40ad7f9acdb12280a",
@@ -28,21 +28,25 @@
       "fingerprint": "95c6082dc8b2786cd5b22717c228c6addd47e4beb6bc86e654104d43652e1601",
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
+    "de/artists.html": {
+      "fingerprint": "77df76dbd72f9038a10887f9ad30eaf066d49d1900ab86d76e7cb83711f7c878",
+      "lastmod": "2026-12-20T23:54:28+00:00"
+    },
     "de/bachata-partnerwork-masterclasses.html": {
-      "fingerprint": "ed835b3181c2731f30890002d725a0a6021bcd25680cfeba57c0adf2e37b3bf7",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "8ad5fb2b74caee978d404dc1a15e68bc3d4044dfebc0c7669f60b9e5d9f5bb94",
+      "lastmod": "2026-12-20T23:57:04+00:00"
     },
     "de/bachata-sensual-ladystyle-masterclass.html": {
-      "fingerprint": "1ef55edbbb8c86be76f1bc2d89a7e4dd7fbdf28a93a3a2da3bf3bd7a3519184e",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "9e42f14520d413a3bcb6963919cbc4eb51bcbde6531b0f7c3ba81e3d02ed3638",
+      "lastmod": "2026-12-20T23:57:04+00:00"
     },
     "de/botschafter.html": {
       "fingerprint": "d318d781255cd1494413a86867a0ff6a716cd1b3697a32a120b1196ca3813279",
       "lastmod": "2026-12-11T00:04:49+00:00"
     },
     "de/dominikanische-bachata-masterclass.html": {
-      "fingerprint": "ebf30095f0b24a3a7601dbcc3c9c59c4d74d89b0d8fa139817521c58a56982a9",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "dd388722f71ed7f7c0a7d4591553712dccac6fa13de3e9686883b03f09f42f7b",
+      "lastmod": "2026-12-20T23:57:04+00:00"
     },
     "de/flughafentransfer.html": {
       "fingerprint": "de9179848737b5c709faa1b9daff58cb6793f86f7495d9bb473075d9ceb67791",
@@ -53,28 +57,48 @@
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
     "de/index.html": {
-      "fingerprint": "2e6c6a835210713bcd977756179405a97a69704b005d2cb549e36e4195a23971",
-      "lastmod": "2026-12-11T00:04:49+00:00"
+      "fingerprint": "4e043372d0348ad699cfe3fcf8798bf166c12e54fdfc32ed78dc6cc54d458a1e",
+      "lastmod": "2026-12-20T23:52:26+00:00"
     },
     "de/kontakt.html": {
       "fingerprint": "4c8a75238f22fb72f1d43095f93d0bdf3d65d6e1455e1303f0d257313537a200",
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
     "de/masterclass.html": {
-      "fingerprint": "1fe09b69bfee6801130c7b80576552141343c50c437d1e9ae47eab174079e174",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "a26c58756781d254eb4e79b0565cde0bb52e5aea376d30ff0c87619cc34bc908",
+      "lastmod": "2026-12-20T23:57:04+00:00"
+    },
+    "de/news.html": {
+      "fingerprint": "6bfd38309b3e5b7cd6a0fdd1d3079c94053bb2db5262fc2234bf23a5f070afa0",
+      "lastmod": "2026-12-20T23:54:28+00:00"
+    },
+    "de/news/luis-y-andrea-bachata-sensual.html": {
+      "fingerprint": "12f2c0f7b11cf7fc14b7fe8ae03cee20c429c04e32041a469641b4fbc5402648",
+      "lastmod": "2026-12-20T23:54:28+00:00"
+    },
+    "de/news/miguel-y-sunsire-bachazouk.html": {
+      "fingerprint": "388863e28909335c6edf3d971142da86d4f2d44723036426a63ea2f6039e2ed7",
+      "lastmod": "2026-12-20T23:54:28+00:00"
+    },
+    "de/news/pablo-y-raquel-bachata-improvisation.html": {
+      "fingerprint": "532aadc7b5ca950eed53793eaaa6ebfbb96fccf4270f10a571f1b1755d4069d7",
+      "lastmod": "2026-12-20T23:54:28+00:00"
     },
     "de/tickets.html": {
       "fingerprint": "1240e6f03a7decab762cf0f00c9e4f9110b8d55c292fd55e9e7cf16b3554a519",
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
     "de/wochenendprogramm.html": {
-      "fingerprint": "0a5bf27c7b5fd720cf3255c2cce8f5cb2284523eacebf738741d6443255e4c0d",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "ae1f40b74ad6ef008ba09ff5bca1d1665f57a20a6dc2b561db5015fbdcbecd4d",
+      "lastmod": "2026-12-20T23:57:04+00:00"
     },
     "dominican-bachata-masterclass.html": {
       "fingerprint": "a9b706532e9207f67c0863d794bf3b7d2eefd242978870bc9e72bfb3c43d7152",
       "lastmod": "2026-12-20T01:53:37+00:00"
+    },
+    "es/artists.html": {
+      "fingerprint": "a97b9a3b1b577298ee78d88d12256f2f11cac199b12a0c1775383eaefbaed4ae",
+      "lastmod": "2026-12-20T23:54:28+00:00"
     },
     "es/contacto.html": {
       "fingerprint": "9f59bb3c3f839a9a722227ddb8dc7d2a95ce57b608f2ec1178ba406e90fb1f95",
@@ -93,28 +117,44 @@
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
     "es/index.html": {
-      "fingerprint": "81b62cee2e1e1eab3fed36b4470a17a66ca4328f7cf575dfa818b1bf402f1af3",
-      "lastmod": "2026-12-11T00:04:49+00:00"
+      "fingerprint": "a2fe9b0eebc0e1db527ff22214e1e1bda57b355e90311b48635bc001946215b0",
+      "lastmod": "2026-12-20T23:52:26+00:00"
     },
     "es/masterclass-bachata-dominicana.html": {
-      "fingerprint": "dd253ad769b794da0a5d5461f4c47483ef7d9230cd09446542afcfec01575c0e",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "ee9f303ccfd3fbcff98860025c7de1de6b8205e5c1584383ebbf91f6d6d8c07c",
+      "lastmod": "2026-12-20T23:57:04+00:00"
     },
     "es/masterclass-bachata-sensual-ladystyle.html": {
-      "fingerprint": "69a9a1d75d3c526a6dc5408ddd490d196c9f78f361541a6cf98b11e9fea9c10a",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "c07df693c9b394f47ced146c17aa14ef839b5df2f11e14d5c8d9b1f6e462c49d",
+      "lastmod": "2026-12-20T23:57:04+00:00"
     },
     "es/masterclass.html": {
-      "fingerprint": "d814143268b9312238496dc41cbb211f64294985a70a7d4343db0cb8fdcf2267",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "016f84132e977e872c5690c785f052480115a221d389044a9cc39b5fbbd361a9",
+      "lastmod": "2026-12-20T23:57:04+00:00"
     },
     "es/masterclasses-bachata-en-pareja.html": {
-      "fingerprint": "7ce18fce299971c99523c0876b2584be3a804d77199f74677a044c9ceb231744",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "19a0eb1d78fbd043a97141429e8e10e468c8dc76e2d31e8b04af94e113928567",
+      "lastmod": "2026-12-20T23:57:04+00:00"
+    },
+    "es/news.html": {
+      "fingerprint": "84fa369edaddb1dca50fbb159f858833cebb5819c9604f8a38900e8fde322827",
+      "lastmod": "2026-12-20T23:54:28+00:00"
+    },
+    "es/news/luis-y-andrea-bachata-sensual.html": {
+      "fingerprint": "a34a1af12302aa3daf62e79cc61326669679f5421dfc1cf98901712b9905c00b",
+      "lastmod": "2026-12-20T23:54:28+00:00"
+    },
+    "es/news/miguel-y-sunsire-bachazouk.html": {
+      "fingerprint": "ee7974acc14fdc5e835a8d1bc8992ba68c5797d062daf3583c0491153276bc3a",
+      "lastmod": "2026-12-20T23:54:28+00:00"
+    },
+    "es/news/pablo-y-raquel-bachata-improvisation.html": {
+      "fingerprint": "b1d21cd78311692ab6c0059c398f050f8f3c8561de2de8ee3dc119f56c6d1020",
+      "lastmod": "2026-12-20T23:54:28+00:00"
     },
     "es/programa.html": {
-      "fingerprint": "d0f2ac24f333000d9d6522700642a89d8712541d869bfe2d9fdd26e385bf4ddc",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "e5d5d848c481c208cec2b4d20dba69db56576945836c70f58b324a29fbc57dbf",
+      "lastmod": "2026-12-20T23:57:04+00:00"
     },
     "es/traslado.html": {
       "fingerprint": "000d729bcc8a66fbd259ceda66e16c84a0bada59fbf677589b51cd85ad44be8f",
@@ -127,6 +167,10 @@
     "fr/ambassadeurs.html": {
       "fingerprint": "910e23cfff596eccf5ef365d5cfc6e3e4a18aa68605779aa94976d9392f666be",
       "lastmod": "2026-12-11T00:04:49+00:00"
+    },
+    "fr/artists.html": {
+      "fingerprint": "17b5e64ba932fed9f84264fba666ce77739c9e9ccd9e6dcea0556a98428d0e0e",
+      "lastmod": "2026-12-21T00:02:43+00:00"
     },
     "fr/billets.html": {
       "fingerprint": "5027c62edf7745764592422435301580eed4340d9a28016937535f0fdc042bf8",
@@ -141,28 +185,44 @@
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
     "fr/index.html": {
-      "fingerprint": "93bd35c6f5dcb99092b11076a64822a6a304b5f48adeb3dbe24089ea1e4a2281",
-      "lastmod": "2026-12-11T00:04:49+00:00"
+      "fingerprint": "a78c68e3351eb178be50a51fdffb0e21917ba004dae9cdf1cc5525e5c9e89ac8",
+      "lastmod": "2026-12-20T23:52:26+00:00"
     },
     "fr/masterclass-bachata-dominicaine.html": {
-      "fingerprint": "bc1321fa56ff1a5deb8972ea3f083ea0aa35081ea7a691d7d381f9b2b2680990",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "47f04f7239281d7c42130a5cdac93ef7892a8c4cbeebc392fa5110311ad22850",
+      "lastmod": "2026-12-20T23:57:04+00:00"
     },
     "fr/masterclass-bachata-sensual-ladystyle.html": {
-      "fingerprint": "2a1be80e7f7b9e918221e434cb6875fbb4dcf5790345998ba429ac379f0429fc",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "9ed4d52c34981100b16f902367306d62b6b2a4261afc4188eb2bc6e3e2863266",
+      "lastmod": "2026-12-20T23:57:04+00:00"
     },
     "fr/masterclass.html": {
-      "fingerprint": "3ce4eec25353a000a456d7a18a2f67f65be473dd9879752bb21bf1605df32e78",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "e72a6cea710ea801d22fc26a1e348c4b8ac1b11b17ab0e5a9ec7ae8d02c70dbf",
+      "lastmod": "2026-12-20T23:57:04+00:00"
     },
     "fr/masterclasses-bachata-en-couple.html": {
-      "fingerprint": "1210f44a72d312daf0b847825db57dd8dc72f34d6724687fb3ed4f750fb42a71",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "f9b3c2fa2a0c11a04c845865ff713b70a67cd402cb444aebe71b70d6ac6f0d7d",
+      "lastmod": "2026-12-20T23:57:04+00:00"
+    },
+    "fr/news.html": {
+      "fingerprint": "8a36d6556a1b1a863dafb935ef60afdbd5bce9a992e33db68fe1a067d58512d8",
+      "lastmod": "2026-12-20T23:54:28+00:00"
+    },
+    "fr/news/luis-y-andrea-bachata-sensual.html": {
+      "fingerprint": "e1b7cd3316345ee8e0a575b8ff0231afe383d17ec0d5ffbab4ebf05dcaf6365c",
+      "lastmod": "2026-12-20T23:54:28+00:00"
+    },
+    "fr/news/miguel-y-sunsire-bachazouk.html": {
+      "fingerprint": "62850191844c6492aa57ab9eb97d9ba3075e450553ceb339dcc231c007c50bfd",
+      "lastmod": "2026-12-20T23:54:28+00:00"
+    },
+    "fr/news/pablo-y-raquel-bachata-improvisation.html": {
+      "fingerprint": "1a35b9687a79e0041360473c94f2d5d7a47b53b0dd53dba4a10ae7b76fcb9fcd",
+      "lastmod": "2026-12-20T23:54:28+00:00"
     },
     "fr/programme.html": {
-      "fingerprint": "dbab3f593d4b83fab7e412dc435610b2380ec2b036b98680421ea76a80190f54",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "1150d692afa8de92e16d2a0d6322a996697ec3ad9b19669ee9c7659b22f100e8",
+      "lastmod": "2026-12-20T23:57:04+00:00"
     },
     "fr/transfert.html": {
       "fingerprint": "b97da5c0bcb0dc27c9836090aa79f7efcd90454f765726fda878d7cf75014e9e",
@@ -181,8 +241,8 @@
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
     "it/artists.html": {
-      "fingerprint": "ff474ba8ee3aa9d2ddac212feecd3cda90a1bf3298ccd14c91b688e42e111f4c",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "943c270d4fad5bf1c245646747a8f08acba9724530980e956fb9e43891c4273c",
+      "lastmod": "2026-12-20T23:54:28+00:00"
     },
     "it/change-name-ticket.html": {
       "fingerprint": "72f3b35069c6322be92f76923d771b5141b60e1c0b6b04ea6442a718fbc9e7ad",
@@ -233,8 +293,8 @@
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
     "it/news.html": {
-      "fingerprint": "761a82a61f555f6744be5661bbfab6e9592d417b237f88a11cb9933f6bc8b606",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "9cf22af66f00258c68a04152c19614c67e9e3fef116b5e9701ec6b7765b019d5",
+      "lastmod": "2026-12-20T23:54:28+00:00"
     },
     "it/news/agustinyalba-stelle-nascenti-bachata-sensual.html": {
       "fingerprint": "fea38e40d9cfb1c76d7fe9ee878ae1b28d4b3369fd4c499c3a0379d1e1d1e8f0",
@@ -312,13 +372,25 @@
       "fingerprint": "07d16aeeb59bfd31455530b3fd1ba8c42257a7e388a6ada6b1555c3dcda2ee25",
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
+    "it/news/luis-y-andrea-bachata-sensual.html": {
+      "fingerprint": "0c4baaad10940473476ff69593011d3dcb07eaede4acaaf258ccdc8f8ad305c5",
+      "lastmod": "2026-12-20T23:54:28+00:00"
+    },
     "it/news/migliore-festa-bachata-italia-2026.html": {
       "fingerprint": "617afec57c0cc0af6f426b8bebad23aa2c4e812c8b85f85033d37840cf0ea838",
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
+    "it/news/miguel-y-sunsire-bachazouk.html": {
+      "fingerprint": "b8cafc4ef310648e9aa63fe0f1419cab871e53b08d2e12be8c51aa91affebf90",
+      "lastmod": "2026-12-20T23:54:28+00:00"
+    },
     "it/news/nacho-y-silvia-bachata-esencia-nuova-generazione.html": {
       "fingerprint": "73be60166bee62e3392d447e4e41295d242cf663444675e78101962d1be173a1",
       "lastmod": "2026-12-20T01:53:37+00:00"
+    },
+    "it/news/pablo-y-raquel-bachata-improvisation.html": {
+      "fingerprint": "31febb0a84b3fe95a4d2ea7c00b3806571dd6ab81f6b9dfaabe5a6a68cb375d3",
+      "lastmod": "2026-12-20T23:54:28+00:00"
     },
     "it/orari-2026.html": {
       "fingerprint": "3de8ae16579ba17fc8c9541d4fafd2ee817ba45eefd0aac9fb2aec5e7c748c39",
@@ -329,8 +401,8 @@
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
     "it/programma.html": {
-      "fingerprint": "e0a00ab375470a8a711c9a1a390256fa2201dcb14ee3f6a2932d3c52500675c8",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "4cff0372df4e9b9e62f16be01780aac6aff0f0cf06bc1369a3e544a6c17ff02d",
+      "lastmod": "2026-12-20T23:52:26+00:00"
     },
     "it/promoters.html": {
       "fingerprint": "21bd30685656f2a56afa8f6fa7dc1ad593419197a230cebd895c4b5db3b9c15f",
@@ -353,8 +425,8 @@
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
     "news.html": {
-      "fingerprint": "90f6637a03cff6ebf4e18b08e5aecb64cff6aeb9586d12f355a42d250c347b79",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "2281ac86147f6bda68e2c3f23de276a325e1faeae8f133d7e96a061615e3f700",
+      "lastmod": "2026-12-20T23:52:26+00:00"
     },
     "news/agustinyalba-bachata-sensual-rising-stars.html": {
       "fingerprint": "b5c4e027aaa8903f8ecda2b6fb286c8f1fe003c99721bccabf4a2c853ac9afbe",
@@ -420,6 +492,14 @@
       "fingerprint": "ca453f280ed040286ee698eb3987b47150e689480912f79b273c138b2d9bf63c",
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
+    "news/luis-y-andrea-bachata-sensual.html": {
+      "fingerprint": "d8bde373b5dded5ec826deac9a44e06652a1979eee3abb846dee87dce05cd393",
+      "lastmod": "2026-12-20T23:52:26+00:00"
+    },
+    "news/miguel-y-sunsire-bachazouk.html": {
+      "fingerprint": "b48dccbc0c0a8abf07102c79be260ce986343e69ae5c5d056cf294dac2a37906",
+      "lastmod": "2026-12-20T23:52:26+00:00"
+    },
     "news/milan-bachata-travel-guide-2026.html": {
       "fingerprint": "5e9a7cc80d7d3b043d697d3e839bc450f82344fa0443962d35d108a969a4da69",
       "lastmod": "2026-12-20T01:53:37+00:00"
@@ -427,6 +507,10 @@
     "news/nacho-y-silvia-bachata-esencia-new-generation.html": {
       "fingerprint": "db3260069c6a29e528ba65de8c8d2c7440e7711db613d016dfabf2a1346094c9",
       "lastmod": "2026-12-20T01:53:37+00:00"
+    },
+    "news/pablo-y-raquel-bachata-improvisation.html": {
+      "fingerprint": "5a0344692b70cdc37c5ed7347fff8dea394654c17eadda7a7006e0c119ee0e83",
+      "lastmod": "2026-12-20T23:52:26+00:00"
     },
     "news/top-5-bachata-congresses-europe-2026.html": {
       "fingerprint": "434253e486b329d3a670cd60a8e4efceb6781a7246d575cfff0cfdc67fd75d24",
@@ -445,8 +529,8 @@
       "lastmod": "2026-12-20T01:53:37+00:00"
     },
     "program.html": {
-      "fingerprint": "2f6d46a8c7e5270c75bef17de7f9a5f1c5ecdaa710a1ff10f00aeafbdd4ac7ee",
-      "lastmod": "2026-12-20T01:53:37+00:00"
+      "fingerprint": "7b52a7da71478c8bac7166bf489911ff0ce28170b819fb6490d8813a04d8f4f9",
+      "lastmod": "2026-12-20T23:52:26+00:00"
     },
     "promoters.html": {
       "fingerprint": "25fde7d6d81fb95a3c4f0c3cce3ba060a523d95009e3e4139c623a0a2049b497",

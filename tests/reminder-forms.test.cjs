@@ -98,7 +98,7 @@ for (const page of pages) {
     app.finish();
     await pending;
     assert.ok(app.container.innerHTML.includes(text('Thank you!')));
-    const artistsPath = language === 'it' ? '/it/artists' : '/artists';
+    const artistsPath = language === 'en' ? '/artists' : '/' + language + '/artists';
     assert.ok(app.container.innerHTML.includes('href="' + artistsPath + '"'));
     assert.equal(app.leads.length, 1);
     const expectedAnalyticsSource = `Home - ${language.toUpperCase()}`;

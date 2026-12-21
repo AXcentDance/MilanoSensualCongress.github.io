@@ -2,7 +2,7 @@
 
 # Lineup Artisti
 
-Scopri gli artisti e le demo di Bachata. Gero y Migle, Klau y Ros e Pablo y Raquel: 2 workshop e una masterclass per coppia a Milano Sensual Congress 2027.
+Scopri i dieci nomi della lineup del Milano Sensual Congress 2027. Guarda le demo di bachata e leggi i profili degli artisti per organizzare il tuo weekend.
 
 Canonical: https://milanosensualcongress.com/it/artists
 
@@ -10,70 +10,64 @@ Canonical: https://milanosensualcongress.com/it/artists
 
 01
 
-2 Workshop + Masterclass
+2 workshop + masterclass
 
-[Profilo artista ↗](https://milanosensualcongress.com/it/news/gero-y-migle-maestri-bachata-sensual-2026)
+[Profilo artisti ↗](https://milanosensualcongress.com/it/news/gero-y-migle-maestri-bachata-sensual-2026)
 
 ### Klau y Ros
 
 02
 
-2 Workshop + Masterclass
+2 workshop + masterclass
 
-[Profilo artista ↗](https://milanosensualcongress.com/it/news/klau-y-ros-maestri-endless-bachata-2026)
+[Profilo artisti ↗](https://milanosensualcongress.com/it/news/klau-y-ros-maestri-endless-bachata-2026)
 
 ### Pablo y Raquel
 
 03
 
-2 Workshop + Masterclass
+2 workshop + masterclass
 
-[La masterclass ↗](https://milanosensualcongress.com/it/masterclass#three-masterclasses)
+[Profilo artisti ↗](https://milanosensualcongress.com/it/news/pablo-y-raquel-bachata-improvisation)
 
 ### Cristian y Gabriella
 
 04
 
-Spagna · 3 workshop nel 2026
-
-[Profilo artista ↗](https://milanosensualcongress.com/it/news/cristian-y-gabriella-maestri-bachata-mondiali-2026)
+[Profilo artisti ↗](https://milanosensualcongress.com/it/news/cristian-y-gabriella-maestri-bachata-mondiali-2026)
 
 ### Agustín y Alba
 
 05
 
-Spagna · 2 workshop nel 2026
-
-[Profilo artista ↗](https://milanosensualcongress.com/it/news/agustinyalba-stelle-nascenti-bachata-sensual)
+[Profilo artisti ↗](https://milanosensualcongress.com/it/news/agustinyalba-stelle-nascenti-bachata-sensual)
 
 ### David y Ines
 
 06
 
-Spagna · 2 workshop nel 2026
-
-[Profilo artista ↗](https://milanosensualcongress.com/it/news/david-y-ines-maestri-bachata-sensual-2026)
+[Profilo artisti ↗](https://milanosensualcongress.com/it/news/david-y-ines-maestri-bachata-sensual-2026)
 
 ### Nacho y Silvia
 
 07
 
-Spagna · 2 workshop nel 2026
+[Profilo artisti ↗](https://milanosensualcongress.com/it/news/nacho-y-silvia-bachata-esencia-nuova-generazione)
 
-[Profilo artista ↗](https://milanosensualcongress.com/it/news/nacho-y-silvia-bachata-esencia-nuova-generazione)
-
-### Aitor Gomez
+### Luis y Andrea
 
 08
 
-Spagna · 2 workshop nel 2026
+[Profilo artisti ↗](https://milanosensualcongress.com/it/news/luis-y-andrea-bachata-sensual)
 
-[Profilo artista ↗](https://milanosensualcongress.com/it/news/aitor-gomez-bachata-sensuale-radici-dominicane)
-
-### Irene y Tomas
+### Miguel y Sunsire
 
 09
 
-Spagna · 2 workshop nel 2026
+[Profilo artisti ↗](https://milanosensualcongress.com/it/news/miguel-y-sunsire-bachazouk)
 
-[Profilo artista ↗](https://milanosensualcongress.com/it/news/irene-y-tomas-maestri-bachata-sensual)
+### Aitor Gomez
+
+10
+
+[Profilo artisti ↗](https://milanosensualcongress.com/it/news/aitor-gomez-bachata-sensuale-radici-dominicane)

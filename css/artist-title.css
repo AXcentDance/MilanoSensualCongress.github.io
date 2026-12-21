@@ -9,6 +9,8 @@
   text-align: left;
 }
 .scene-artists .stage-artist-collection { padding-top: 0; padding-bottom: 72px; }
+/* Only the footer uses Playfair here. Reserve its line while the portraits load. */
+.scene-artists .e27-footer-wordmark em { content-visibility: auto; contain-intrinsic-block-size: auto 1lh; }
 @media (max-width: 700px) {
   .scene-artists .stage-artist-hero { padding: 32px 0 28px; }
   .scene-artists .stage-artist-collection { padding-bottom: 48px; }

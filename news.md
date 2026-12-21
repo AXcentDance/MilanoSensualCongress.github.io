@@ -52,6 +52,12 @@ Canonical: https://milanosensualcongress.com/news
 
 [Nacho y Silvia](https://milanosensualcongress.com/news/nacho-y-silvia-bachata-esencia-new-generation)
 
+[Pablo y Raquel](https://milanosensualcongress.com/news/pablo-y-raquel-bachata-improvisation)
+
+[Luis y Andrea](https://milanosensualcongress.com/news/luis-y-andrea-bachata-sensual)
+
+[Miguel y Sunsire](https://milanosensualcongress.com/news/miguel-y-sunsire-bachazouk)
+
 04
 
 ### Make the trip.
@@ -68,4 +74,4 @@ Canonical: https://milanosensualcongress.com/news
 
 [2026 announcement2026 Full Pass price announcement.](https://milanosensualcongress.com/news/full-pass-masterclass-price-increase-june-15-2026)
 
-2026 archive. Dates, prices and availability in these stories belong to that edition.
+Dates, prices and availability in the 2026 archive apply only to that edition.

@@ -14,6 +14,15 @@ for (const [lang, label] of Object.entries(partnerworkLabels)) {
     await page.goto(home);
     const section = page.locator('.learning-masterclass');
     await expect(section.locator('.learning-masterclass-title').getByRole('link')).toHaveCount(0);
+    const portraits = section.locator('.learning-masterclass-artists img');
+    await expect(portraits).toHaveCount(5);
+    const frames = await portraits.evaluateAll(images => images.map(img => [img.offsetWidth, img.offsetHeight]));
+    for (const [width, height] of frames) {
+      expect(width).toBeGreaterThan(0);
+      expect(Math.abs(width - frames[0][0])).toBeLessThanOrEqual(1);
+      expect(Math.abs(height - frames[0][1])).toBeLessThanOrEqual(1);
+      expect(Math.abs(height - width * 1.25)).toBeLessThanOrEqual(1);
+    }
     const firstCard = section.getByRole('article').first();
     await expect(firstCard.locator('.learning-masterclass-category')).toHaveText(label);
     await expect(firstCard.locator('.learning-masterclass-details')).toBeVisible();

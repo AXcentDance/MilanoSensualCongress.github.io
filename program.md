@@ -6,8 +6,6 @@ Plan your congress weekend with provisional times for workshops, lunch, Jack & J
 
 Canonical: https://milanosensualcongress.com/program
 
-MILANO SENSUAL CONGRESS 2027
-
 ### Provisional *timetable.*
 
 19 November 2027
@@ -47,6 +45,6 @@ MILANO SENSUAL CONGRESS 2027
 - **Afternoon social**
   16:00 – 22:00
 
-**Saturday lunch breaks** · 13:00 – 13:50 and 14:00 – 14:50
+**Saturday lunch break** · 13:00 – 15:00
 
 Masterclass, check-in and chill session times will be announced with the final timetable.

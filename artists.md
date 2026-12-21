@@ -2,7 +2,7 @@
 
 # Artists Lineup
 
-Explore the artists and Bachata demos. Gero y Migle, Klau y Ros and Pablo y Raquel: two workshops and a masterclass each at Milano Sensual Congress 2027.
+Meet the ten acts in the Milano Sensual Congress 2027 lineup. Watch their Bachata demos and read each artist profile before you plan your weekend.
 
 Canonical: https://milanosensualcongress.com/artists
 
@@ -28,13 +28,11 @@ Canonical: https://milanosensualcongress.com/artists
 
 2 Workshops + Masterclass
 
-[Masterclass details ↗](https://milanosensualcongress.com/masterclass#three-masterclasses)
+[Artist profile ↗](https://milanosensualcongress.com/news/pablo-y-raquel-bachata-improvisation)
 
 ### Cristian y Gabriella
 
 04
-
-Spain · 3 workshops in 2026
 
 [Artist profile ↗](https://milanosensualcongress.com/news/cristian-y-gabriella-bachata-world-masters-2026)
 
@@ -42,15 +40,11 @@ Spain · 3 workshops in 2026
 
 05
 
-Spain · 2 workshops in 2026
-
 [Artist profile ↗](https://milanosensualcongress.com/news/agustinyalba-bachata-sensual-rising-stars)
 
 ### David y Ines
 
 06
-
-Spain · 2 workshops in 2026
 
 [Artist profile ↗](https://milanosensualcongress.com/news/david-y-ines-bachata-sensual-masters-2026)
 
@@ -58,22 +52,22 @@ Spain · 2 workshops in 2026
 
 07
 
-Spain · 2 workshops in 2026
-
 [Artist profile ↗](https://milanosensualcongress.com/news/nacho-y-silvia-bachata-esencia-new-generation)
 
-### Aitor Gomez
+### Luis y Andrea
 
 08
 
-Spain · 2 workshops in 2026
+[Artist profile ↗](https://milanosensualcongress.com/news/luis-y-andrea-bachata-sensual)
 
-[Artist profile ↗](https://milanosensualcongress.com/news/aitor-gomez-bachata-sensual-dominican-roots)
-
-### Irene y Tomas
+### Miguel y Sunsire
 
 09
 
-Spain · 2 workshops in 2026
+[Artist profile ↗](https://milanosensualcongress.com/news/miguel-y-sunsire-bachazouk)
 
-[Artist profile ↗](https://milanosensualcongress.com/news/irene-y-tomas-bachata-sensual-masters)
+### Aitor Gomez
+
+10
+
+[Artist profile ↗](https://milanosensualcongress.com/news/aitor-gomez-bachata-sensual-dominican-roots)

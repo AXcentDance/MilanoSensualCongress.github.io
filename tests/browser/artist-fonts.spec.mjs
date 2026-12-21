@@ -1,18 +1,18 @@
 import { test, expect } from '@playwright/test';
 
-const pages = ['/artists', '/it/artists'];
+const pages = ['/artists', '/de/artists', '/es/artists', '/it/artists', '/fr/artists'];
 const playfairFont = /\/fonts\/playfair-display[^/?]*\.woff2(?:\?.*)?$/;
 
 async function settleArtistStyles(page) {
   await expect.poll(() => page.locator('link[rel="stylesheet"]').evaluateAll(links => links.every(link => link.media !== 'print'))).toBe(true);
-  // Hold only Playfair to isolate the heading swap from the body font's loading.
+  // The footer uses Playfair. The heading uses Inter.
   await page.evaluate(() => document.fonts.load('20px Inter'));
   await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
 }
 
 async function layout(page) {
   return page.evaluate(() => Object.fromEntries([
-    ['title', 'main > header h1'], ['intro', 'main > header p'],
+    ['title', 'main > header h1'], ['wordmark', '.e27-footer-wordmark'],
     ['hero', 'main > header'], ['collection', 'main > section'],
   ].map(([name, selector]) => {
     const rect = document.querySelector(selector).getBoundingClientRect();
@@ -31,7 +31,8 @@ async function expectReadableHeading(page) {
     return [...range.getClientRects()].every(rect => rect.left >= -1 && rect.right <= width + 1);
   });
   expect(fits, 'Heading text fits the viewport with the available font').toBe(true);
-  await expect(page.locator('main > header a[href*="lasalsadelbaile.com"]')).toBeVisible();
+  await expect(page.locator('nav.e27-nav a.e27-nav-cta')).toBeVisible();
+  await expect(page.locator('.e27-footer-wordmark em')).toBeVisible();
 }
 
 for (const path of pages) {
@@ -59,7 +60,8 @@ for (const path of pages) {
     });
     try {
       await page.goto(path, { waitUntil: 'domcontentloaded' });
-      await expect.poll(() => heldFonts.has('/fonts/playfair-display-latin.woff2')).toBe(true);
+      await page.locator('.e27-footer-wordmark').scrollIntoViewIfNeeded();
+      await expect.poll(() => heldFonts.has('/fonts/playfair-display-italic-latin.woff2')).toBe(true);
       await settleArtistStyles(page);
       expect(await page.evaluate(() => [...document.fonts].some(font => font.family.replace(/["']/g, '') === 'Playfair Display' && font.status === 'loaded'))).toBe(false);
       await expectReadableHeading(page);
@@ -77,7 +79,7 @@ for (const path of pages) {
       const after = await layout(page);
       const shifts = await page.evaluate(() => window.__artistHeadingShifts);
       await info.attach('artist-heading-font-layout', { body: JSON.stringify({ before, after, shifts }, null, 2), contentType: 'application/json' });
-      for (const [element, dimension] of [['title', 'top'], ['title', 'height'], ['intro', 'top'], ['hero', 'bottom'], ['collection', 'top']]) {
+      for (const [element, dimension] of [['title', 'top'], ['title', 'height'], ['wordmark', 'top'], ['wordmark', 'height'], ['hero', 'bottom'], ['collection', 'top']]) {
         expect(Math.abs(after[element][dimension] - before[element][dimension]), `${element} ${dimension} stays stable during Playfair swap`).toBeLessThanOrEqual(1);
       }
       // Geometry covers every engine; Chromium also exposes layout-shift entries.
@@ -96,7 +98,8 @@ for (const path of pages) {
     });
     await page.goto(path);
     await settleArtistStyles(page);
-    expect(blocked.has('/fonts/playfair-display-latin.woff2')).toBe(true);
+    await page.locator('.e27-footer-wordmark').scrollIntoViewIfNeeded();
+    await expect.poll(() => blocked.has('/fonts/playfair-display-italic-latin.woff2')).toBe(true);
     expect(await page.evaluate(() => [...document.fonts].some(font => font.family.replace(/["']/g, '') === 'Playfair Display' && font.status === 'loaded'))).toBe(false);
     await expectReadableHeading(page);
   });

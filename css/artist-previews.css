@@ -3,6 +3,11 @@
 video.e27-artist-preview { object-fit:var(--artist-preview-fit,contain); object-position:center; }
 [data-preview-fit="cover"] { --artist-preview-fit:cover; }
 .e27-preview-playing .e27-artist-preview { opacity:1; }
+/* Account for each cutout's transparent margins while keeping the bottom edge fixed. */
+.stage-artist-film { background-color:var(--e27-surface-raised); }
+.stage-artist-film img { transform-origin:center bottom; scale:var(--portrait-scale, 1); }
+/* Keep the control below the faces in close-up portraits. */
+.stage-film-play { inset-block: auto clamp(10px, 1.5vw, 16px); }
 .e27-artist-play .e27-stop-icon { display:none; }
 .e27-artist-play[aria-pressed="true"] .e27-play-icon { display:none; }
 .e27-artist-play[aria-pressed="true"] .e27-stop-icon { display:block; }

@@ -642,14 +642,14 @@ def sync_data_inline_page(page, css_files, check):
 INLINE_SUPPLEMENTS = {
     "change-name-ticket.html": ["css/edition-2026-notice.css"],
     "it/change-name-ticket.html": ["css/edition-2026-notice.css"],
-    "artists.html": ["css/artist-title.css", "css/artist-previews.css"],
-    "it/artists.html": ["css/artist-title.css", "css/artist-previews.css"],
+    **{page: ["css/artist-title.css", "css/artist-previews.css"]
+       for page in ("artists.html", "de/artists.html", "es/artists.html", "it/artists.html", "fr/artists.html")},
     **{page: ["css/home-premiere.css", "css/home-nations.css", "css/home-learning.css", "css/home-venue.css"]
        for page in HOMEPAGES.values()},
     **{page: ["css/promoters-application.css"]
        for page in ("promoters.html", "de/botschafter.html", "es/embajadores.html", "it/promoters.html", "fr/ambassadeurs.html")},
-    "news.html": ["css/edition-journal.css"],
-    "it/news.html": ["css/edition-journal.css"],
+    **{page: ["css/edition-journal.css"]
+       for page in ("news.html", "de/news.html", "es/news.html", "it/news.html", "fr/news.html")},
     "news/bachata-workshop-levels-guide-congress.html": ["css/workshop-levels-guide.css"],
     "it/news/livelli-workshop-bachata-congresso.html": ["css/workshop-levels-guide.css"],
     "news/bachata-congress-alone-solo-dancer-guide.html": ["css/solo-congress-guide.css"],

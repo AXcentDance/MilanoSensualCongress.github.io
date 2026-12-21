@@ -6,8 +6,6 @@ Plane dein Kongresswochenende vom 19. bis 21. November 2027 mit den vorläufigen
 
 Canonical: https://milanosensualcongress.com/de/wochenendprogramm
 
-MILANO SENSUAL CONGRESS 2027
-
 ### Vorläufiger *Zeitplan.*
 
 19. November 2027
@@ -47,6 +45,6 @@ MILANO SENSUAL CONGRESS 2027
 - **Social am Nachmittag**
   16:00 – 22:00
 
-**Mittagspausen am Samstag** · 13:00 – 13:50 und 14:00 – 14:50
+**Mittagspause am Samstag** · 13:00 – 15:00
 
 Die Zeiten für Masterclasses, Check-in und Chill-Sessions folgen mit dem endgültigen Programm.

@@ -102,6 +102,33 @@
       "videoPreviews": {
         "artists": []
       }
+    },
+    "mainFlyerPresentation": {
+      "order": [
+        "Agustin y Alba",
+        "David y Ines",
+        "Gero y Migle",
+        "Cristian y Gabriella",
+        "Miguel y Sunsire",
+        "Nacho y Silvia",
+        "Klau y Ros",
+        "Luis y Andrea",
+        "Pablo y Raquel",
+        "Aitor Gomez"
+      ]
+    },
+    "artistsPagePresentation": {
+      "firstRow": [
+        "Gero y Migle",
+        "Klau y Ros",
+        "Pablo y Raquel"
+      ],
+      "nextRowStartsWith": "Cristian y Gabriella",
+      "lineupConfirmation": {
+        "recordedOn": "2026-12-21",
+        "source": "The organizer requested a profile for each of the ten lineup acts, including Luis y Andrea, and the removal of Irene y Tomás from the 2027 gallery.",
+        "scope": "Use the ten acts on the public 2027 flyer (mainFlyerPresentation.order) with the existing Artists page first row. Keep historical articles in the archive."
+      }
     }
   },
   "shuttle": {
@@ -140,8 +167,8 @@
     "status": "provisional-not-confirmed",
     "basis": "Provisional activity windows from the 2027 planning timetable. Friday workshops follow the assigned table rows, as confirmed by the organizer on 10 December 2026.",
     "confirmation": {
-      "recordedOn": "2026-12-10",
-      "source": "Organizer supplied the MSC 2027 timetable and selected the Friday workshop table hours of 18:00–23:50.",
+      "recordedOn": "2026-12-21",
+      "source": "The organizer selected the Friday workshop hours of 18:00–23:50 on 10 December 2026 and clarified that Saturday has one lunch break from 13:00 to 15:00.",
       "scope": "Public activity windows only. The final class timetable and room assignments remain unannounced."
     },
     "days": [
@@ -177,12 +204,7 @@
           {
             "activity": "lunch",
             "start": "13:00",
-            "end": "13:50"
-          },
-          {
-            "activity": "lunch",
-            "start": "14:00",
-            "end": "14:50"
+            "end": "15:00"
           },
           {
             "activity": "afternoon-social",

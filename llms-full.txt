@@ -1,6 +1,6 @@
 # Milano Sensual Congress 2027 - Full Site Documentation
 # Generated from the public website; do not edit directly.
-# Total Pages: 117
+# Total Pages: 138
 
 Confirmed 2027 edition: November 19-21, 2027 at Devero Hotel, Cavenago di Brianza (MB), Italy.
 Confirmed 2027 headliners: Gero y Migle, Nacho y Silvia, David y Ines, Agustin y Alba, Miguel y Sunsire, Cristian y Gabriella, Klau y Ros, Pablo y Raquel, Luis y Andrea, Aitor y Sara. Supporting artists and the complete programme remain unannounced.
@@ -2148,10 +2148,10 @@ Diventa Ambassador
 
 ---
 
-## Page: Artists Lineup | Milano Sensual Congress 2027 Preview (https://milanosensualcongress.com/artists)
-Description: Explore the artists and Bachata demos. Gero y Migle, Klau y Ros and Pablo y Raquel: two workshops and a masterclass each at Milano Sensual Congress 2027.
+## Page: Artists Lineup | Milano Sensual Congress 2027 (https://milanosensualcongress.com/artists)
+Description: Meet the ten acts in the Milano Sensual Congress 2027 lineup. Watch their Bachata demos and read each artist profile before you plan your weekend.
 
-Artists Lineup | Milano Sensual Congress 2027 Preview
+Artists Lineup | Milano Sensual Congress 2027
 
 Skip to content
 
@@ -2170,46 +2170,212 @@ Artist profile ↗
 Pablo y Raquel
 03
 2 Workshops + Masterclass
-Masterclass details ↗
+Artist profile ↗
 
 Cristian y Gabriella
 04
-Spain · 3 workshops in 2026
 Artist profile ↗
 
 Agustín y Alba
 05
-Spain · 2 workshops in 2026
 Artist profile ↗
 
 David y Ines
 06
-Spain · 2 workshops in 2026
 Artist profile ↗
 
 Nacho y Silvia
 07
-Spain · 2 workshops in 2026
+Artist profile ↗
+
+Luis y Andrea
+08
+Artist profile ↗
+
+Miguel y Sunsire
+09
 Artist profile ↗
 
 Aitor Gomez
-08
-Spain · 2 workshops in 2026
-Artist profile ↗
-
-Irene y Tomas
-09
-Spain · 2 workshops in 2026
+10
 Artist profile ↗
 
 Ⅱ Motion
 
 ---
 
-## Page: Lineup Artisti | Anteprima Milano Sensual Congress 2027 (https://milanosensualcongress.com/it/artists)
-Description: Scopri gli artisti e le demo di Bachata. Gero y Migle, Klau y Ros e Pablo y Raquel: 2 workshop e una masterclass per coppia a Milano Sensual Congress 2027.
+## Page: Künstler-Line-up | Milano Sensual Congress 2027 (https://milanosensualcongress.com/de/artists)
+Description: Entdecke alle zehn Acts des Milano Sensual Congress 2027. Sieh dir die Bachata-Demos an und lies die Künstlerprofile für dein Wochenende in Mailand.
 
-Lineup Artisti | Anteprima Milano Sensual Congress 2027
+Künstler-Line-up | Milano Sensual Congress 2027
+
+Zum Inhalt springen
+
+Künstler-Line-up
+
+Gero y Migle
+01
+2 Workshops + Masterclass
+Künstlerprofil ↗
+
+Klau y Ros
+02
+2 Workshops + Masterclass
+Künstlerprofil ↗
+
+Pablo y Raquel
+03
+2 Workshops + Masterclass
+Künstlerprofil ↗
+
+Cristian y Gabriella
+04
+Künstlerprofil ↗
+
+Agustín y Alba
+05
+Künstlerprofil ↗
+
+David y Ines
+06
+Künstlerprofil ↗
+
+Nacho y Silvia
+07
+Künstlerprofil ↗
+
+Luis y Andrea
+08
+Künstlerprofil ↗
+
+Miguel y Sunsire
+09
+Künstlerprofil ↗
+
+Aitor Gomez
+10
+Künstlerprofil ↗
+
+Ⅱ Animationen
+
+---
+
+## Page: Artistas | Milano Sensual Congress 2027 (https://milanosensualcongress.com/es/artists)
+Description: Conoce a los diez artistas y parejas del Milano Sensual Congress 2027. Mira sus demos de bachata y consulta sus perfiles para organizar tu fin de semana.
+
+Artistas | Milano Sensual Congress 2027
+
+Saltar al contenido
+
+Artistas
+
+Gero y Migle
+01
+2 talleres + masterclass
+Perfil artístico ↗
+
+Klau y Ros
+02
+2 talleres + masterclass
+Perfil artístico ↗
+
+Pablo y Raquel
+03
+2 talleres + masterclass
+Perfil artístico ↗
+
+Cristian y Gabriella
+04
+Perfil artístico ↗
+
+Agustín y Alba
+05
+Perfil artístico ↗
+
+David y Ines
+06
+Perfil artístico ↗
+
+Nacho y Silvia
+07
+Perfil artístico ↗
+
+Luis y Andrea
+08
+Perfil artístico ↗
+
+Miguel y Sunsire
+09
+Perfil artístico ↗
+
+Aitor Gomez
+10
+Perfil artístico ↗
+
+Ⅱ Animaciones
+
+---
+
+## Page: Artistes | Milano Sensual Congress 2027 (https://milanosensualcongress.com/fr/artists)
+Description: Découvrez les dix duos et artistes du Milano Sensual Congress 2027. Regardez leurs démos de bachata et lisez leurs portraits pour préparer votre week-end.
+
+Artistes | Milano Sensual Congress 2027
+
+Aller au contenu
+
+Artistes
+
+Gero y Migle
+01
+2 ateliers + masterclass
+Profil artistique ↗
+
+Klau y Ros
+02
+2 ateliers + masterclass
+Profil artistique ↗
+
+Pablo y Raquel
+03
+2 ateliers + masterclass
+Profil artistique ↗
+
+Cristian y Gabriella
+04
+Profil artistique ↗
+
+Agustín y Alba
+05
+Profil artistique ↗
+
+David y Ines
+06
+Profil artistique ↗
+
+Nacho y Silvia
+07
+Profil artistique ↗
+
+Luis y Andrea
+08
+Profil artistique ↗
+
+Miguel y Sunsire
+09
+Profil artistique ↗
+
+Aitor Gomez
+10
+Profil artistique ↗
+
+Ⅱ Animations
+
+---
+
+## Page: Lineup Artisti | Milano Sensual Congress 2027 (https://milanosensualcongress.com/it/artists)
+Description: Scopri i dieci nomi della lineup del Milano Sensual Congress 2027. Guarda le demo di bachata e leggi i profili degli artisti per organizzare il tuo weekend.
+
+Lineup Artisti | Milano Sensual Congress 2027
 
 Vai al contenuto
 
@@ -2217,48 +2383,46 @@ Lineup Artisti
 
 Gero y Migle
 01
-2 Workshop + Masterclass
-Profilo artista ↗
+2 workshop + masterclass
+Profilo artisti ↗
 
 Klau y Ros
 02
-2 Workshop + Masterclass
-Profilo artista ↗
+2 workshop + masterclass
+Profilo artisti ↗
 
 Pablo y Raquel
 03
-2 Workshop + Masterclass
-La masterclass ↗
+2 workshop + masterclass
+Profilo artisti ↗
 
 Cristian y Gabriella
 04
-Spagna · 3 workshop nel 2026
-Profilo artista ↗
+Profilo artisti ↗
 
 Agustín y Alba
 05
-Spagna · 2 workshop nel 2026
-Profilo artista ↗
+Profilo artisti ↗
 
 David y Ines
 06
-Spagna · 2 workshop nel 2026
-Profilo artista ↗
+Profilo artisti ↗
 
 Nacho y Silvia
 07
-Spagna · 2 workshop nel 2026
-Profilo artista ↗
+Profilo artisti ↗
+
+Luis y Andrea
+08
+Profilo artisti ↗
+
+Miguel y Sunsire
+09
+Profilo artisti ↗
 
 Aitor Gomez
-08
-Spagna · 2 workshop nel 2026
-Profilo artista ↗
-
-Irene y Tomas
-09
-Spagna · 2 workshop nel 2026
-Profilo artista ↗
+10
+Profilo artisti ↗
 
 Ⅱ Animazioni
 
@@ -4149,14 +4313,296 @@ Ja. Für jede Option brauchst du einen Full Pass und ein separates Ticket. Bei L
 
 ---
 
+## Page: Bachata-Festivals in Europa und Neuigkeiten | Milano Sensual Congress (https://milanosensualcongress.com/de/news)
+Description: Vergleiche Bachata-Festivals in Europa, finde dein Workshopniveau und plane deine Reise zum Milano Sensual Congress mit Künstlerporträts und Tipps für Alleinreisende.
+
+Bachata-Festivals in Europa und Neuigkeiten | Milano Sensual Congress
+
+Zum Inhalt springen
+
+✳
+Milano Sensual Congress
+24 Beiträge · 2026 und 2027
+JOURNAL
+.
+Bachata.
+Abseits der Tanzfläche.
+
+01
+Wo tanzt du als Nächstes?
+
+BACHATA
+ÜBERALL
+Fünf europäische Kongresse im Vergleich.
+NÄCHSTER HALT
+BACHATA.
+Finde dein Festival
+↗
+
+2026/27
+02
+Dein Tanzkalender 2026–2027.
+↗
+
+03
+Bachata in und um Mailand.
+↗
+
+MILANO
+04
+Italien. Mailand. Bachata.
+↗
+
+02
+Gut vorbereitet.
+
+DEBÜT
+05
+Dein erster Kongress.
+↗
+
+NIVEAU
+06
+Finde dein Niveau.
+↗
+
+SOLO
+07
+Allein unterwegs?
+↗
+
+RESPEKT
+08
+Gute Stimmung. Guter Umgang.
+↗
+
+03
+Lerne die Künstler kennen.
+
+LERNEN
+09
+Kursratgeber
+Wöchentliche Kurse oder Kongress?
+↗
+
+10
+Gero y Migle
+↗
+
+11
+Klau y Ros
+↗
+
+12
+Cristian y Gabriella
+↗
+
+13
+David y Inés
+↗
+
+14
+Agustín y Alba
+↗
+
+15
+Irene y Tomás
+↗
+
+16
+Aitor Gomez
+↗
+
+17
+Nacho y Silvia
+↗
+
+18
+Pablo y Raquel
+↗
+
+19
+Luis y Andrea
+↗
+
+20
+Miguel y Sunsire
+↗
+
+04
+Plane die Reise.
+
+21
+So kommst du nach Mailand.
+↗
+
+22
+2026 war das Devero ausgebucht. AS Hotel Cambiago.
+↗
+
+23
+Tanzen auf den Socials.
+↗
+
+05
+Aus dem Archiv.
+
+2026
+24
+Ankündigung 2026
+Preisinformation zum Full Pass 2026.
+↗
+
+Termine, Preise und Verfügbarkeiten im Archiv 2026 gelten nur für diese Ausgabe.
+
+Ⅱ Animationen
+
+---
+
+## Page: Luis y Andrea | Bachata Sensual in Mailand | Milano Sensual Congress 2027 (https://milanosensualcongress.com/de/news/luis-y-andrea-bachata-sensual)
+Description: Lerne Luis García und Andrea Cobos kennen. Entdecke, wie Luis y Andrea Bachata Sensual unterrichten, und sieh dir ihre Demo zum Milano Sensual Congress 2027 an.
+
+Luis y Andrea | Bachata Sensual in Mailand | Milano Sensual Congress 2027
+
+Zum Inhalt springen
+
+Milano Sensual Congress
+/
+ Künstler
+
+Luis y Andrea
+Bachata Sensual
+
+Eine Drehung, ein gemeinsamer Schritt und eine Pause. Luis y Andrea zeigen in wenigen Sekunden, wie viel sich verändern kann, während beide im Takt bleiben.
+
+Weitere Künstlerprofile
+↗
+
+Luis García und Andrea Cobos tanzen seit 2015 zusammen. Beide hatten bereits Bühnenerfahrung. Neben Bachata gehörten unter anderem Salsa, Cha-Cha-Cha, Flamenco und Gymnastik zu ihrer Ausbildung.
+
+Als Paar lernen
+
+2017 begannen
+Luis y Andrea
+, online zu unterrichten. In ihren
+Kursen bei DanceSurfing
+ kannst du Styling allein oder Figuren zu zweit üben. Probiere eine Drehung erst allein und dann mit einem Partner aus. Wann ändert sich dein Timing?
+
+Nach der Drehung
+
+Achte in
+der Demo
+ darauf, wie Andrea ihre Drehung neben Luis beendet. Sie gehen ein paar Schritte in dieselbe Richtung und neigen sich dann einander zu. Schau beim zweiten Mal auf Luis. Wie viel Platz lässt er Andrea bei der Drehung? Wann kommt er ihr wieder näher?
+
+In Mailand
+
+Luis y Andrea sind vom 19. bis 21. November 2027 beim Milano Sensual Congress im Devero Hotel dabei. Im
+Wochenendprogramm
+ findest du die vorläufigen Workshopzeiten der einzelnen Tage. Die genauen Kurszeiten folgen.
+
+Zum gesamten Line-up
+
+Ⅱ Animationen
+
+---
+
+## Page: Miguel y Sunsire | Bachata und Zouk | Milano Sensual Congress 2027 (https://milanosensualcongress.com/de/news/miguel-y-sunsire-bachazouk)
+Description: Lerne Miguel y Sunsire aus Madrid kennen. Entdecke den Einfluss von Zouk auf ihre Bachata und sieh dir ihre Demo zum Milano Sensual Congress 2027 an.
+
+Miguel y Sunsire | Bachata und Zouk | Milano Sensual Congress 2027
+
+Zum Inhalt springen
+
+Milano Sensual Congress
+/
+ Künstler
+
+Miguel y Sunsire
+Bachata und Zouk
+
+In wenigen Schritten wechseln Miguel y Sunsire aus einer engen Umarmung in eine offene Drehung. Achte darauf, wie sie den Raum zwischen sich nutzen.
+
+Weitere Künstlerprofile
+↗
+
+Miguel Casas und Sunsire Nieto
+ sind Bachata-Tänzer und unterrichten in Madrid. Sie haben bei Esencia Studios unterrichtet. In ihre Arbeit als Paar fließen Erfahrungen aus Bachata und brasilianischem Zouk ein.
+
+Was ist Bachazouk?
+
+Bachazouk verbindet Bewegungen aus dem brasilianischen Zouk mit Bachata. Miguel y Sunsire gehören zu den Lehrkräften des
+LA Bachazouk Festival
+. Folge dem Rhythmus ihrer Schritte und achte auf die weiten Bögen, die sie mit dem Oberkörper zeichnen. So erkennst du, wie beide Tänze zusammenpassen.
+
+Von der engen in die offene Haltung
+
+Zu Beginn
+der Demo
+ stehen Miguel und Sunsire dicht beieinander. Sie tauschen die Plätze und entfernen sich fast eine Armlänge voneinander. Achte auf Sunsires freien Arm, wenn sie sich wieder näherkommen. Was endet zuerst, die Drehung oder der Armschwung?
+
+In Mailand
+
+Miguel y Sunsire sind vom 19. bis 21. November 2027 beim Milano Sensual Congress im Devero Hotel dabei. Die vorläufigen Workshopzeiten stehen im
+Wochenendprogramm
+. Die einzelnen Kurse findest du später im endgültigen Stundenplan.
+
+Zum gesamten Line-up
+
+Ⅱ Animationen
+
+---
+
+## Page: Pablo y Raquel | Smooth Bachata in Mailand | Milano Sensual Congress 2027 (https://milanosensualcongress.com/de/news/pablo-y-raquel-bachata-improvisation)
+Description: Lerne Pablo y Raquel kennen, die Smooth Bachata entwickelt haben. Erfahre mehr über ihre Improvisation und ihre Partnerwork-Masterclass beim Milano Sensual Congress 2027.
+
+Pablo y Raquel | Smooth Bachata in Mailand | Milano Sensual Congress 2027
+
+Zum Inhalt springen
+
+Milano Sensual Congress
+/
+ Künstler
+
+Pablo y Raquel
+Smooth Bachata
+
+Wie wechseln zwei Tänzer gemeinsam die Richtung, wenn keiner den nächsten Schritt kennt? Pablo y Raquel beschäftigen sich seit Jahren mit dieser Frage.
+
+Weitere Künstlerprofile
+↗
+
+Die beiden tanzen seit 2014 zusammen. Zwei Jahre später gewannen sie bei BachataStars den spanischen und den internationalen Titel in der Improvisation. In dieser Disziplin treffen die Partner ihre Entscheidungen gemeinsam im Verlauf des Liedes.
+
+Smooth Bachata
+
+Pablo y Raquel nennen ihren Stil
+Smooth Bachata
+. Er verbindet dominikanische Bachata und Bachata Sensual. Im Unterricht zeigen sie für jeden Teil einer Bewegung, wer ihn steuert. Schon eine kleine Gewichtsverlagerung kann dem Gegenüber die Richtung einer Drehung zeigen.
+
+Ein Richtungswechsel
+
+Achte auf die erste Drehung in
+ihrer Demo
+. Raquel hebt den Arm, während Pablo um sie herumgeht. Kurz darauf bewegen sich beide Seite an Seite. Spiel den Übergang noch einmal ab und achte auf ihre Füße. Wann erkennst du, dass beide in dieselbe Richtung gehen werden?
+
+In Mailand
+
+Pablo y Raquel geben vom 19. bis 21. November 2027 beim Milano Sensual Congress zwei Workshops und eine Masterclass. Ihre Stunde ist eine der
+drei Partnerwork-Masterclasses für Fortgeschrittene
+. Die anderen beiden leiten Gero y Migle und Klau y Ros.
+
+Zum gesamten Line-up
+
+Ⅱ Animationen
+
+---
+
 ## Page: Wochenendprogramm | Milano Sensual Congress 2027 (https://milanosensualcongress.com/de/wochenendprogramm)
 Description: Plane dein Kongresswochenende vom 19. bis 21. November 2027 mit den vorläufigen Zeiten für Workshops, Mittagspausen, Jack & Jill, Shows und Tanzpartys.
 
 Wochenendprogramm | Milano Sensual Congress 2027
 
 Zum Inhalt springen
-
-MILANO SENSUAL CONGRESS 2027
 
 Das
 Wochenendprogramm.
@@ -4228,15 +4674,11 @@ Social am Nachmittag
  –
 22:00
 
-Mittagspausen am Samstag
+Mittagspause am Samstag
  ·
 13:00
  –
-13:50
- und
-14:00
- –
-14:50
+15:00
 
 Die Zeiten für Masterclasses, Check-in und Chill-Sessions folgen mit dem endgültigen Programm.
 
@@ -4753,14 +5195,296 @@ Todas las masterclasses
 
 ---
 
+## Page: Guías y noticias de festivales de bachata en Europa | Milano Sensual Congress (https://milanosensualcongress.com/es/news)
+Description: Compara festivales de bachata en Europa, descubre los niveles de los talleres y consulta perfiles y consejos para viajar a solas al Milano Sensual Congress.
+
+Guías y noticias de festivales de bachata en Europa | Milano Sensual Congress
+
+Saltar al contenido
+
+✳
+Milano Sensual Congress
+24 artículos · 2026 y 2027
+REVISTA
+.
+Bachata.
+Más allá de la pista.
+
+01
+¿Dónde vas a bailar?
+
+BACHATA
+EN EUROPA
+Comparamos cinco congresos europeos.
+PRÓXIMA PARADA
+BACHATA.
+Encuentra tu festival
+↗
+
+2026/27
+02
+Tu calendario de baile 2026–2027.
+↗
+
+03
+Bachata en Milán y alrededores.
+↗
+
+MILANO
+04
+Italia. Milán. Bachata.
+↗
+
+02
+Prepárate.
+
+INICIO
+05
+Tu primer congreso.
+↗
+
+NIVEL
+06
+Encuentra tu nivel.
+↗
+
+VIAJE
+07
+¿Viajas sin compañía?
+↗
+
+RESPETO
+08
+Buen ambiente y buenos modales.
+↗
+
+03
+Conoce a los artistas.
+
+APRENDE
+09
+Guía de formación
+¿Clases semanales o un congreso?
+↗
+
+10
+Gero y Migle
+↗
+
+11
+Klau y Ros
+↗
+
+12
+Cristian y Gabriella
+↗
+
+13
+David y Inés
+↗
+
+14
+Agustín y Alba
+↗
+
+15
+Irene y Tomás
+↗
+
+16
+Aitor Gomez
+↗
+
+17
+Nacho y Silvia
+↗
+
+18
+Pablo y Raquel
+↗
+
+19
+Luis y Andrea
+↗
+
+20
+Miguel y Sunsire
+↗
+
+04
+Planea el viaje.
+
+21
+Cómo llegar a Milán.
+↗
+
+22
+En 2026 se llenó el Devero. AS Hotel Cambiago.
+↗
+
+23
+El baile social.
+↗
+
+05
+Del archivo.
+
+2026
+24
+Anuncio de 2026
+Anuncio del precio del Full Pass 2026.
+↗
+
+Las fechas, los precios y la disponibilidad del archivo de 2026 solo corresponden a esa edición.
+
+Ⅱ Animaciones
+
+---
+
+## Page: Luis y Andrea | Bachata Sensual en Milán | Milano Sensual Congress 2027 (https://milanosensualcongress.com/es/news/luis-y-andrea-bachata-sensual)
+Description: Conoce a Luis García y Andrea Cobos. Descubre cómo enseñan bachata sensual y mira la demo de Luis y Andrea para el Milano Sensual Congress 2027.
+
+Luis y Andrea | Bachata Sensual en Milán | Milano Sensual Congress 2027
+
+Saltar al contenido
+
+Milano Sensual Congress
+/
+ Artistas
+
+Luis y Andrea
+Bachata Sensual
+
+Un giro, un paso compartido y una pausa. En unos segundos, Luis y Andrea muestran cuánto puede cambiar el baile sin que ninguno de los dos pierda el compás.
+
+Más perfiles de artistas
+↗
+
+Luis García y Andrea Cobos empezaron a bailar juntos en 2015. Ambos tenían experiencia en los escenarios. Entre los dos sumaban formación en salsa, chachachá, flamenco y gimnasia, además de bachata.
+
+Aprender en pareja
+
+En 2017,
+Luis y Andrea
+ empezaron a dar clases por internet. En sus
+clases de DanceSurfing
+ puedes elegir entre estilo individual y trabajo en pareja. Prueba a hacer un giro a solas y después con otra persona. Fíjate en qué momento cambia tu ritmo.
+
+Después del giro
+
+En
+la demo
+, fíjate en cómo Andrea termina el giro al lado de Luis. Dan unos pasos en la misma dirección y luego se inclinan el uno hacia el otro. Al repetir el vídeo, observa cuánto espacio le deja Luis durante el giro y cuándo vuelve a acercarse.
+
+En Milán
+
+Luis y Andrea forman parte del cartel del Milano Sensual Congress, del 19 al 21 de noviembre de 2027 en el Devero Hotel. El
+programa del fin de semana
+ recoge las franjas provisionales de talleres de cada día. Los horarios de cada clase se anunciarán más adelante.
+
+Ver el cartel completo
+
+Ⅱ Animaciones
+
+---
+
+## Page: Miguel y Sunsire | Bachata y zouk | Milano Sensual Congress 2027 (https://milanosensualcongress.com/es/news/miguel-y-sunsire-bachazouk)
+Description: Conoce a Miguel y Sunsire, de Madrid, descubre cómo influye el zouk en su bachata en pareja y mira su demo para el Milano Sensual Congress 2027.
+
+Miguel y Sunsire | Bachata y zouk | Milano Sensual Congress 2027
+
+Saltar al contenido
+
+Milano Sensual Congress
+/
+ Artistas
+
+Miguel y Sunsire
+Bachata y zouk
+
+En pocos pasos, Miguel y Sunsire pasan de un abrazo cerrado a un giro en posición abierta. Observa cómo usan el espacio que hay entre ambos.
+
+Más perfiles de artistas
+↗
+
+Miguel Casas y Sunsire Nieto
+ son bailarines y profesores de bachata afincados en Madrid. Han dado clases en Esencia Studios y combinan en su baile en pareja su experiencia en bachata y en zouk brasileño.
+
+¿Qué es el bachazouk?
+
+El bachazouk incorpora movimientos del zouk brasileño a la bachata. Miguel y Sunsire forman parte del profesorado del
+LA Bachazouk Festival
+. Para ver cómo encajan los dos bailes, sigue el ritmo de sus pasos mientras observas las curvas amplias que trazan con el torso.
+
+De posición cerrada a abierta
+
+Al inicio de
+la demo
+, Miguel y Sunsire están muy cerca. Intercambian posiciones y se separan hasta quedar casi a un brazo de distancia. Fíjate en el brazo libre de Sunsire cuando vuelven a acercarse. ¿Qué termina antes, el giro o el recorrido del brazo?
+
+En Milán
+
+Miguel y Sunsire estarán en el Devero Hotel del 19 al 21 de noviembre de 2027 para el Milano Sensual Congress. Consulta las franjas provisionales de talleres en el
+programa del fin de semana
+. El horario definitivo detallará cada clase.
+
+Ver el cartel completo
+
+Ⅱ Animaciones
+
+---
+
+## Page: Pablo y Raquel | Smooth Bachata en Milán | Milano Sensual Congress 2027 (https://milanosensualcongress.com/es/news/pablo-y-raquel-bachata-improvisation)
+Description: Conoce a Pablo y Raquel, creadores de Smooth Bachata. Descubre cómo improvisan y qué enseñan en su masterclass de pareja en el Milano Sensual Congress 2027.
+
+Pablo y Raquel | Smooth Bachata en Milán | Milano Sensual Congress 2027
+
+Saltar al contenido
+
+Milano Sensual Congress
+/
+ Artistas
+
+Pablo y Raquel
+Smooth Bachata
+
+¿Cómo cambian dos personas de dirección a la vez si ninguna sabe cuál será el siguiente paso? Pablo y Raquel llevan años explorando esta pregunta.
+
+Más perfiles de artistas
+↗
+
+Empezaron a bailar juntos en 2014. Dos años después ganaron los títulos nacional de España e internacional de improvisación de BachataStars. En esta modalidad, la pareja toma decisiones sobre la marcha a medida que avanza la canción.
+
+Smooth Bachata
+
+Pablo y Raquel llaman
+Smooth Bachata
+ a su estilo. Se inspiran en la bachata dominicana y en la bachata sensual. En clase desglosan cada movimiento para explicar qué controla cada persona. Un pequeño cambio de peso puede indicar a la pareja hacia dónde irá el giro.
+
+Un cambio de dirección
+
+Observa el primer giro de
+su demo
+. Raquel levanta el brazo mientras Pablo camina a su alrededor. Unos segundos después avanzan uno al lado del otro. Vuelve a ver la transición mirando sus pies. ¿En qué momento sabes que van a avanzar en la misma dirección?
+
+En Milán
+
+Pablo y Raquel impartirán dos talleres y una masterclass en el Milano Sensual Congress, del 19 al 21 de noviembre de 2027. Su clase es una de las
+tres masterclasses de pareja de nivel avanzado
+. Las otras dos las imparten Gero y Migle y Klau y Ros.
+
+Ver el cartel completo
+
+Ⅱ Animaciones
+
+---
+
 ## Page: Programa del fin de semana | Milano Sensual Congress 2027 (https://milanosensualcongress.com/es/programa)
 Description: Planifica tu fin de semana del 19 al 21 de noviembre de 2027 con los horarios provisionales de talleres, comidas, Jack & Jill, espectáculos y bailes sociales.
 
 Programa del fin de semana | Milano Sensual Congress 2027
 
 Saltar al contenido
-
-MILANO SENSUAL CONGRESS 2027
 
 Programa del
 fin de semana.
@@ -4832,15 +5556,11 @@ Social de tarde
  –
 22:00
 
-Pausas para comer el sábado
+Pausa para comer el sábado
  ·
 13:00
  –
-13:50
- y
-14:00
- –
-14:50
+15:00
 
 Los horarios de las masterclasses, la acreditación y las sesiones de relax se anunciarán con el programa definitivo.
 
@@ -5299,14 +6019,296 @@ Toutes les masterclasses
 
 ---
 
+## Page: Guides et actualités des festivals de bachata en Europe | Milano Sensual Congress (https://milanosensualcongress.com/fr/news)
+Description: Comparez les festivals de bachata en Europe, découvrez les niveaux des ateliers, les portraits des artistes et les conseils pour venir seul au Milano Sensual Congress.
+
+Guides et actualités des festivals de bachata en Europe | Milano Sensual Congress
+
+Aller au contenu
+
+✳
+Milano Sensual Congress
+24 articles · 2026 et 2027
+JOURNAL
+.
+Bachata.
+Au-delà de la piste.
+
+01
+Où danserez-vous ?
+
+BACHATA
+PARTOUT
+Cinq congrès européens en un comparatif.
+PROCHAIN ARRÊT
+BACHATA.
+Trouvez votre festival
+↗
+
+2026/27
+02
+Votre calendrier de danse 2026–2027.
+↗
+
+03
+La bachata à Milan et alentour.
+↗
+
+MILANO
+04
+Italie. Milan. Bachata.
+↗
+
+02
+Préparez votre venue.
+
+DÉBUT
+05
+Votre premier congrès.
+↗
+
+NIVEAU
+06
+Trouvez votre niveau.
+↗
+
+SOLO
+07
+Vous venez en solo ?
+↗
+
+RESPECT
+08
+Bonne ambiance et savoir-vivre.
+↗
+
+03
+Découvrez les artistes.
+
+COURS
+09
+Guide de formation
+Cours hebdomadaires ou congrès ?
+↗
+
+10
+Gero y Migle
+↗
+
+11
+Klau y Ros
+↗
+
+12
+Cristian y Gabriella
+↗
+
+13
+David y Inés
+↗
+
+14
+Agustín y Alba
+↗
+
+15
+Irene y Tomás
+↗
+
+16
+Aitor Gomez
+↗
+
+17
+Nacho y Silvia
+↗
+
+18
+Pablo y Raquel
+↗
+
+19
+Luis y Andrea
+↗
+
+20
+Miguel y Sunsire
+↗
+
+04
+Organisez votre voyage.
+
+21
+Comment venir à Milan.
+↗
+
+22
+En 2026, le Devero était complet. AS Hotel Cambiago.
+↗
+
+23
+Le plaisir de la danse sociale.
+↗
+
+05
+Dans les archives.
+
+2026
+24
+Annonce de 2026
+Annonce du prix du Full Pass 2026.
+↗
+
+Les dates, tarifs et disponibilités des archives de 2026 concernent uniquement cette édition.
+
+Ⅱ Animations
+
+---
+
+## Page: Luis y Andrea | Bachata Sensual à Milan | Milano Sensual Congress 2027 (https://milanosensualcongress.com/fr/news/luis-y-andrea-bachata-sensual)
+Description: Découvrez Luis García et Andrea Cobos, le duo de bachata sensuelle Luis y Andrea. Retrouvez leur approche pédagogique et leur démo pour le Milano Sensual Congress 2027.
+
+Luis y Andrea | Bachata Sensual à Milan | Milano Sensual Congress 2027
+
+Aller au contenu
+
+Milano Sensual Congress
+/
+ Artistes
+
+Luis y Andrea
+Bachata Sensual
+
+Un tour, un pas ensemble et une pause. En quelques secondes, Luis y Andrea montrent à quel point la danse peut changer quand les deux partenaires restent en rythme.
+
+Autres portraits
+↗
+
+Luis García et Andrea Cobos dansent ensemble depuis 2015. Tous deux avaient déjà une expérience de la scène. Leurs parcours respectifs englobent la salsa, le cha-cha-cha, le flamenco et la gymnastique, en plus de la bachata.
+
+Apprendre à deux
+
+En 2017,
+Luis y Andrea
+ ont commencé à enseigner en ligne. Leurs
+cours sur DanceSurfing
+ permettent de travailler son style en solo ou de danser en couple. Essayez un tour en solo puis à deux. À quel moment votre timing change-t-il ?
+
+Après le tour
+
+Dans
+la démo
+, observez comment Andrea termine son tour à côté de Luis. Ils font quelques pas dans la même direction, puis se penchent l’un vers l’autre. Au deuxième visionnage, regardez Luis. Quel espace laisse-t-il à Andrea pendant son tour ? Quand se rapproche-t-il ?
+
+À Milan
+
+Luis y Andrea participeront au Milano Sensual Congress du 19 au 21 novembre 2027 au Devero Hotel. Le
+programme du week-end
+ indique les horaires provisoires des ateliers de chaque jour. Les horaires de chaque cours seront précisés ultérieurement.
+
+Voir tous les artistes
+
+Ⅱ Animations
+
+---
+
+## Page: Miguel y Sunsire | Bachata et zouk | Milano Sensual Congress 2027 (https://milanosensualcongress.com/fr/news/miguel-y-sunsire-bachazouk)
+Description: Découvrez Miguel y Sunsire, le duo madrilène, et l’influence du zouk sur leur bachata en couple. Regardez leur démo pour le Milano Sensual Congress 2027.
+
+Miguel y Sunsire | Bachata et zouk | Milano Sensual Congress 2027
+
+Aller au contenu
+
+Milano Sensual Congress
+/
+ Artistes
+
+Miguel y Sunsire
+Bachata et zouk
+
+En quelques pas, Miguel y Sunsire passent d’une étreinte à un tour en position ouverte. Observez comment ils utilisent l’espace qui les sépare.
+
+Autres portraits
+↗
+
+Miguel Casas et Sunsire Nieto
+ dansent et enseignent la bachata à Madrid. Ils ont enseigné aux Esencia Studios et puisent dans leur expérience de la bachata et du zouk brésilien pour leur travail en couple.
+
+Qu’est-ce que le bachazouk ?
+
+Le bachazouk intègre des mouvements du zouk brésilien à la bachata. Miguel y Sunsire figurent parmi les professeurs du
+LA Bachazouk Festival
+. Pour voir comment ces deux danses se marient, suivez le rythme de leurs pas en observant les grandes courbes que dessine leur buste.
+
+De la position fermée à la position ouverte
+
+Au début de
+la démo
+, Miguel et Sunsire sont tout proches. Ils échangent leurs places et s’écartent presque d’une longueur de bras. Regardez le bras libre de Sunsire quand ils se rapprochent. Quel mouvement se termine en premier, le tour ou le geste du bras ?
+
+À Milan
+
+Miguel y Sunsire seront au Devero Hotel pour le Milano Sensual Congress du 19 au 21 novembre 2027. Le
+programme du week-end
+ indique les horaires provisoires des ateliers. Le planning définitif détaillera chaque cours.
+
+Voir tous les artistes
+
+Ⅱ Animations
+
+---
+
+## Page: Pablo y Raquel | Smooth Bachata à Milan | Milano Sensual Congress 2027 (https://milanosensualcongress.com/fr/news/pablo-y-raquel-bachata-improvisation)
+Description: Découvrez Pablo y Raquel, les créateurs de Smooth Bachata, leur approche de l’improvisation et leur masterclass en couple au Milano Sensual Congress 2027.
+
+Pablo y Raquel | Smooth Bachata à Milan | Milano Sensual Congress 2027
+
+Aller au contenu
+
+Milano Sensual Congress
+/
+ Artistes
+
+Pablo y Raquel
+Smooth Bachata
+
+Comment deux personnes peuvent-elles changer de direction ensemble si aucune ne connaît le pas suivant ? Pablo y Raquel explorent cette question depuis des années.
+
+Autres portraits
+↗
+
+Ils ont commencé à danser ensemble en 2014. Deux ans plus tard, ils ont remporté les titres espagnol et international d’improvisation à BachataStars. Dans cette discipline, les partenaires prennent leurs décisions ensemble au fil du morceau.
+
+Smooth Bachata
+
+Pablo y Raquel appellent leur style
+Smooth Bachata
+. Ils s’inspirent de la bachata dominicaine et de la bachata sensuelle. En cours, ils décomposent chaque mouvement pour montrer quelle partie chacun contrôle. Un léger transfert de poids peut indiquer à l’autre le sens d’un tour.
+
+Un changement de direction
+
+Observez le premier tour de
+leur démo
+. Raquel lève le bras tandis que Pablo fait le tour de sa partenaire. Quelques secondes plus tard, ils avancent côte à côte. Repassez la transition en regardant leurs pieds. À quel moment comprenez-vous qu’ils vont partir dans la même direction ?
+
+À Milan
+
+Pablo y Raquel donneront deux ateliers et une masterclass au Milano Sensual Congress du 19 au 21 novembre 2027. Leur cours fait partie des
+trois masterclasses de danse en couple de niveau avancé
+. Gero y Migle et Klau y Ros animeront les deux autres.
+
+Voir tous les artistes
+
+Ⅱ Animations
+
+---
+
 ## Page: Programme du week-end | Milano Sensual Congress 2027 (https://milanosensualcongress.com/fr/programme)
 Description: Préparez votre week-end du 19 au 21 novembre 2027 avec les horaires provisoires des ateliers, déjeuners, Jack & Jill, spectacles et soirées dansantes.
 
 Programme du week-end | Milano Sensual Congress 2027
 
 Aller au contenu
-
-MILANO SENSUAL CONGRESS 2027
 
 Programme du
 week-end.
@@ -5378,15 +6380,11 @@ Social de l’après-midi
  –
 22:00
 
-Pauses déjeuner du samedi
+Pause déjeuner du samedi
  ·
 13:00
  –
-13:50
- et
-14:00
- –
-14:50
+15:00
 
 Les horaires des masterclass, de l’accueil et des sessions de détente seront annoncés avec le programme définitif.
 
@@ -5583,7 +6581,7 @@ Skip to content
 
 ✳
 Milano Sensual Congress
-21 stories · 2026 archive
+24 stories · 2026 and 2027
 JOURNAL
 .
 Bachata.
@@ -5678,18 +6676,30 @@ Aitor Gomez
 Nacho y Silvia
 ↗
 
-04
-Make the trip.
-
 18
-Milan. Getting there.
+Pablo y Raquel
 ↗
 
 19
-2026: Devero sold out. AS Hotel Cambiago.
+Luis y Andrea
 ↗
 
 20
+Miguel y Sunsire
+↗
+
+04
+Make the trip.
+
+21
+Milan. Getting there.
+↗
+
+22
+2026: Devero sold out. AS Hotel Cambiago.
+↗
+
+23
 Live for the social.
 ↗
 
@@ -5697,12 +6707,12 @@ Live for the social.
 From the archive.
 
 2026
-21
+24
 2026 announcement
 2026 Full Pass price announcement.
 ↗
 
-2026 archive. Dates, prices and availability in these stories belong to that edition.
+Dates, prices and availability in the 2026 archive apply only to that edition.
 
 Ⅱ Motion
 
@@ -7433,6 +8443,99 @@ Get Your Full Pass
 
 ---
 
+## Page: Luis y Andrea | Bachata Sensual | Milano Sensual Congress 2027 (https://milanosensualcongress.com/news/luis-y-andrea-bachata-sensual)
+Description: Meet Luis García and Andrea Cobos, the Bachata Sensual duo known as Luis y Andrea. Explore their teaching and watch their demo for Milano Sensual Congress 2027.
+
+Luis y Andrea | Bachata Sensual | Milano Sensual Congress 2027
+
+Skip to content
+
+Milano Sensual Congress
+/
+ Artists
+
+Luis y Andrea
+Bachata Sensual
+
+A turn, a shared step and a pause. In just a few seconds, Luis y Andrea show how much can change while two dancers stay in time.
+
+More artist profiles
+↗
+
+Luis García and Andrea Cobos started dancing together in 2015. By then, each had a performing career. Between them, their training included salsa, cha-cha-cha, flamenco and gymnastics as well as bachata.
+
+Learning as a couple
+
+In 2017,
+Luis y Andrea
+ began teaching online. Their
+DanceSurfing classes
+ give students a choice of individual styling or partnerwork. One way to use both is to practise a turn on your own, then try it with a partner. Notice which parts of your timing change.
+
+After the turn
+
+In
+the demo
+, watch Andrea finish her turn beside Luis. They take a few steps facing the same direction, then fold towards each other. On a second viewing, focus on Luis. Notice how much room he leaves as Andrea turns and when he closes that space again.
+
+In Milan
+
+Luis y Andrea are part of the Milano Sensual Congress lineup for 19–21 November 2027 at Devero Hotel. The
+weekend schedule
+ shows the provisional workshop hours for each day. Individual class times will follow.
+
+See the full lineup
+
+Ⅱ Motion
+
+---
+
+## Page: Miguel y Sunsire | Bachata and Zouk | Milano Sensual Congress 2027 (https://milanosensualcongress.com/news/miguel-y-sunsire-bachazouk)
+Description: Meet Madrid’s Miguel y Sunsire, explore the influence of Zouk on their Bachata partnerwork and watch their demo for Milano Sensual Congress 2027.
+
+Miguel y Sunsire | Bachata and Zouk | Milano Sensual Congress 2027
+
+Skip to content
+
+Milano Sensual Congress
+/
+ Artists
+
+Miguel y Sunsire
+Bachata and Zouk
+
+Miguel y Sunsire move from a close embrace to an open turn in a few steps. Watch how they use the space between them.
+
+More artist profiles
+↗
+
+Miguel Casas and Sunsire Nieto
+ are Bachata dancers and teachers based in Madrid. They have taught at Esencia Studios and bring experience in both Bachata and Brazilian Zouk to their partnerwork.
+
+What is Bachazouk?
+
+Bachazouk brings movements from Brazilian Zouk into bachata. Miguel y Sunsire are among the teachers featured by the
+LA Bachazouk Festival
+. To see how the two dances can fit together, follow the rhythm of their steps while you watch the longer curves they trace with their upper bodies.
+
+From close to open
+
+At the start of
+the demo
+, Miguel and Sunsire stand close together. Watch them trade places and open out until they are almost at arm’s length. Then watch Sunsire’s free arm as they draw closer again. Which movement finishes first, the turn or the sweep of her arm?
+
+In Milan
+
+Miguel y Sunsire join the lineup at Devero Hotel for Milano Sensual Congress on 19–21 November 2027. Check the
+weekend schedule
+ for provisional workshop hours. The final timetable will list the individual classes.
+
+See the full lineup
+
+Ⅱ Motion
+
+---
+
 ## Page: Milan Bachata Travel Guide 2026: Airports, Transfers & Local Tips (https://milanosensualcongress.com/news/milan-bachata-travel-guide-2026)
 Description: Plan your Milano Sensual Congress trip: Milan airports, pre-booked transfers to Devero Hotel, AS Hotel Cambiago accommodation and a practical travel checklist.
 
@@ -7597,6 +8700,51 @@ Nacho y Silvia's workshops are expected to fill up quickly. Secure your spot now
 Get Your Full Pass
 
 View Artist Lineup
+
+Ⅱ Motion
+
+---
+
+## Page: Pablo y Raquel | Smooth Bachata | Milano Sensual Congress 2027 (https://milanosensualcongress.com/news/pablo-y-raquel-bachata-improvisation)
+Description: Meet Pablo y Raquel, the creators of Smooth Bachata. Explore their approach to improvisation and their partnerwork masterclass at Milano Sensual Congress 2027.
+
+Pablo y Raquel | Smooth Bachata | Milano Sensual Congress 2027
+
+Skip to content
+
+Milano Sensual Congress
+/
+ Artists
+
+Pablo y Raquel
+Smooth Bachata
+
+How do two dancers change direction together when neither knows the next move? Pablo y Raquel have spent years exploring that question.
+
+More artist profiles
+↗
+
+The two began dancing together in 2014. Two years later, they won both the Spanish and international BachataStars titles in improvisation. In that format, partners have to make decisions together as the song unfolds.
+
+Smooth Bachata
+
+Pablo y Raquel call their approach
+Smooth Bachata
+. They draw on Dominican bachata and Bachata Sensual. In class, they break a movement down into the parts each partner controls. A small shift in weight can tell the other dancer where a turn is going.
+
+A change of direction
+
+Watch the first turn in
+their demo
+. Raquel raises her arm as Pablo steps around her. A few seconds later, they travel side by side. Replay the transition and follow their feet. At what point can you tell they are about to move in the same direction?
+
+In Milan
+
+Pablo y Raquel will teach two workshops and one masterclass at Milano Sensual Congress on 19–21 November 2027. Their class is one of the
+three advanced partnerwork masterclasses
+. Gero y Migle and Klau y Ros teach the other two.
+
+See the full lineup
 
 Ⅱ Motion
 
@@ -8004,8 +9152,6 @@ Weekend Schedule | Milano Sensual Congress 2027
 
 Skip to content
 
-MILANO SENSUAL CONGRESS 2027
-
 Weekend
 schedule.
 
@@ -8076,15 +9222,11 @@ Afternoon social
  –
 22:00
 
-Saturday lunch breaks
+Saturday lunch break
  ·
 13:00
  –
-13:50
- and
-14:00
- –
-14:50
+15:00
 
 Masterclass, check-in and chill session times will be announced with the final timetable.
 
@@ -8990,39 +10132,39 @@ Le partenze provvisorie da Malpensa sono alle 17:00 per il Devero Hotel e alle 1
 
 ---
 
-## Page: Guide ai Festival di Bachata in Europa e News | Milano Sensual Congress (https://milanosensualcongress.com/it/news)
-Description: Guide ai festival di Bachata in Europa, livelli dei workshop, viaggi da soli, artisti e informazioni pratiche per Milano Sensual Congress.
+## Page: Festival di bachata in Europa, guide e notizie | Milano Sensual Congress (https://milanosensualcongress.com/it/news)
+Description: Confronta i festival di bachata in Europa e scopri i livelli dei workshop, i profili degli artisti e i consigli per viaggiare da soli al Milano Sensual Congress.
 
-Guide ai Festival di Bachata in Europa e News | Milano Sensual Congress
+Festival di bachata in Europa, guide e notizie | Milano Sensual Congress
 
 Vai al contenuto
 
 ✳
 Milano Sensual Congress
-21 storie · Archivio 2026
+24 articoli · 2026 e 2027
 JOURNAL
 .
 Bachata.
 Oltre la pista.
 
 01
-Trova il tuo festival.
+Dove ballerai?
 
 BACHATA
 OVUNQUE
 Cinque congressi europei a confronto.
+PROSSIMA TAPPA
 BACHATA.
-SENZA CONFINI.
 Trova il tuo festival
 ↗
 
 2026/27
 02
-Il tuo calendario. 2026–2027.
+Il tuo calendario di ballo 2026–2027.
 ↗
 
 03
-Bachata intorno a Milano.
+Bachata a Milano e dintorni.
 ↗
 
 MILANO
@@ -9031,9 +10173,9 @@ Italia. Milano. Bachata.
 ↗
 
 02
-Arriva pronto.
+Preparati.
 
-PRIMO
+INIZIO
 05
 Il tuo primo congresso.
 ↗
@@ -9045,21 +10187,21 @@ Trova il tuo livello.
 
 SOLO
 07
-Parti da solo?
+In viaggio da solo?
 ↗
 
 RISPETTO
 08
-Bella energia. Buone maniere.
+Buona atmosfera e buone maniere.
 ↗
 
 03
-Dentro il movimento.
+Conosci gli artisti.
 
 IMPARA
 09
 Guida alla formazione
-Lezioni settimanali o congresso?
+Corsi settimanali o un congresso?
 ↗
 
 10
@@ -9094,31 +10236,43 @@ Aitor Gomez
 Nacho y Silvia
 ↗
 
-04
-Si parte.
-
 18
-Milano. Come arrivare.
+Pablo y Raquel
 ↗
 
 19
-2026: Devero esaurito. AS Hotel Cambiago.
+Luis y Andrea
 ↗
 
 20
-La notte è social.
+Miguel y Sunsire
+↗
+
+04
+Organizza il viaggio.
+
+21
+Come arrivare a Milano.
+↗
+
+22
+Nel 2026 il Devero era al completo. AS Hotel Cambiago.
+↗
+
+23
+Il ballo social.
 ↗
 
 05
 Dall’archivio.
 
 2026
-21
-Annuncio 2026
-Annuncio prezzi Full Pass 2026.
+24
+Annuncio del 2026
+Annuncio del prezzo del Full Pass 2026.
 ↗
 
-Archivio 2026. Date, prezzi e disponibilità negli articoli si riferiscono a quell’edizione.
+Date, prezzi e disponibilità dell’archivio 2026 si riferiscono solo a quell’edizione.
 
 Ⅱ Animazioni
 
@@ -11086,6 +12240,53 @@ Organizza il soggiorno al Devero Hotel
 
 ---
 
+## Page: Luis y Andrea | Bachata Sensual a Milano | Milano Sensual Congress 2027 (https://milanosensualcongress.com/it/news/luis-y-andrea-bachata-sensual)
+Description: Conosci Luis García e Andrea Cobos, il duo di bachata sensual Luis y Andrea. Scopri come insegnano e guarda la loro demo per il Milano Sensual Congress 2027.
+
+Luis y Andrea | Bachata Sensual a Milano | Milano Sensual Congress 2027
+
+Vai al contenuto
+
+Milano Sensual Congress
+/
+ Artisti
+
+Luis y Andrea
+Bachata Sensual
+
+Un giro, un passo insieme e una pausa. In pochi secondi Luis y Andrea mostrano quanto può cambiare il ballo mentre entrambi restano a tempo.
+
+Altri profili degli artisti
+↗
+
+Luis García e Andrea Cobos ballano insieme dal 2015. Entrambi avevano già esperienza sul palco. Oltre alla bachata, nel loro percorso di formazione ci sono anche salsa, cha cha cha, flamenco e ginnastica.
+
+Imparare in coppia
+
+Nel 2017
+Luis y Andrea
+ hanno iniziato a insegnare online. Nelle loro
+lezioni su DanceSurfing
+ puoi scegliere tra styling individuale e lavoro in coppia. Prova un giro prima da solo e poi con un partner. In quale momento cambia il tuo modo di seguire il tempo?
+
+Dopo il giro
+
+Nella
+demo
+, osserva come Andrea conclude il giro accanto a Luis. Fanno qualche passo nella stessa direzione, poi si inclinano l’uno verso l’altra. Riguarda il video seguendo Luis. Quanto spazio lascia ad Andrea durante il giro? Quando si riavvicina?
+
+A Milano
+
+Luis y Andrea saranno al Milano Sensual Congress dal 19 al 21 novembre 2027 al Devero Hotel. Nel
+programma del weekend
+ trovi le fasce orarie provvisorie dei workshop di ogni giornata. Gli orari delle singole lezioni saranno pubblicati più avanti.
+
+Scopri tutti gli artisti
+
+Ⅱ Animazioni
+
+---
+
 ## Page: Miglior Social di Bachata in Italia 2026 | Milano Sensual (https://milanosensualcongress.com/it/news/migliore-festa-bachata-italia-2026)
 Description: Milano Sensual Congress 2026 sarà il miglior social di Bachata in Italia: 1.000+ ballerini, posti limitati e sold out lo scorso anno.
 
@@ -11210,6 +12411,52 @@ Prenota il tuo Full Pass
 
 ---
 
+## Page: Miguel y Sunsire | Bachata e zouk | Milano Sensual Congress 2027 (https://milanosensualcongress.com/it/news/miguel-y-sunsire-bachazouk)
+Description: Conosci Miguel y Sunsire, il duo di Madrid. Scopri l’influenza dello zouk sulla loro bachata di coppia e guarda la demo per il Milano Sensual Congress 2027.
+
+Miguel y Sunsire | Bachata e zouk | Milano Sensual Congress 2027
+
+Vai al contenuto
+
+Milano Sensual Congress
+/
+ Artisti
+
+Miguel y Sunsire
+Bachata e zouk
+
+In pochi passi Miguel y Sunsire passano da un abbraccio stretto a un giro in posizione aperta. Osserva come usano lo spazio tra loro.
+
+Altri profili degli artisti
+↗
+
+Miguel Casas e Sunsire Nieto
+ sono ballerini e insegnanti di bachata di base a Madrid. Hanno insegnato presso Esencia Studios e portano nel lavoro di coppia la loro esperienza nella bachata e nello zouk brasiliano.
+
+Che cos’è il bachazouk?
+
+Il bachazouk integra nella bachata movimenti dello zouk brasiliano. Miguel y Sunsire sono tra gli insegnanti del
+LA Bachazouk Festival
+. Per capire come si combinano i due balli, segui il ritmo dei loro passi mentre osservi le ampie curve che disegnano con il busto.
+
+Dalla posizione chiusa a quella aperta
+
+All’inizio della
+demo
+ Miguel e Sunsire sono vicini. Si scambiano di posto e si allontanano fino a quasi un braccio di distanza. Osserva il braccio libero di Sunsire mentre si riavvicinano. Cosa finisce prima, il giro o il movimento del braccio?
+
+A Milano
+
+Miguel y Sunsire saranno al Devero Hotel per il Milano Sensual Congress dal 19 al 21 novembre 2027. Consulta il
+programma del weekend
+ per le fasce orarie provvisorie dei workshop. Il calendario definitivo riporterà le singole lezioni.
+
+Scopri tutti gli artisti
+
+Ⅱ Animazioni
+
+---
+
 ## Page: Nacho y Silvia: Le Stelle Nascenti della Bachata Esencia | Milano Sensual Congress 2026 (https://milanosensualcongress.com/it/news/nacho-y-silvia-bachata-esencia-nuova-generazione)
 Description: Vivi l'energia della nuova generazione. Nacho e Silvia portano il loro esclusivo Esencia Style da Madrid al Milano Sensual Congress 2026. Scopri il loro viaggio.
 
@@ -11287,6 +12534,51 @@ I workshop di Nacho y Silvia dovrebbero riempirsi rapidamente. Assicurati il tuo
 Acquista il tuo Full Pass
 
 Vedi il Lineup Artisti
+
+Ⅱ Animazioni
+
+---
+
+## Page: Pablo y Raquel | Smooth Bachata a Milano | Milano Sensual Congress 2027 (https://milanosensualcongress.com/it/news/pablo-y-raquel-bachata-improvisation)
+Description: Scopri Pablo y Raquel, creatori di Smooth Bachata, il loro approccio all’improvvisazione e la loro masterclass in coppia al Milano Sensual Congress 2027.
+
+Pablo y Raquel | Smooth Bachata a Milano | Milano Sensual Congress 2027
+
+Vai al contenuto
+
+Milano Sensual Congress
+/
+ Artisti
+
+Pablo y Raquel
+Smooth Bachata
+
+Come fanno due ballerini a cambiare direzione insieme se nessuno dei due conosce il passo successivo? Pablo y Raquel esplorano questa domanda da anni.
+
+Altri profili degli artisti
+↗
+
+Hanno iniziato a ballare insieme nel 2014. Due anni dopo hanno vinto sia il titolo spagnolo sia quello internazionale di improvvisazione a BachataStars. In questa disciplina i partner prendono le decisioni insieme mentre il brano procede.
+
+Smooth Bachata
+
+Pablo y Raquel chiamano il loro stile
+Smooth Bachata
+. Si ispirano alla bachata dominicana e alla bachata sensual. A lezione scompongono ogni movimento per spiegare quale parte controlla ciascun partner. Basta un piccolo spostamento del peso per indicare all’altra persona la direzione di un giro.
+
+Un cambio di direzione
+
+Osserva il primo giro della
+loro demo
+. Raquel alza il braccio mentre Pablo le gira intorno. Pochi secondi dopo avanzano fianco a fianco. Riguarda la transizione concentrandoti sui piedi. Quando capisci che si muoveranno nella stessa direzione?
+
+A Milano
+
+Pablo y Raquel terranno due workshop e una masterclass al Milano Sensual Congress, dal 19 al 21 novembre 2027. La loro lezione è una delle
+tre masterclass di coppia di livello avanzato
+. Le altre due sono tenute da Gero y Migle e Klau y Ros.
+
+Scopri tutti gli artisti
 
 Ⅱ Animazioni
 
@@ -11606,8 +12898,6 @@ Programma del weekend | Milano Sensual Congress 2027
 
 Vai al contenuto
 
-MILANO SENSUAL CONGRESS 2027
-
 Programma del
 weekend.
 
@@ -11678,15 +12968,11 @@ Social pomeridiano
  –
 22:00
 
-Pause pranzo del sabato
+Pausa pranzo del sabato
  ·
 13:00
  –
-13:50
- e
-14:00
- –
-14:50
+15:00
 
 Gli orari delle masterclass, del check-in e delle sessioni chill saranno annunciati con il programma definitivo.
 

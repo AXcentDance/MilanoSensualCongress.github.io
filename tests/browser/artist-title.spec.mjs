@@ -2,8 +2,11 @@ import { test, expect } from '@playwright/test';
 
 const titleAnimations = ['artist-title-write', 'artist-spire-enter'];
 const copies = [
-  { path: '/artists', title: 'Artists Lineup' },
-  { path: '/it/artists', title: 'Lineup Artisti' },
+  { path: '/artists', title: 'Artists Lineup', classes: '2 Workshops + Masterclass' },
+  { path: '/de/artists', title: 'Künstler-Line-up', classes: '2 Workshops + Masterclass' },
+  { path: '/es/artists', title: 'Artistas', classes: '2 talleres + masterclass' },
+  { path: '/it/artists', title: 'Lineup Artisti', classes: '2 workshop + masterclass' },
+  { path: '/fr/artists', title: 'Artistes', classes: '2 ateliers + masterclass' },
 ];
 
 async function stubExternal(context) {
@@ -160,9 +163,9 @@ for (const copy of copies) {
     await page.goto(copy.path);
     await expectReadableTitle(page, copy);
     const cards = page.locator('.stage-artist-gallery .stage-artist-tile');
-    await expect(cards).toHaveCount(9);
-    await expect(cards.locator('h2')).toHaveText(['Gero y Migle', 'Klau y Ros', 'Pablo y Raquel', 'Cristian y Gabriella', 'Agustín y Alba', 'David y Ines', 'Nacho y Silvia', 'Aitor Gomez', 'Irene y Tomas']);
-    for (let i = 0; i < 3; i++) await expect(cards.nth(i).locator('.stage-artist-country')).toHaveText(copy.path.startsWith('/it/') ? '2 Workshop + Masterclass' : '2 Workshops + Masterclass');
+    await expect(cards).toHaveCount(10);
+    await expect(cards.locator('h2')).toHaveText(['Gero y Migle', 'Klau y Ros', 'Pablo y Raquel', 'Cristian y Gabriella', 'Agustín y Alba', 'David y Ines', 'Nacho y Silvia', 'Luis y Andrea', 'Miguel y Sunsire', 'Aitor Gomez']);
+    for (let i = 0; i < 3; i++) await expect(cards.nth(i).locator('.stage-artist-country')).toHaveText(copy.classes);
     if (page.viewportSize().width > 1000) {
       const bounds = await cards.evaluateAll(cards => cards.slice(0, 4).map(card => card.getBoundingClientRect().top));
       expect(Math.max(...bounds.slice(0, 3)) - Math.min(...bounds.slice(0, 3))).toBeLessThan(1);
@@ -195,7 +198,7 @@ for (const copy of copies) {
       const page = await context.newPage();
       await page.goto(baseURL + copy.path);
       await expectStaticTitle(page, copy);
-      await expect(page.locator('.stage-artist-gallery .stage-artist-tile')).toHaveCount(9);
+      await expect(page.locator('.stage-artist-gallery .stage-artist-tile')).toHaveCount(10);
       await expect(page.locator('.e27-motion-toggle')).toBeHidden();
     } finally {
       await context.close();

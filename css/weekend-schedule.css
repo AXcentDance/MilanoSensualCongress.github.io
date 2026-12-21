@@ -1,3 +1,5 @@
+.stage-program-hero { padding-block: clamp(32px, 4vw, 56px) 0; }
+.stage-program .stage-itinerary { padding-top: 0; }
 .weekend-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
@@ -35,7 +37,7 @@
   justify-content: space-between;
   align-items: baseline;
   gap: 2px 12px;
-  padding: 14px 0;
+  padding: 11px 0;
   font-size: 14px;
 }
 .weekend-day li + li { border-top: 1px solid var(--e27-line); }
