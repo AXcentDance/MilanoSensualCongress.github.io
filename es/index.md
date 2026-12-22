@@ -40,6 +40,10 @@ Precio anticipado hasta el 31 de enero · 120 € desde el 1 de febrero
 
 #### Aitor
 
+### [Noticias](https://milanosensualcongress.com/es/news)
+
+[Conoce a Gero y Migle](https://milanosensualcongress.com/es/news/gero-y-migle-bachata-milan-2027)
+
 Edición 2026
 
 ### Nuestro congreso *en cifras*

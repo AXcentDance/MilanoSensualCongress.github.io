@@ -1,6 +1,6 @@
 # Milano Sensual Congress 2027 - Full Site Documentation
 # Generated from the public website; do not edit directly.
-# Total Pages: 141
+# Total Pages: 146
 
 Confirmed 2027 edition: November 19-21, 2027 at Devero Hotel, Cavenago di Brianza (MB), Italy.
 Confirmed 2027 headliners: Gero y Migle, Nacho y Silvia, David y Ines, Agustin y Alba, Miguel y Sunsire, Cristian y Gabriella, Klau y Ros, Pablo y Raquel, Luis y Andrea, Aitor y Sara. Supporting artists and the complete programme remain unannounced.
@@ -104,6 +104,11 @@ y
 Ines
 
 Aitor
+
+News
+
+Lerne Gero y Migle kennen
+↗
 
 Ausgabe 2026
 Unser Kongress
@@ -533,6 +538,11 @@ Ines
 
 Aitor
 
+Noticias
+
+Conoce a Gero y Migle
+↗
+
 Edición 2026
 Nuestro congreso
 en cifras
@@ -960,6 +970,11 @@ y
 Ines
 
 Aitor
+
+Actualités
+
+Découvrez Gero y Migle
+↗
 
 Édition 2026
 Notre congrès
@@ -1389,6 +1404,11 @@ Ines
 
 Aitor
 
+News
+
+Meet Gero y Migle
+↗
+
 2026 edition
 Our Congress
 in Numbers
@@ -1817,6 +1837,11 @@ y
 Ines
 
 Aitor
+
+News
+
+Scopri Gero y Migle
+↗
 
 Edizione 2026
 Il nostro congresso
@@ -4313,20 +4338,25 @@ Ja. Für jede Option brauchst du einen Full Pass und ein separates Ticket. Bei L
 
 ---
 
-## Page: Bachata-Festivals in Europa und Neuigkeiten | Milano Sensual Congress (https://milanosensualcongress.com/de/news)
-Description: Vergleiche Bachata-Festivals in Europa, finde dein Workshopniveau und plane deine Reise zum Milano Sensual Congress mit Künstlerporträts und Tipps für Alleinreisende.
+## Page: News & Bachata-Künstler | Milano Sensual Congress 2027 (https://milanosensualcongress.com/de/news)
+Description: Gero y Migle eröffnen unsere Künstlerreihe 2027. Entdecke Workshops, Masterclasses und Neuigkeiten vom Milano Sensual Congress.
 
-Bachata-Festivals in Europa und Neuigkeiten | Milano Sensual Congress
+News & Bachata-Künstler | Milano Sensual Congress 2027
 
 Zum Inhalt springen
 
-✳
-Milano Sensual Congress
-24 Beiträge · 2026 und 2027
-JOURNAL
-.
-Bachata.
-Abseits der Tanzfläche.
+News
+Künstler im Fokus 01
+
+Gero
+y
+
+Migle
+
+Gero y Migle kommen im November 2027 für zwei Bachata-Workshops und eine Partnerwork-Masterclass für Fortgeschrittene zurück nach Mailand.
+
+Artikel lesen
+→
 
 01
 Wo tanzt du als Nächstes?
@@ -4386,7 +4416,7 @@ Wöchentliche Kurse oder Kongress?
 ↗
 
 10
-Gero y Migle
+Gero y Migle · 2026
 ↗
 
 11
@@ -4593,6 +4623,66 @@ europäischen Festivalkalender 2026–2027
  findest du sechs ausgewählte Veranstaltungen. Für Mailand gibt es außerdem unseren
 Reiseführer zu Flughäfen, Transfers und Unterkünften
 .
+
+Ⅱ Animationen
+
+---
+
+## Page: Gero y Migle | Bachata in Mailand | Milano Sensual Congress 2027 (https://milanosensualcongress.com/de/news/gero-y-migle-bachata-milan-2027)
+Description: Erlebe Gero y Migle vom 19. bis 21. November 2027 beim Milano Sensual Congress in zwei Bachata-Workshops und einer Partnerwork-Masterclass für Fortgeschrittene.
+
+Gero y Migle | Bachata in Mailand | Milano Sensual Congress 2027
+
+Zum Inhalt springen
+
+News
+Künstler im Fokus 01
+
+Gero
+y
+
+Migle
+
+ Demo ansehen
+0:15
+
+Tanze mit Gero y Migle in
+zwei Bachata-Workshops
+ beim Milano Sensual Congress 2027.
+
+Gero begann auf Ibiza mit Flamenco. Später lernte er Ballett, Stepp- und Jazztanz. Migle tanzte Volkstanz, zeitgenössischen Tanz und Streetdance, bevor sie zur Bachata kam.
+
+Gemeinsam entwickelten sie
+Esencia
+. Achte nach fünf Sekunden auf ihre Hände. Die beiden gehen auseinander, heben die Hände und wechseln im Takt die Seiten.
+
+Probier das Gelernte mit neuen Tanzpartnern bei unseren
+Socials am Nachmittag und am Abend
+ aus.
+
+Instagram ·
+@geroymigleoficial
+
+Masterclass
+
+19
+.–21. November 2027
+ · Devero Hotel
+
+Gero y Migle geben auch eine unserer
+drei Partnerwork-Masterclasses für Fortgeschrittene
+. Die anderen beiden leiten Klau y Ros und Pablo y Raquel.
+
+Masterclasses entdecken
+↗
+
+Gero y Migle
+×
+
+Das Video konnte nicht abgespielt werden.
+Ganzes Video auf YouTube ↗
+
+Musik · Jean, “Primera Vez” · Bachata Geneva Festival 2026
 
 Ⅱ Animationen
 
@@ -5334,20 +5424,25 @@ Todas las masterclasses
 
 ---
 
-## Page: Guías y noticias de festivales de bachata en Europa | Milano Sensual Congress (https://milanosensualcongress.com/es/news)
-Description: Compara festivales de bachata en Europa, descubre los niveles de los talleres y consulta perfiles y consejos para viajar a solas al Milano Sensual Congress.
+## Page: Noticias y artistas de bachata | Milano Sensual Congress 2027 (https://milanosensualcongress.com/es/news)
+Description: Gero y Migle abren nuestra serie de artistas de 2027. Descubre los talleres, las masterclasses y las novedades de Milano Sensual Congress.
 
-Guías y noticias de festivales de bachata en Europa | Milano Sensual Congress
+Noticias y artistas de bachata | Milano Sensual Congress 2027
 
 Saltar al contenido
 
-✳
-Milano Sensual Congress
-24 artículos · 2026 y 2027
-REVISTA
-.
-Bachata.
-Más allá de la pista.
+Noticias
+Artistas destacados 01
+
+Gero
+y
+
+Migle
+
+Gero y Migle vuelven a Milán en noviembre de 2027 para impartir dos talleres de bachata y una masterclass avanzada de baile en pareja.
+
+Leer el artículo
+→
 
 01
 ¿Dónde vas a bailar?
@@ -5407,7 +5502,7 @@ Guía de formación
 ↗
 
 10
-Gero y Migle
+Gero y Migle · 2026
 ↗
 
 11
@@ -5614,6 +5709,66 @@ calendario europeo de festivales 2026–2027
  reúne seis eventos seleccionados. Para viajar a Milán, consulta la
 guía de aeropuertos, traslados y alojamiento
 .
+
+Ⅱ Animaciones
+
+---
+
+## Page: Gero y Migle | Bachata en Milán | Milano Sensual Congress 2027 (https://milanosensualcongress.com/es/news/gero-y-migle-bachata-milan-2027)
+Description: Baila con Gero y Migle en dos talleres de bachata y una masterclass avanzada de baile en pareja en Milano Sensual Congress, del 19 al 21 de noviembre de 2027.
+
+Gero y Migle | Bachata en Milán | Milano Sensual Congress 2027
+
+Saltar al contenido
+
+Noticias
+Artistas destacados 01
+
+Gero
+y
+
+Migle
+
+ Ver la demo
+0:15
+
+Baila con Gero y Migle en
+dos talleres de bachata
+ en Milano Sensual Congress 2027.
+
+Gero empezó con el flamenco en Ibiza y después estudió ballet, claqué y jazz. Migle exploró la danza folclórica, contemporánea y urbana antes de llegar a la bachata.
+
+Juntos crearon
+Esencia
+. Fíjate en sus manos en el segundo cinco de la demo. Se separan, levantan las manos y cambian de lado al ritmo de la música.
+
+Después de clase, practica lo aprendido con una nueva pareja en nuestros
+sociales de tarde y de noche
+.
+
+Instagram ·
+@geroymigleoficial
+
+Masterclass
+
+19
+–21 de noviembre de 2027
+ · Devero Hotel
+
+Gero y Migle también impartirán una de nuestras
+tres masterclasses avanzadas de baile en pareja
+. Klau y Ros y Pablo y Raquel impartirán las otras dos.
+
+Ver las masterclasses
+↗
+
+Gero y Migle
+×
+
+No se ha podido reproducir el vídeo.
+Vídeo completo en YouTube ↗
+
+Música · Jean, “Primera Vez” · Bachata Geneva Festival 2026
 
 Ⅱ Animaciones
 
@@ -6297,20 +6452,25 @@ Toutes les masterclasses
 
 ---
 
-## Page: Guides et actualités des festivals de bachata en Europe | Milano Sensual Congress (https://milanosensualcongress.com/fr/news)
-Description: Comparez les festivals de bachata en Europe, découvrez les niveaux des ateliers, les portraits des artistes et les conseils pour venir seul au Milano Sensual Congress.
+## Page: Actualités et artistes de bachata | Milano Sensual Congress 2027 (https://milanosensualcongress.com/fr/news)
+Description: Gero y Migle ouvrent notre série de portraits pour 2027. Découvrez les ateliers, les masterclasses et les actualités du Milano Sensual Congress.
 
-Guides et actualités des festivals de bachata en Europe | Milano Sensual Congress
+Actualités et artistes de bachata | Milano Sensual Congress 2027
 
 Aller au contenu
 
-✳
-Milano Sensual Congress
-24 articles · 2026 et 2027
-JOURNAL
-.
-Bachata.
-Au-delà de la piste.
+Actualités
+Portrait d’artistes 01
+
+Gero
+y
+
+Migle
+
+Gero y Migle reviennent à Milan en novembre 2027 pour deux ateliers de bachata et une masterclass avancée en couple.
+
+Lire l’article
+→
 
 01
 Où danserez-vous ?
@@ -6370,7 +6530,7 @@ Cours hebdomadaires ou congrès ?
 ↗
 
 10
-Gero y Migle
+Gero y Migle · 2026
 ↗
 
 11
@@ -6577,6 +6737,66 @@ calendrier européen des festivals 2026–2027
  présente six événements sélectionnés. Pour Milan, consultez le
 guide des aéroports, des transferts et de l’hébergement
 .
+
+Ⅱ Animations
+
+---
+
+## Page: Gero y Migle | Bachata à Milan | Milano Sensual Congress 2027 (https://milanosensualcongress.com/fr/news/gero-y-migle-bachata-milan-2027)
+Description: Dansez avec Gero y Migle lors de deux ateliers de bachata et d’une masterclass avancée en couple au Milano Sensual Congress, du 19 au 21 novembre 2027.
+
+Gero y Migle | Bachata à Milan | Milano Sensual Congress 2027
+
+Aller au contenu
+
+Actualités
+Portrait d’artistes 01
+
+Gero
+y
+
+Migle
+
+ Voir la démo
+0:15
+
+Dansez avec Gero y Migle lors de
+deux ateliers de bachata
+ au Milano Sensual Congress 2027.
+
+Gero a débuté par le flamenco à Ibiza avant d’étudier la danse classique, les claquettes et le jazz. Migle a exploré les danses folkloriques, contemporaines et urbaines avant de se tourner vers la bachata.
+
+Ensemble, ils ont créé
+Esencia
+. Observez leurs mains à la cinquième seconde de la démo. Ils s’écartent, lèvent les mains et changent de côté en rythme.
+
+Après l’atelier, mettez en pratique ce que vous avez appris avec de nouveaux partenaires lors de nos
+socials de l’après-midi et du soir
+.
+
+Instagram ·
+@geroymigleoficial
+
+Masterclass
+
+19
+–21 novembre 2027
+ · Devero Hotel
+
+Gero y Migle donneront aussi l’une de nos
+trois masterclasses avancées en couple
+. Klau y Ros et Pablo y Raquel assureront les deux autres.
+
+Découvrir les masterclasses
+↗
+
+Gero y Migle
+×
+
+Impossible de lire la vidéo.
+Vidéo complète sur YouTube ↗
+
+Musique · Jean, “Primera Vez” · Bachata Geneva Festival 2026
 
 Ⅱ Animations
 
@@ -6989,20 +7209,25 @@ Yes. Each masterclass option requires a Full Pass and a separate ticket. LaSalsa
 
 ---
 
-## Page: European Bachata Festival Guides & News | Milano Sensual Congress (https://milanosensualcongress.com/news)
-Description: Explore European Bachata festival comparisons, workshop levels, solo travel, artist guides and practical planning for Milano Sensual Congress.
+## Page: News & Bachata Artists | Milano Sensual Congress 2027 (https://milanosensualcongress.com/news)
+Description: Meet Gero y Migle, the first artists in our 2027 series. Discover the workshops, masterclasses and latest news from Milano Sensual Congress.
 
-European Bachata Festival Guides & News | Milano Sensual Congress
+News & Bachata Artists | Milano Sensual Congress 2027
 
 Skip to content
 
-✳
-Milano Sensual Congress
-24 stories · 2026 and 2027
-JOURNAL
-.
-Bachata.
-Beyond the floor.
+News
+Artist spotlight 01
+
+Gero
+y
+
+Migle
+
+Gero y Migle return to Milan in November 2027 for two bachata workshops and an advanced partnerwork masterclass.
+
+Read the story
+→
 
 01
 Find your next dance.
@@ -7062,7 +7287,7 @@ Weekly classes or a congress?
 ↗
 
 10
-Gero y Migle
+Gero y Migle · 2026
 ↗
 
 11
@@ -8703,6 +8928,66 @@ Masterclasses with Gero y Migle have limited capacity. Secure your spot and join
 Get Your Full Pass
 
 View Artist Lineup
+
+Ⅱ Motion
+
+---
+
+## Page: Gero y Migle | Bachata in Milan | Milano Sensual Congress 2027 (https://milanosensualcongress.com/news/gero-y-migle-bachata-milan-2027)
+Description: Join Gero y Migle for two bachata workshops and an advanced partnerwork masterclass at Milano Sensual Congress, 19–21 November 2027.
+
+Gero y Migle | Bachata in Milan | Milano Sensual Congress 2027
+
+Skip to content
+
+News
+Artist spotlight 01
+
+Gero
+y
+
+Migle
+
+ Watch the demo
+0:15
+
+Join Gero y Migle for
+two bachata workshops
+ at Milano Sensual Congress 2027.
+
+Gero started with flamenco in Ibiza and went on to study ballet, tap and jazz. Migle explored folk, contemporary and street dance before turning to bachata.
+
+Together they created
+Esencia
+. Watch their hands five seconds into the demo. They step apart, lift their hands and switch sides on the beat.
+
+After class, try what you’ve learned with a new partner at our
+afternoon and evening socials
+.
+
+Instagram ·
+@geroymigleoficial
+
+Masterclass
+
+19
+–21 November 2027
+ · Devero Hotel
+
+Gero y Migle will also teach one of our
+three advanced partnerwork masterclasses
+. Klau y Ros and Pablo y Raquel will teach the other two.
+
+Explore the masterclasses
+↗
+
+Gero y Migle
+×
+
+The clip could not play.
+Full video on YouTube ↗
+
+Music · Jean, “Primera Vez” · Bachata Geneva Festival 2026
 
 Ⅱ Motion
 
@@ -10549,20 +10834,25 @@ Le partenze provvisorie da Malpensa sono alle 17:00 per il Devero Hotel e alle 1
 
 ---
 
-## Page: Festival di bachata in Europa, guide e notizie | Milano Sensual Congress (https://milanosensualcongress.com/it/news)
-Description: Confronta i festival di bachata in Europa e scopri i livelli dei workshop, i profili degli artisti e i consigli per viaggiare da soli al Milano Sensual Congress.
+## Page: News e artisti di bachata | Milano Sensual Congress 2027 (https://milanosensualcongress.com/it/news)
+Description: Gero y Migle aprono la nostra serie sugli artisti del 2027. Scopri i workshop, le masterclass e le novità del Milano Sensual Congress.
 
-Festival di bachata in Europa, guide e notizie | Milano Sensual Congress
+News e artisti di bachata | Milano Sensual Congress 2027
 
 Vai al contenuto
 
-✳
-Milano Sensual Congress
-24 articoli · 2026 e 2027
-JOURNAL
-.
-Bachata.
-Oltre la pista.
+News
+Artisti in primo piano 01
+
+Gero
+y
+
+Migle
+
+Gero y Migle tornano a Milano a novembre 2027 per due workshop di bachata e una masterclass avanzata di partnerwork.
+
+Leggi l’articolo
+→
 
 01
 Dove ballerai?
@@ -10622,7 +10912,7 @@ Corsi settimanali o un congresso?
 ↗
 
 10
-Gero y Migle
+Gero y Migle · 2026
 ↗
 
 11
@@ -12038,6 +12328,66 @@ Vivi il tuo novembre al Milano Sensual
 Tre giorni di Bachata Sensual, workshop per il tuo livello e social pomeridiani e serali al Devero Hotel. Ti aspettiamo dal 20 al 22 novembre 2026.
 
 Prenota il tuo pass Milano Sensual
+
+Ⅱ Animazioni
+
+---
+
+## Page: Gero y Migle | Bachata a Milano | Milano Sensual Congress 2027 (https://milanosensualcongress.com/it/news/gero-y-migle-bachata-milan-2027)
+Description: Balla con Gero y Migle in due workshop di bachata e una masterclass avanzata di partnerwork al Milano Sensual Congress, dal 19 al 21 novembre 2027.
+
+Gero y Migle | Bachata a Milano | Milano Sensual Congress 2027
+
+Vai al contenuto
+
+News
+Artisti in primo piano 01
+
+Gero
+y
+
+Migle
+
+ Guarda la demo
+0:15
+
+Balla con Gero y Migle in
+due workshop di bachata
+ al Milano Sensual Congress 2027.
+
+Gero ha iniziato con il flamenco a Ibiza, poi ha studiato danza classica, tip tap e jazz. Migle ha esplorato le danze popolari, la danza contemporanea e la street dance prima di dedicarsi alla bachata.
+
+Insieme hanno creato
+Esencia
+. Guarda le loro mani al quinto secondo della demo. Si allontanano, alzano le mani e si scambiano di posto a tempo di musica.
+
+Dopo il workshop, prova quello che hai imparato con un nuovo partner durante i nostri
+social pomeridiani e serali
+.
+
+Instagram ·
+@geroymigleoficial
+
+Masterclass
+
+19
+–21 novembre 2027
+ · Devero Hotel
+
+Gero y Migle terranno anche una delle nostre
+tre masterclass avanzate di partnerwork
+. Le altre due saranno tenute da Klau y Ros e Pablo y Raquel.
+
+Scopri le masterclass
+↗
+
+Gero y Migle
+×
+
+Impossibile riprodurre il video.
+Video completo su YouTube ↗
+
+Musica · Jean, “Primera Vez” · Bachata Geneva Festival 2026
 
 Ⅱ Animazioni
 

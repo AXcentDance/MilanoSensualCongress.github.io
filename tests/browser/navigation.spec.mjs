@@ -34,7 +34,7 @@ for (const { language, path, destinations } of pages) {
         const nav = page.locator('nav.e27-nav');
         const booking = nav.locator('.e27-nav-cta');
         await expect(booking).toHaveAttribute('href', 'https://lasalsadelbaile.com/MSC2027');
-        await expect(nav.getByRole('link')).toHaveCount(page.viewportSize().width <= 700 ? 2 : 5);
+        await expect(nav.getByRole('link')).toHaveCount(page.viewportSize().width <= 700 ? 2 : 6);
         await expect(booking).toBeInViewport();
         const menu = nav.locator('.home-languages');
         const toggle = menu.locator('summary');
@@ -68,18 +68,18 @@ for (const { language, path, destinations } of pages) {
 }
 
 const visitPages = {
-  en: ['Navigation menu', ['Weekend schedule', 'Hotel', 'Transfer'], ['/program', '/hotel', '/shuttle']],
-  de: ['Navigationsmenü', ['Wochenendprogramm', 'Hotel', 'Transfer'], ['/de/wochenendprogramm', '/de/hotel', '/de/flughafentransfer']],
-  es: ['Menú de navegación', ['Programa del fin de semana', 'Hotel', 'Traslado'], ['/es/programa', '/es/hotel', '/es/traslado']],
-  it: ['Menu di navigazione', ['Programma del weekend', 'Hotel', 'Transfer'], ['/it/programma', '/it/hotel', '/it/navetta']],
-  fr: ['Menu de navigation', ['Programme du week-end', 'Hôtel', 'Transfert'], ['/fr/programme', '/fr/hotel', '/fr/transfert']],
+  en: ['Navigation menu', ['Weekend schedule', 'Hotel', 'Transfer', 'News'], ['/program', '/hotel', '/shuttle', '/news']],
+  de: ['Navigationsmenü', ['Wochenendprogramm', 'Hotel', 'Transfer', 'News'], ['/de/wochenendprogramm', '/de/hotel', '/de/flughafentransfer', '/de/news']],
+  es: ['Menú de navegación', ['Programa del fin de semana', 'Hotel', 'Traslado', 'Noticias'], ['/es/programa', '/es/hotel', '/es/traslado', '/es/news']],
+  it: ['Menu di navigazione', ['Programma del weekend', 'Hotel', 'Transfer', 'News'], ['/it/programma', '/it/hotel', '/it/navetta', '/it/news']],
+  fr: ['Menu de navigation', ['Programme du week-end', 'Hôtel', 'Transfert', 'Actualités'], ['/fr/programme', '/fr/hotel', '/fr/transfert', '/fr/news']],
 };
 
 for (const [language, [menu, labels, destinations]] of Object.entries(visitPages)) {
   for (const javaScriptEnabled of [true, false]) {
     test.describe(languages[language] + ' site header ' + (javaScriptEnabled ? 'with' : 'without') + ' JavaScript', () => {
       test.use({ javaScriptEnabled, reducedMotion: 'reduce' });
-      test('one row and keyboard navigation through the three visit pages', async ({ page, baseURL }) => {
+      test('one row and keyboard navigation through all four navigation links', async ({ page, baseURL }) => {
         await page.route('https://**/*', route => route.fulfill({ status: 200, body: '' }));
         const nav = page.locator('nav.e27-nav');
         const toggle = nav.getByRole('button', { name: menu });

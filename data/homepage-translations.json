@@ -952,6 +952,18 @@
       "es": "Traslado",
       "it": "Transfer",
       "fr": "Transfert"
+    },
+    "News": {
+      "de": "News",
+      "es": "Noticias",
+      "it": "News",
+      "fr": "Actualités"
+    },
+    "Meet Gero y Migle": {
+      "de": "Lerne Gero y Migle kennen",
+      "es": "Conoce a Gero y Migle",
+      "it": "Scopri Gero y Migle",
+      "fr": "Découvrez Gero y Migle"
     }
   }
 }

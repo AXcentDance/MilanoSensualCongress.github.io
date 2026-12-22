@@ -55,15 +55,15 @@ for (const entry of sitePages()) {
     const phone = page.viewportSize().width <= 700;
     const button = header.locator('button[popovertarget="mobile-menu"]');
     const visitLinks = header.locator('.e27-visit-links a');
-    await expect(visitLinks).toHaveCount(3);
-    await expect(header.getByRole('link')).toHaveCount(phone ? 2 : 5);
+    await expect(visitLinks).toHaveCount(4);
+    await expect(header.getByRole('link')).toHaveCount(phone ? 2 : 6);
     await page.evaluate(() => document.fonts.ready);
     const row = await header.evaluate(nav => Array.from(nav.querySelectorAll('.e27-brand, button, summary, .e27-nav-cta, .e27-visit-links a'))
       .map(node => {
         const rect = node.getBoundingClientRect();
         return { tag: node.tagName, left: rect.left, right: rect.right, y: rect.y + rect.height / 2 };
       }).filter(rect => rect.right > rect.left).sort((a, b) => a.left - b.left));
-    expect(row.length).toBe(phone ? 4 : 6);
+    expect(row.length).toBe(phone ? 4 : 7);
     for (const [i, control] of row.entries()) {
       expect(Math.abs(control.y - row[0].y)).toBeLessThan(2);
       if (i) expect(control.left).toBeGreaterThanOrEqual(row[i - 1].right);
@@ -84,7 +84,7 @@ for (const entry of sitePages()) {
       if (await link.getAttribute('href') === entry.path) await expect(link).toHaveAttribute('aria-current', 'page');
     }
     if (language === 'en') {
-      for (const [name, path] of [['Weekend schedule', '/program'], ['Hotel', '/hotel'], ['Transfer', '/shuttle']]) {
+      for (const [name, path] of [['Weekend schedule', '/program'], ['Hotel', '/hotel'], ['Transfer', '/shuttle'], ['News', '/news']]) {
         await expect(header.getByRole('link', { name, exact: true })).toHaveAttribute('href', path);
       }
     }

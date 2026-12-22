@@ -319,10 +319,15 @@
   .visit-menu:not(:has(:popover-open)) { order: 0; }
   .visit-menu:not(:has(:popover-open)) button { display: none; }
 }
-@media (max-width: 56rem) {
+@media (max-width: 65rem) {
   .booking-header .e27-brand span, .home-languages summary .language-code { display: none; }
   .edition-2027 .booking-header { padding-inline: 3%; }
   .home-languages summary { gap: 8px; padding-inline: 10px; }
+}
+@media (700px < width <= 52rem) {
+  .edition-2027 .booking-header { gap: 10px; padding-inline: 2%; }
+  .booking-header .e27-visit-links:not(:popover-open) { gap: 12px; }
+  .booking-header .e27-nav-cta svg { display: none; }
 }
 @media (max-width: 700px) {
   .edition-2027 .booking-header { gap: clamp(4px, 1.6vw, 10px); padding-inline: clamp(8px, 2.5vw, 16px); }
@@ -336,7 +341,7 @@
 @media (max-width: 24rem) {
   .edition-2027 .booking-header .e27-brand img { width: 74px; height: auto; }
 }
-@media (max-width: 23rem) {
+@media (max-width: 23rem), (700px < width <= 50rem) {
   .home-languages summary .language-code { display: inline; }
   .language-code::after { content: none; }
   .home-languages summary .language-name { position: absolute; clip-path: inset(50%); }
@@ -374,7 +379,7 @@
 <a aria-label="Milano Sensual Congress — Ausgabe 2027 — Startseite" class="e27-brand" href="/de/"><img alt="Milano Sensual Congress" decoding="async" height="120" loading="eager" sizes="(max-width: 700px) 87px, 100px" src="/images/milano-sensual-congress-official-logo-nav-2027-teal-v57.webp" srcset="/images/milano-sensual-congress-official-logo-nav-2027-teal-v57_100w.webp 100w, /images/milano-sensual-congress-official-logo-nav-2027-teal-v57_175w.webp 175w, /images/milano-sensual-congress-official-logo-nav-2027-teal-v57.webp 200w, /images/milano-sensual-congress-official-logo-nav-2027-teal-v57_300w.webp 300w" width="200"><span>AUSGABE<br/><strong>2027</strong></span></a>
 <div class="visit-menu">
 <button aria-controls="mobile-menu" aria-label="Navigationsmenü" popovertarget="mobile-menu" type="button"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="24"><path d="M3 5h18M3 12h18M3 19h18"></path><path d="M5 5l14 14M19 5 5 19"></path></svg></button>
-<div class="e27-visit-links" id="mobile-menu" popover="auto"><a href="/de/wochenendprogramm">Wochenendprogramm</a><a href="/de/hotel">Hotel</a><a href="/de/flughafentransfer">Transfer</a></div>
+<div class="e27-visit-links" id="mobile-menu" popover="auto"><a href="/de/wochenendprogramm">Wochenendprogramm</a><a href="/de/hotel">Hotel</a><a href="/de/flughafentransfer">Transfer</a><a href="/de/news">News</a></div>
 </div>
 <!-- home-languages:start --><details class="home-languages"><summary><span class="sr-only">Sprache wählen · </span><span><span class="language-code">DE</span><span class="language-name">Deutsch</span></span></summary>
 <ul>

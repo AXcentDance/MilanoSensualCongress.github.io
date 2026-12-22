@@ -12,7 +12,7 @@ Canonical: https://milanosensualcongress.com/artists
 
 2 Workshops + Masterclass
 
-[Artist profile ↗](https://milanosensualcongress.com/news/gero-y-migle-bachata-masters-2026)
+[Artist profile ↗](https://milanosensualcongress.com/news/gero-y-migle-bachata-milan-2027)
 
 ### Klau y Ros
 

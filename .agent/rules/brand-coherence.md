@@ -51,12 +51,12 @@ updated direction on subsequent new pages.
 - **One site header on every page.** The homepage is the single source for the
   sticky header on all pages and in every language. This includes news, archives,
   forms, utility pages and the error page. Keep the same logo and home link,
-  Weekend schedule, Hotel, Transfer, language selector and Book your pass action
+  Weekend schedule, Hotel, Transfer, News, language selector and Book your pass action
   in the same layout. Use the same booking destination. Only translate labels,
   adapt links to existing page translations and mark the current page and language.
   Do not add page-specific menus or banners above the header.
 - **Phone navigation.** Keep one row. Put a three-bar menu button at the top
-  left, then the logo, language selector and booking button. Open the three visit
+  left, then the logo, language selector and booking button. Open the four navigation
   links in a dropdown without moving the page. Keep the links in the main row
   where they fit on larger screens. Never add a second navigation bar.
 - **Header verification.** Edit the English homepage first. Run

@@ -40,6 +40,10 @@ Early bird through 31 January · €120 from 1 February
 
 #### Aitor
 
+### [News](https://milanosensualcongress.com/news)
+
+[Meet Gero y Migle](https://milanosensualcongress.com/news/gero-y-migle-bachata-milan-2027)
+
 2026 edition
 
 ### Our Congress *in Numbers*

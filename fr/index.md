@@ -40,6 +40,10 @@ Tarif réduit jusqu’au 31 janvier · 120 € dès le 1er février
 
 #### Aitor
 
+### [Actualités](https://milanosensualcongress.com/fr/news)
+
+[Découvrez Gero y Migle](https://milanosensualcongress.com/fr/news/gero-y-migle-bachata-milan-2027)
+
 Édition 2026
 
 ### Notre congrès *en chiffres*

@@ -40,10 +40,15 @@
   .visit-menu:not(:has(:popover-open)) { order: 0; }
   .visit-menu:not(:has(:popover-open)) button { display: none; }
 }
-@media (max-width: 56rem) {
+@media (max-width: 65rem) {
   .booking-header .e27-brand span, .home-languages summary .language-code { display: none; }
   .edition-2027 .booking-header { padding-inline: 3%; }
   .home-languages summary { gap: 8px; padding-inline: 10px; }
+}
+@media (700px < width <= 52rem) {
+  .edition-2027 .booking-header { gap: 10px; padding-inline: 2%; }
+  .booking-header .e27-visit-links:not(:popover-open) { gap: 12px; }
+  .booking-header .e27-nav-cta svg { display: none; }
 }
 @media (max-width: 700px) {
   .edition-2027 .booking-header { gap: clamp(4px, 1.6vw, 10px); padding-inline: clamp(8px, 2.5vw, 16px); }
@@ -57,7 +62,7 @@
 @media (max-width: 24rem) {
   .edition-2027 .booking-header .e27-brand img { width: 74px; height: auto; }
 }
-@media (max-width: 23rem) {
+@media (max-width: 23rem), (700px < width <= 50rem) {
   .home-languages summary .language-code { display: inline; }
   .language-code::after { content: none; }
   .home-languages summary .language-name { position: absolute; clip-path: inset(50%); }

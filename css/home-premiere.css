@@ -156,6 +156,19 @@
 .home-premiere #artist-showcase > .e27-wrap { width:100%; }
 .home-premiere .premiere-mobile-flyer { display:none; }
 .home-premiere .premiere-mobile-flyer img { display:block; width:100%; height:auto; }
+.premiere-news {
+ display:flex; align-items:center; gap:clamp(12px,3vw,38px); width:min(100%,1120px); margin-top:clamp(22px,3vw,42px);
+ border-block:1px solid var(--e27-line); text-align:left;
+}
+.premiere-news h2 { flex:none; font-size:clamp(16px,2vw,24px); font-weight:820; letter-spacing:-.04em; }
+.premiere-news h2 a { display:flex; align-items:center; gap:10px; min-height:54px; color:var(--e27-paper); }
+.premiere-news-story {
+ display:flex; align-items:center; flex:1; gap:10px; padding-block:clamp(16px,2vw,24px); color:#9df2dc;
+ font-size:clamp(15px,2vw,23px); font-weight:650; line-height:1.25; letter-spacing:-.035em;
+}
+.premiere-news-story::before { content:''; width:1px; height:1.3em; margin-right:clamp(2px,2vw,28px); background:var(--e27-line); }
+.premiere-news-story span { margin-left:auto; font-size:1.4em; }
+.premiere-news a:hover { color:var(--e27-gold); }
 /* Layered artist posters: portraits emerge above lit panels and angular nameplates. */
 .home-premiere .e27-artist { position:relative; isolation:isolate; cursor:default; display:flex; flex-direction:column; min-width:0; padding:0; border:0; border-radius:0; overflow:visible; background:none; box-shadow:none; }
 .home-premiere .e27-artist::before { content:''; position:absolute; z-index:-1; inset:22px 0 0; border:1px solid #84bc9d70; background:linear-gradient(130deg,transparent 42%,#bcebd720 42.3%,transparent 43%),radial-gradient(ellipse at 50% 35%,#3e8f69,#124b3b 48%,#052a23 84%); clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%); }

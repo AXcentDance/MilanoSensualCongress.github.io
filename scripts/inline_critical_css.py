@@ -648,7 +648,9 @@ INLINE_SUPPLEMENTS = {
        for page in HOMEPAGES.values()},
     **{page: ["css/promoters-application.css"]
        for page in ("promoters.html", "de/botschafter.html", "es/embajadores.html", "it/promoters.html", "fr/ambassadeurs.html")},
-    **{page: ["css/edition-journal.css"]
+    **{f"{directory}news/gero-y-migle-bachata-milan-2027.html": ["css/artist-spotlight.css"]
+       for directory in ("", "de/", "es/", "it/", "fr/")},
+    **{page: ["css/edition-journal.css", "css/artist-spotlight.css"]
        for page in ("news.html", "de/news.html", "es/news.html", "it/news.html", "fr/news.html")},
     "news/bachata-workshop-levels-guide-congress.html": ["css/workshop-levels-guide.css"],
     "it/news/livelli-workshop-bachata-congresso.html": ["css/workshop-levels-guide.css"],

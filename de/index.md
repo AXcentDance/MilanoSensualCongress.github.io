@@ -40,6 +40,10 @@ Frühbucherpreis bis 31. Januar · 120 € ab 1. Februar
 
 #### Aitor
 
+### [News](https://milanosensualcongress.com/de/news)
+
+[Lerne Gero y Migle kennen](https://milanosensualcongress.com/de/news/gero-y-migle-bachata-milan-2027)
+
 Ausgabe 2026
 
 ### Unser Kongress *in Zahlen*

@@ -27,7 +27,7 @@ def header_issues(soup, page):
         errors.append('site header differs from the homepage')
     if not soup.select_one('style[data-inline="css/booking-header.css"]') or not soup.select_one('script[src^="/js/home-motion.js?"]'):
         errors.append('shared header styles and language controls required')
-    for path, name in [('/program', 'Weekend schedule'), ('/hotel', 'Hotel'), ('/shuttle', 'Transfer')]:
+    for path, name in [('/program', 'Weekend schedule'), ('/hotel', 'Hotel'), ('/shuttle', 'Transfer'), ('/news', 'News')]:
         href = path if language == 'en' else translated_destinations(path).get(language, path)
         links = headers[0].select(f'.e27-visit-links > a[href="{href}"]')
         label = links[0].get_text(' ', strip=True) if len(links) == 1 else ''

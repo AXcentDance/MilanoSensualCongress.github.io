@@ -206,7 +206,7 @@
           "@id": "https://milanosensualcongress.com/artists#gero-y-migle",
           "name": "Gero y Migle",
           "url": "https://milanosensualcongress.com/news/gero-y-migle-bachata-masters-2026",
-          "sameAs": "https://www.instagram.com/geroymigle_official/",
+          "sameAs": "https://www.instagram.com/geroymigleoficial/",
           "member": [
             {
               "@type": "Person",
@@ -551,10 +551,15 @@
   .visit-menu:not(:has(:popover-open)) { order: 0; }
   .visit-menu:not(:has(:popover-open)) button { display: none; }
 }
-@media (max-width: 56rem) {
+@media (max-width: 65rem) {
   .booking-header .e27-brand span, .home-languages summary .language-code { display: none; }
   .edition-2027 .booking-header { padding-inline: 3%; }
   .home-languages summary { gap: 8px; padding-inline: 10px; }
+}
+@media (700px < width <= 52rem) {
+  .edition-2027 .booking-header { gap: 10px; padding-inline: 2%; }
+  .booking-header .e27-visit-links:not(:popover-open) { gap: 12px; }
+  .booking-header .e27-nav-cta svg { display: none; }
 }
 @media (max-width: 700px) {
   .edition-2027 .booking-header { gap: clamp(4px, 1.6vw, 10px); padding-inline: clamp(8px, 2.5vw, 16px); }
@@ -568,7 +573,7 @@
 @media (max-width: 24rem) {
   .edition-2027 .booking-header .e27-brand img { width: 74px; height: auto; }
 }
-@media (max-width: 23rem) {
+@media (max-width: 23rem), (700px < width <= 50rem) {
   .home-languages summary .language-code { display: inline; }
   .language-code::after { content: none; }
   .home-languages summary .language-name { position: absolute; clip-path: inset(50%); }
@@ -734,6 +739,19 @@
 .home-premiere #artist-showcase > .e27-wrap { width:100%; }
 .home-premiere .premiere-mobile-flyer { display:none; }
 .home-premiere .premiere-mobile-flyer img { display:block; width:100%; height:auto; }
+.premiere-news {
+ display:flex; align-items:center; gap:clamp(12px,3vw,38px); width:min(100%,1120px); margin-top:clamp(22px,3vw,42px);
+ border-block:1px solid var(--e27-line); text-align:left;
+}
+.premiere-news h2 { flex:none; font-size:clamp(16px,2vw,24px); font-weight:820; letter-spacing:-.04em; }
+.premiere-news h2 a { display:flex; align-items:center; gap:10px; min-height:54px; color:var(--e27-paper); }
+.premiere-news-story {
+ display:flex; align-items:center; flex:1; gap:10px; padding-block:clamp(16px,2vw,24px); color:#9df2dc;
+ font-size:clamp(15px,2vw,23px); font-weight:650; line-height:1.25; letter-spacing:-.035em;
+}
+.premiere-news-story::before { content:''; width:1px; height:1.3em; margin-right:clamp(2px,2vw,28px); background:var(--e27-line); }
+.premiere-news-story span { margin-left:auto; font-size:1.4em; }
+.premiere-news a:hover { color:var(--e27-gold); }
 /* Layered artist posters: portraits emerge above lit panels and angular nameplates. */
 .home-premiere .e27-artist { position:relative; isolation:isolate; cursor:default; display:flex; flex-direction:column; min-width:0; padding:0; border:0; border-radius:0; overflow:visible; background:none; box-shadow:none; }
 .home-premiere .e27-artist::before { content:''; position:absolute; z-index:-1; inset:22px 0 0; border:1px solid #84bc9d70; background:linear-gradient(130deg,transparent 42%,#bcebd720 42.3%,transparent 43%),radial-gradient(ellipse at 50% 35%,#3e8f69,#124b3b 48%,#052a23 84%); clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%); }
@@ -1184,7 +1202,7 @@
 <a aria-current="page" aria-label="Milano Sensual Congress — Edizione 2027 — Pagina iniziale" class="e27-brand" href="/it/"><img alt="Milano Sensual Congress" decoding="async" height="120" loading="eager" sizes="(max-width: 700px) 87px, 100px" src="/images/milano-sensual-congress-official-logo-nav-2027-teal-v57.webp" srcset="/images/milano-sensual-congress-official-logo-nav-2027-teal-v57_100w.webp 100w, /images/milano-sensual-congress-official-logo-nav-2027-teal-v57_175w.webp 175w, /images/milano-sensual-congress-official-logo-nav-2027-teal-v57.webp 200w, /images/milano-sensual-congress-official-logo-nav-2027-teal-v57_300w.webp 300w" width="200"/><span>EDIZIONE<br/><strong>2027</strong></span></a>
 <div class="visit-menu">
 <button aria-controls="mobile-menu" aria-label="Menu di navigazione" popovertarget="mobile-menu" type="button"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="24"><path d="M3 5h18M3 12h18M3 19h18"></path><path d="M5 5l14 14M19 5 5 19"></path></svg></button>
-<div class="e27-visit-links" id="mobile-menu" popover="auto"><a href="/it/programma">Programma del weekend</a><a href="/it/hotel">Hotel</a><a href="/it/navetta">Transfer</a></div>
+<div class="e27-visit-links" id="mobile-menu" popover="auto"><a href="/it/programma">Programma del weekend</a><a href="/it/hotel">Hotel</a><a href="/it/navetta">Transfer</a><a href="/it/news">News</a></div>
 </div>
 <!-- home-languages:start --><details class="home-languages"><summary><span class="sr-only">Scegli la lingua · </span><span><span class="language-code">IT</span><span class="language-name">Italiano</span></span></summary>
 <ul>
@@ -1268,6 +1286,10 @@
 <div class="e27-artist-heading"><h3><span>Aitor</span></h3></div></article>
 </div>
 </div></section>
+<section aria-labelledby="premiere-news-title" class="premiere-news">
+<h2 id="premiere-news-title"><a href="/it/news"><img alt="" height="16" src="/images/flags/it.svg" width="24"/>News</a></h2>
+<a class="premiere-news-story" href="/it/news/gero-y-migle-bachata-milan-2027">Scopri Gero y Migle <span aria-hidden="true">↗</span></a>
+</section>
 </div>
 </header>
 <!-- home-nations:start -->
@@ -1372,7 +1394,7 @@
 <section class="e27-section home-questions" data-chapter="Domande" id="home-questions"><div class="e27-wrap e27-faq-layout"><div><span class="e27-kicker">Prima di partire</span><h2 class="e27-heading">LE TUE<br/>DOMANDE.</h2><p class="e27-intro" style="margin-top:24px;font-size:14px">Novità 2027 e informazioni dall’edizione 2026.</p><a class="e27-text-link" href="/it/faq">Altre domande, tutte le risposte ↗</a></div><div class="e27-faq"><details><summary>Dove si svolge l'evento?</summary><p>L'intero evento si svolge presso il New Devero Hotel &amp; Spa (4 Stelle Executive), situato a Cavenago di Brianza. È facilmente accessibile dagli aeroporti di Milano.</p></details><details><summary>Posso competere nel Jack &amp; Jill?</summary><p>La quota di iscrizione al Jack &amp; Jill 2027 è di 25 €.</p></details><details><summary>Quando posso prenotare l’hotel per il 2027?</summary><p>Le prenotazioni degli hotel apriranno a breve.</p></details><details><summary>Ci saranno social diurni?</summary><p>Sì, sono previsti social pomeridiani sabato e domenica. Consulta la pagina Party per gli orari e i pass richiesti.</p></details><details><summary>Le masterclass di bachata si tengono in inglese?</summary><p>Sì. Tutti i workshop internazionali, le masterclass e gli annunci dal palco principale del Milano Sensual Congress sono in inglese per accogliere chi arriva dall’Europa e dal resto del mondo.</p></details><details><summary>Qual è l'aeroporto migliore per raggiungere il Milano Sensual Congress?</summary><p>Offriamo una navetta dall’aeroporto di Milano Malpensa (MXP) all’hotel.</p></details></div></div></section>
 <section class="e27-section e27-rule" data-chapter="Ambassador" id="promoter-invitation"><div class="e27-wrap e27-promoter-invitation"><div><span class="e27-kicker">Rappresenta Milano Sensual Congress nel mondo</span><h2 class="e27-heading">Diventa<br/>Ambassador.</h2></div><div><p class="e27-intro">Porta la tua community a Milano. Entra nel team Ambassador.</p><a class="e27-button" href="/it/promoters">Diventa Ambassador</a></div></div></section>
 </main>
-<footer class="e27-footer"><div class="e27-wrap"><div class="e27-footer-top"><div><p class="e27-footer-wordmark">MILANO.<br/><em>Ci vediamo in pista.</em></p><p class="e27-kicker" style="margin-top:24px">Milano Sensual Congress · 2027</p></div><div><p class="e27-kicker">Il congresso</p><ul><li><a href="/it/artists">Artisti</a></li><li><a href="/it/party">Party</a></li><li><a href="/it/masterclass">Masterclass</a></li><li><a href="/it/jacknjill">Jack &amp; Jill</a></li></ul></div><div><p class="e27-kicker">Organizza la visita</p><ul><li><a href="https://lasalsadelbaile.com/MSC2027">Pass</a></li><li><a href="#your-stay">Hotel</a></li><li><a href="/it/navetta">Navetta</a></li><li><a href="/it/faq">FAQ</a></li><li><a href="/it/contact">Contatti</a></li></ul></div><div><p class="e27-kicker">Restiamo in contatto</p><ul><li><a href="/it/promoters">Promoter</a></li><li><a href="/it/news">Notizie</a></li><li><a href="https://www.instagram.com/milanosensualcongress/" rel="noopener noreferrer" target="_blank">Instagram ↗</a></li><li><a href="/it/congresso-bachata-2026">Guida al congresso 2026</a></li></ul></div></div><div class="e27-footer-bottom"><p>2027 Milano Sensual Congress<br/>Organizzato in collaborazione con <a class="underline" href="https://axcentdance.com/">AXcent Dance</a></p><div><a href="/it/terms">Termini e privacy</a><span>Milano, Italia</span></div></div></div></footer>
+<footer class="e27-footer"><div class="e27-wrap"><div class="e27-footer-top"><div><p class="e27-footer-wordmark">MILANO.<br/><em>Ci vediamo in pista.</em></p><p class="e27-kicker" style="margin-top:24px">Milano Sensual Congress · 2027</p></div><div><p class="e27-kicker">Il congresso</p><ul><li><a href="/it/artists">Artisti</a></li><li><a href="/it/party">Party</a></li><li><a href="/it/masterclass">Masterclass</a></li><li><a href="/it/jacknjill">Jack &amp; Jill</a></li></ul></div><div><p class="e27-kicker">Organizza la visita</p><ul><li><a href="https://lasalsadelbaile.com/MSC2027">Pass</a></li><li><a href="#your-stay">Hotel</a></li><li><a href="/it/navetta">Navetta</a></li><li><a href="/it/faq">FAQ</a></li><li><a href="/it/contact">Contatti</a></li></ul></div><div><p class="e27-kicker">Restiamo in contatto</p><ul><li><a href="/it/promoters">Promoter</a></li><li><a href="/it/news">News</a></li><li><a href="https://www.instagram.com/milanosensualcongress/" rel="noopener noreferrer" target="_blank">Instagram ↗</a></li><li><a href="/it/congresso-bachata-2026">Guida al congresso 2026</a></li></ul></div></div><div class="e27-footer-bottom"><p>2027 Milano Sensual Congress<br/>Organizzato in collaborazione con <a class="underline" href="https://axcentdance.com/">AXcent Dance</a></p><div><a href="/it/terms">Termini e privacy</a><span>Milano, Italia</span></div></div></div></footer>
 <template id="reminder-success">
 <div class="premiere-reminder-success"><p><strong>Grazie!</strong></p><p>La tua richiesta di promemoria è stata salvata.</p><a href="/it/artists">Scopri gli artisti →</a></div>
 </template>
