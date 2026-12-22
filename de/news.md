@@ -10,7 +10,7 @@ Canonical: https://milanosensualcongress.com/de/news
 
 ### Wo tanzt du als Nächstes?
 
-[Fünf europäische Kongresse im Vergleich.NÄCHSTER HALT *BACHATA.* Finde dein Festival](https://milanosensualcongress.com/news/top-5-bachata-congresses-europe-2026)
+[Fünf europäische Kongresse im Vergleich.NÄCHSTER HALT *BACHATA.* Finde dein Festival](https://milanosensualcongress.com/de/news/5-bachata-kongresse-europa-2026)
 
 [Dein Tanzkalender 2026–2027.](https://milanosensualcongress.com/news/bachata-festivals-europe-2026-2027-calendar)
 

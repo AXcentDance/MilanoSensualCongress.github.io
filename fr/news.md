@@ -10,7 +10,7 @@ Canonical: https://milanosensualcongress.com/fr/news
 
 ### Où danserez-vous ?
 
-[Cinq congrès européens en un comparatif.PROCHAIN ARRÊT *BACHATA.* Trouvez votre festival](https://milanosensualcongress.com/news/top-5-bachata-congresses-europe-2026)
+[Cinq congrès européens en un comparatif.PROCHAIN ARRÊT *BACHATA.* Trouvez votre festival](https://milanosensualcongress.com/fr/news/5-congres-bachata-europe-2026)
 
 [Votre calendrier de danse 2026–2027.](https://milanosensualcongress.com/news/bachata-festivals-europe-2026-2027-calendar)
 

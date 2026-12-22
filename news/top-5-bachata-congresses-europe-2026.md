@@ -19,14 +19,18 @@ On smaller screens, scroll the table sideways. Dates below refer to the 2026 edi
 | Event | 2026 dates | Location and focus | Venue and accommodation |
 | --- | --- | --- | --- |
 | [Bachata Sensual World Congress](https://milanosensualcongress.com/news/top-5-bachata-congresses-europe-2026#bswc) | 14–19 January Past edition | Punta Umbría, Spain Bachata Sensual | Barceló Punta Umbría; hotel booked separately |
+| [Istanbul World Dance Congress](https://milanosensualcongress.com/news/top-5-bachata-congresses-europe-2026#istanbul) | 18–24 March Past edition | Istanbul, Türkiye Bachata, Salsa and Kizomba | Pullman Istanbul Hotel & Convention Center |
 | [Fever Bachata World Congress](https://milanosensualcongress.com/news/top-5-bachata-congresses-europe-2026#fever) | 23–27 April Past edition | Gandía, Spain Bachata | Hotel Gandía Palace; hotel-based format |
 | [Bachaturo Festival](https://milanosensualcongress.com/news/top-5-bachata-congresses-europe-2026#bachaturo) | 14–16 August Past edition; pre-party 13 August | Katowice, Poland Bachata, Salsa, Kizomba, Urban Kiz and Cubana | International Congress Centre (MCK) and Spodek; separate accommodation |
-| [Bachata Geneva Festival](https://milanosensualcongress.com/news/top-5-bachata-congresses-europe-2026#geneva) | 8–12 October Check daily programme | Geneva, Switzerland Bachata | Palexpo; check accommodation separately |
 | [Milano Sensual Congress](https://milanosensualcongress.com/news/top-5-bachata-congresses-europe-2026#milano) | 20–22 November | Cavenago di Brianza, near Milan, Italy Bachata workshops and socials | Devero Hotel & Spa; Devero rooms sold out, AS Hotel Cambiago available |
 
 ### Bachata Sensual World Congress: a longer hotel stay
 
 The organiser’s 2026 listing includes workshops, masterclasses, a Jack & Jill competition and over 70 hours of socials. The event starts with a pre-party on 14 January. Its longer duration is useful to consider when comparing time off work and accommodation costs. [Source: official BSWC 2026 ticket listing](https://www.goandance.com/en/event/7738/bachata-sensual-world-congress-2026-bswc).
+
+### Istanbul’s dedicated Bachata floor
+
+The Istanbul World Dance Congress ran from 18 to 24 March 2026 at the Pullman Istanbul Hotel & Convention Center. Dancers could spend the whole evening on the Bachata floor or switch to Salsa, Cuban Salsa or Kizomba. The [2026 programme](https://godancefestival.com/event/istanbul-world-dance-congress/) also listed a live Bachata concert by Pinto Picasso. Check the [official congress website](https://istanbulworlddancecongress.com/home/) for the next edition.
 
 ### Fever: a Bachata weekend in Gandía
 
@@ -35,10 +39,6 @@ Fever’s 2026 edition uses Hotel Gandía Palace for its congress. Workshops, so
 ### Bachaturo: Bachata alongside other dance styles
 
 Bachaturo takes place in **Katowice**. Its programme names MCK and Spodek and separates several dance floors by style. This gives dancers who also enjoy Salsa or Kizomba a different format from a Bachata-focused congress. Check room locations and the hotel-to-venue journey when planning the weekend. [Source: Bachaturo’s official programme](https://bachaturo.com/index.php/en/program-english/).
-
-### Geneva: an October option at Palexpo
-
-Bachata Geneva Festival advertises 8–12 October at Palexpo, while its daily programme is labelled 8–11 October and includes late-night parties. Confirm the final party’s finish and your departure date before booking travel. [Source: official festival website](https://www.bachatagenevafestival.com/); [daily programme](https://www.bachatagenevafestival.com/program).
 
 ### Milano: English-language workshops and a November social weekend
 
