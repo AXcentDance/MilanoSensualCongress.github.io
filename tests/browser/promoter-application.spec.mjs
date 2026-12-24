@@ -40,7 +40,10 @@ for (const [language, path] of Object.entries(pages)) {
       return route.fulfill({json:{ok:true,submissionId:request.submissionId}});
     });
     await page.goto(path);
-    await expect(page.locator('.promoters-hero-logo')).toBeVisible();
+    const photo = page.locator('.promoters-hero-photo');
+    await expect(photo).toBeVisible();
+    await expect(photo).toHaveAttribute('alt', /\S/);
+    await expect.poll(() => photo.evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
     await expect(page.locator('.promoters-hero .promoters-join')).toHaveAttribute('href','#ambassador-application');
     await expect(page.locator('#promoter-email, #promoter-social, option[value="dancer"]')).toHaveCount(0);
     await expect(page.locator('#promoter-phone')).toHaveJSProperty('required',true);
