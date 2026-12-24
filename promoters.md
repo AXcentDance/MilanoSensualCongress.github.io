@@ -12,6 +12,7 @@ Bring your dance community to Milan. You could join the team that welcomes dance
 
 - Full Passes for you and members of your group
 - Access to the VIP area
+- A Congress T-shirt
 - A personalized ambassador flyer
 - Your own promo code to share with other dancers
 - A commission for each sale made with your promo code

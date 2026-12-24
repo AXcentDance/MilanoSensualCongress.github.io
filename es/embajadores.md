@@ -12,6 +12,7 @@ Trae a tu comunidad de baile a Milán. Podrías formar parte del equipo que reci
 
 - Full Passes para ti y para miembros de tu grupo
 - Acceso a la zona VIP
+- Una camiseta del congreso
 - Un cartel de embajador personalizado
 - Tu propio código promocional para compartir con otros bailarines
 - Una comisión por cada venta realizada con tu código promocional

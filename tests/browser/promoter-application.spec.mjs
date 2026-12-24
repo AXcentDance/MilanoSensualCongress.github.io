@@ -17,6 +17,13 @@ const messages = {
   es:'Nos pondremos en contacto contigo por WhatsApp.', it:'Ti ricontatteremo su WhatsApp.',
   fr:'Nous te recontacterons sur WhatsApp.'
 };
+const shirtPerks = {
+  en: 'A Congress T-shirt',
+  de: 'Ein Kongress-T-Shirt',
+  es: 'Una camiseta del congreso',
+  it: 'Una maglietta del congresso',
+  fr: 'Un t-shirt du congrès',
+};
 const commissionPerks = {
   en: 'A commission for each sale made with your promo code',
   de: 'Eine Provision für jeden Verkauf mit deinem Promo-Code',
@@ -40,7 +47,8 @@ for (const [language, path] of Object.entries(pages)) {
     await expect(page.locator('#promoter-role')).toHaveJSProperty('required',true);
     await expect(page.locator('#application-received')).toBeHidden();
     const perks = page.locator('.promoters-perks li');
-    await expect(perks).toHaveCount(5);
+    await expect(perks).toHaveCount(6);
+    await expect(perks.filter({hasText: shirtPerks[language]})).toHaveText(shirtPerks[language]);
     await expect(perks.filter({hasText: commissionPerks[language]})).toHaveText(commissionPerks[language]);
     await expect(page.locator('#promoter-message')).toHaveJSProperty('required',false);
     await page.evaluate(() => document.fonts.ready);

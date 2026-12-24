@@ -12,6 +12,7 @@ Bring deine Tanzcommunity nach Mailand. Du könntest Teil des Teams werden, das 
 
 - Full Pässe für dich und Mitglieder deiner Gruppe
 - Zugang zum VIP-Bereich
+- Ein Kongress-T-Shirt
 - Ein personalisierter Botschafter-Flyer
 - Ein eigener Promo-Code für deine Tanzcommunity
 - Eine Provision für jeden Verkauf mit deinem Promo-Code

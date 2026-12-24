@@ -3997,6 +3997,8 @@ Full Pässe für dich und Mitglieder deiner Gruppe
 
 Zugang zum VIP-Bereich
 
+Ein Kongress-T-Shirt
+
 Ein personalisierter Botschafter-Flyer
 
 Ein eigener Promo-Code für deine Tanzcommunity
@@ -5110,6 +5112,8 @@ Full Passes para ti y para miembros de tu grupo
 
 Acceso a la zona VIP
 
+Una camiseta del congreso
+
 Un cartel de embajador personalizado
 
 Tu propio código promocional para compartir con otros bailarines
@@ -6137,6 +6141,8 @@ Avantages possibles pour les ambassadeurs
 Des Full Pass pour toi et les membres de ton groupe
 
 L’accès à l’espace VIP
+
+Un t-shirt du congrès
 
 Une affiche d’ambassadeur personnalisée
 
@@ -9956,6 +9962,8 @@ Full Passes for you and members of your group
 
 Access to the VIP area
 
+A Congress T-shirt
+
 A personalized ambassador flyer
 
 Your own promo code to share with other dancers
@@ -13766,6 +13774,8 @@ Possibili vantaggi per gli ambassador
 Full Pass per te e per chi viene con te
 
 Accesso all’area VIP
+
+Una maglietta del congresso
 
 Un volantino ambassador personalizzato
 

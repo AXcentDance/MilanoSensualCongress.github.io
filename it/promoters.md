@@ -12,6 +12,7 @@ Porta la tua community di ballo a Milano. Potresti far parte del team che accogl
 
 - Full Pass per te e per chi viene con te
 - Accesso all’area VIP
+- Una maglietta del congresso
 - Un volantino ambassador personalizzato
 - Un tuo codice promo da condividere con altri ballerini
 - Una commissione per ogni vendita effettuata con il tuo codice promo

@@ -12,6 +12,7 @@ Viens à Milan avec ta communauté de danse. Tu pourrais rejoindre l’équipe q
 
 - Des Full Pass pour toi et les membres de ton groupe
 - L’accès à l’espace VIP
+- Un t-shirt du congrès
 - Une affiche d’ambassadeur personnalisée
 - Ton propre code promo à partager avec d’autres danseurs
 - Une commission pour chaque vente réalisée avec ton code promo
