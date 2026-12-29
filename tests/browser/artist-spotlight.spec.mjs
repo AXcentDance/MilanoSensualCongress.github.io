@@ -7,12 +7,15 @@ test.beforeEach(async ({ context }) => {
   await context.route('https://**/*', route => route.fulfill({ status: 200, body: '' }));
 });
 
-test('Artist spotlight: homepage, cover and article lead to the same film on demand', async ({ page }, info) => {
+test('Artist spotlight: the News menu leads to the article and film without a homepage shortcut', async ({ page }, info) => {
   const movies = [];
   page.on('request', request => { if (request.url().endsWith(clip)) movies.push(request.url()); });
   await page.goto('/');
-  await expect(page.locator('.premiere-news-story')).toHaveAttribute('href', article);
-  await page.locator('.premiere-news h2 a').click();
+  await expect(page.locator('.premiere-hero a[href^="/news"]')).toHaveCount(0);
+  const nav = page.getByRole('navigation', { name: 'Main navigation' });
+  const menu = nav.getByRole('button', { name: 'Navigation menu' });
+  if (await menu.isVisible()) await menu.click();
+  await nav.getByRole('link', { name: 'News', exact: true }).click();
   await expect(page).toHaveURL(/\/news$/);
   await expect(page.locator('.spotlight-stars i')).toHaveCount(7);
   await expect(page.locator('.spotlight-label img')).toHaveAttribute('src', '/images/flags/it.svg');
