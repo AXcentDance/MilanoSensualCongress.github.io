@@ -146,6 +146,14 @@ Early bird through 31 January · €120 from 1 February
 - United States
   **2.1%**
 
+Represent Milano Sensual Congress around the world
+
+### Become an Ambassador.
+
+Bring your community to Milano. Join our Ambassador team.
+
+[Become an Ambassador](https://milanosensualcongress.com/promoters)
+
 ### A congress for every *style and level.*
 
 Across **three rooms**, we make every effort to offer **three different styles** and **three levels every hour**, helping you find a workshop that suits you.
@@ -277,11 +285,3 @@ Yes, all our international workshops, masterclasses, and main stage communicatio
 **Which airport is best for the Milano Sensual Congress?**
 
 We offer a shuttle from Milan Malpensa Airport (MXP) to the hotel.
-
-Represent Milano Sensual Congress around the world
-
-### Become an Ambassador.
-
-Bring your community to Milano. Join our Ambassador team.
-
-[Become an Ambassador](https://milanosensualcongress.com/promoters)

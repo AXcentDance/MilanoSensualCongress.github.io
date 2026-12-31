@@ -146,6 +146,14 @@ Edición 2026
 - Ucrania
   **≈0,5 %**
 
+Representa al Milano Sensual Congress en todo el mundo
+
+### Únete al equipo de embajadores.
+
+Trae a tu comunidad a Milán. Únete a nuestro equipo de embajadores.
+
+[Quiero ser embajador](https://milanosensualcongress.com/es/embajadores)
+
 ### Un congreso para cada *estilo y nivel.*
 
 En **tres salas**, procuramos ofrecer **tres estilos diferentes** y **tres niveles cada hora**, para que encuentres un taller a tu medida.
@@ -269,11 +277,3 @@ Sí. Todos los talleres internacionales, las masterclasses y los anuncios del es
 **¿Cuál es el mejor aeropuerto para llegar al Milano Sensual Congress?**
 
 Ofrecemos un autobús desde el aeropuerto de Milán-Malpensa (MXP) hasta el hotel.
-
-Representa al Milano Sensual Congress en todo el mundo
-
-### Únete al equipo de embajadores.
-
-Trae a tu comunidad a Milán. Únete a nuestro equipo de embajadores.
-
-[Quiero ser embajador](https://milanosensualcongress.com/es/embajadores)

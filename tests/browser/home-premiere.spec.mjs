@@ -155,7 +155,8 @@ for (const path of ['/', '/it/']) {
     }
     const learning = page.locator('#your-level');
     const italian = path === '/it/';
-    expect(await learning.evaluate(section => [section.previousElementSibling?.id, section.nextElementSibling?.id]), 'Workshop levels follow the artists and introduce the hotel').toEqual(['home-nations', 'your-stay']);
+    await expect(page.locator('#home-nations + #promoter-invitation + #your-level + #your-stay'),
+      'The Ambassador invitation follows the congress figures, then come workshops and hotels').toHaveCount(1);
     await learning.scrollIntoViewIfNeeded();
     const learningTitle = learning.getByRole('heading', { level: 2 });
     await expect(learningTitle).toBeVisible();

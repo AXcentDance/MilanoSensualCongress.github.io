@@ -146,6 +146,14 @@ Tarif réduit jusqu’au 31 janvier · 120 € dès le 1er février
 - États-Unis
   **2,1 %**
 
+Représente le Milano Sensual Congress à travers le monde
+
+### Rejoins notre équipe d’ambassadeurs.
+
+Viens à Milan avec ta communauté. Rejoins notre équipe d’ambassadeurs.
+
+[Devenir ambassadeur](https://milanosensualcongress.com/fr/ambassadeurs)
+
 ### Un congrès pour tous les *styles et niveaux.*
 
 Dans **trois salles**, nous nous efforçons de proposer **trois styles différents** et **trois niveaux à chaque heure**, pour que tu trouves un atelier qui te convienne.
@@ -269,11 +277,3 @@ Oui. Tous les ateliers internationaux, les masterclasses et les annonces sur la 
 **Quel aéroport choisir pour venir au Milano Sensual Congress ?**
 
 Nous proposons une navette entre l’aéroport de Milan-Malpensa (MXP) et l’hôtel.
-
-Représente le Milano Sensual Congress à travers le monde
-
-### Rejoins notre équipe d’ambassadeurs.
-
-Viens à Milan avec ta communauté. Rejoins notre équipe d’ambassadeurs.
-
-[Devenir ambassadeur](https://milanosensualcongress.com/fr/ambassadeurs)

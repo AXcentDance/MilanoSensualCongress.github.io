@@ -146,6 +146,14 @@ Edizione 2026
 - Ungheria
   **≈0,5%**
 
+Rappresenta Milano Sensual Congress nel mondo
+
+### Diventa Ambassador.
+
+Porta la tua community a Milano. Entra nel team Ambassador.
+
+[Diventa Ambassador](https://milanosensualcongress.com/it/promoters)
+
 ### Un congresso per ogni *stile e livello.*
 
 Nelle nostre **tre sale**, ci impegniamo a proporre **tre stili diversi** e **tre livelli ogni ora**, per aiutarti a trovare il workshop più adatto a te.
@@ -269,11 +277,3 @@ Sì. Tutti i workshop internazionali, le masterclass e gli annunci dal palco pri
 **Qual è l'aeroporto migliore per raggiungere il Milano Sensual Congress?**
 
 Offriamo una navetta dall’aeroporto di Milano Malpensa (MXP) all’hotel.
-
-Rappresenta Milano Sensual Congress nel mondo
-
-### Diventa Ambassador.
-
-Porta la tua community a Milano. Entra nel team Ambassador.
-
-[Diventa Ambassador](https://milanosensualcongress.com/it/promoters)

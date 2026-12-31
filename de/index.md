@@ -146,6 +146,14 @@ Ausgabe 2026
 - Österreich
   **≈0,5 %**
 
+Vertritt den Milano Sensual Congress weltweit
+
+### Werde Botschafter.
+
+Bring deine Community nach Mailand. Werde Teil unseres Botschafterteams.
+
+[Jetzt als Botschafter bewerben](https://milanosensualcongress.com/de/botschafter)
+
 ### Ein Kongress für jeden *Stil und jedes Niveau.*
 
 In **drei Sälen** bieten wir nach Möglichkeit **drei verschiedene Stile** und **drei Niveaus pro Stunde** an. So findest du den passenden Workshop.
@@ -269,11 +277,3 @@ Ja. Alle internationalen Workshops, Masterclasses und Ansagen auf der Hauptbühn
 **Welcher Flughafen eignet sich am besten für die Anreise zum Milano Sensual Congress?**
 
 Wir bieten einen Shuttle vom Flughafen Mailand-Malpensa (MXP) zum Hotel an.
-
-Vertritt den Milano Sensual Congress weltweit
-
-### Werde Botschafter.
-
-Bring deine Community nach Mailand. Werde Teil unseres Botschafterteams.
-
-[Jetzt als Botschafter bewerben](https://milanosensualcongress.com/de/botschafter)
